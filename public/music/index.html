@@ -8,15 +8,15 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; media-src 'self' blob:; base-uri 'self'; form-action 'self'; object-src 'none'">
   <title>MapKAI Music</title>
   <link rel="icon" href="/favicon.ico">
-  <link rel="stylesheet" href="/site-shell.css?v=0.1.476">
-  <link rel="stylesheet" href="/music/styles.css?v=0.1.476">
-  <script src="/site-shell.js?v=0.1.476" defer></script>
+  <link rel="stylesheet" href="/site-shell.css?v=0.1.477">
+  <link rel="stylesheet" href="/music/styles.css?v=0.1.477">
+  <script src="/site-shell.js?v=0.1.477" defer></script>
   <script src="/music/lyrics-sync.js?v=car-lyrics-20261024" defer></script>
   <script src="/music/preferences.js?v=music-votes-20261014" defer></script>
   <script src="/music/tempo.js?v=direct-track-20261212" defer></script>
   <script src="/music/listening.js?v=completion-fix-20261026" defer></script>
-  <script src="/music/cadence.js?v=0.1.476" defer></script>
-  <script src="/music/app.js?v=0.1.476" defer></script>
+  <script src="/music/cadence.js?v=0.1.477" defer></script>
+  <script src="/music/app.js?v=0.1.477" defer></script>
   <link rel="stylesheet" href="/content-share.css?v=quiet-actions-20261024">
   <script src="/content-share.js?v=quiet-actions-20261024" defer></script>
 </head>
@@ -119,7 +119,7 @@
     <div class="dialog-heading"><div><p class="eyebrow">MAPKAI MUSIC / STUDIO</p><h2 id="studio-title" data-i18n="studioTitle">Upload a song</h2></div><button id="close-studio" class="close-button" type="button" aria-label="Close" data-aria="close">×</button></div>
     <p id="studio-checking" class="form-note" role="status" data-i18n="checking">Opening the music studio…</p>
     <form id="owner-form" hidden>
-      <p class="form-note" data-i18n="ownerIntro">Enter the MapKAI owner password to upload songs.</p>
+      <p class="form-note" data-i18n="ownerIntro">Enter your owner password, then verify your identity with Cloudflare Access.</p>
       <label for="owner-code" data-i18n="ownerCode">Owner password</label><input id="owner-code" type="password" autocomplete="current-password" maxlength="200" required>
       <p id="owner-status" class="form-status" role="status" hidden></p>
       <button id="owner-login" class="button primary" type="submit" data-i18n="login">Open the studio</button>
@@ -137,6 +137,7 @@
       <div id="upload-progress" class="upload-progress" hidden><progress id="progress-bar" max="100" value="0" aria-label="Upload progress" data-aria="progress"></progress><span id="progress-label"></span></div>
       <p id="upload-status" class="form-status" role="status" hidden></p>
       <button id="publish-song" class="button primary" type="submit" data-i18n="publish">Upload to the list</button>
+      <button id="owner-logout" class="text-button" type="button" data-i18n="logoutAll">Sign out on all devices</button>
     </form>
   </dialog>
 </body>

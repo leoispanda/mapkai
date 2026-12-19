@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import test from 'node:test';
+import test, { after } from 'node:test';
+import { sqliteBinding } from './fixtures/d1-sqlite.mjs';
 import { onRequest as auth } from '../functions/api/music/auth.js';
 import { onRequest as tracks } from '../functions/api/music/tracks.js';
 import { onRequest as audio } from '../functions/api/music/audio.js';
 import { validateAudio } from '../functions/api/music/_audio-validation.js';
-import { createFounderAccessCookie } from '../functions/api/pdc/_shared.js';
+import { issueFounderTestCookie } from './fixtures/founder-session.mjs';
 import { AUDIO_TYPES, MAX_LYRICS_CHARS, MAX_LYRICS_TIMING_CUES, MAX_LYRICS_TIMING_SECONDS, MAX_MUSIC_UPLOAD_BYTES,
   MAX_TRACK_METADATA_BYTES, TRACK_SCHEMA, audioKey, metadataKey, normalizeLyrics, normalizeLyricsTiming, publicTrack,
   readTrack, safeTrack } from '../functions/api/music/_shared.js';
@@ -24,7 +25,6 @@ function fixture({ reservationLimit = Infinity, costMissing = false, failPublica
   const objects = new Map();
   let reserved = 0;
   let uploadedBytes = 0;
-  let rateCount = 0;
   const costDatabase = {
     prepare() { return { bind(...values) { return { async first() {
       reserved++;
@@ -35,11 +35,8 @@ function fixture({ reservationLimit = Infinity, costMissing = false, failPublica
         storage_bytes_reserved: COST_GUARD_LIMITS.initialStorageBytes + uploadedBytes, updated_at: values[6] };
     } }; } }; },
   };
-  const database = {
-    prepare() { return { async run() {}, bind() { return { async first() {
-      return { count: ++rateCount, reset_at: Math.floor(Date.now() / 1000) + 900 };
-    } }; } }; },
-  };
+  const database = sqliteBinding();
+  after(() => database.sqlite.close());
   const base = object => ({ size: object.bytes.length, etag: object.etag, httpEtag: `"${object.etag}"`, uploaded: new Date(), key: object.key });
   const bucket = {
     async put(key, value, options = {}) {
@@ -97,12 +94,15 @@ async function uploadRequest(env, { owner = true, origin = 'https://www.mapkai.c
   form.set('description', description);
   if (language !== null) form.set('language', language);
   if (lyrics !== undefined) form.set('lyrics', lyrics);
-  const cookie = owner ? (await createFounderAccessCookie(env)).split(';')[0] : '';
+  const cookie = owner ? (await issueFounderTestCookie(env)).split(';')[0] : '';
   return new Request('https://www.mapkai.com/api/music/tracks', { method: 'POST', body: form, headers: { Origin: origin, Cookie: cookie } });
 }
 
-test('owner cookie verifies and login sets only an HttpOnly signed cookie', async () => {
+test('owner login starts a pending verification and only a full session grants access', async () => {
   const { env } = fixture();
+  env.MAPKAI_FOUNDER_ACCESS_AUD = 'a'.repeat(64);
+  env.MAPKAI_FOUNDER_ACCESS_EMAIL = 'owner@example.invalid';
+  env.MAPKAI_FOUNDER_ACCESS_ISSUER = 'https://test.cloudflareaccess.com';
   const guest = await auth({ request: new Request('https://www.mapkai.com/api/music/auth'), env });
   assert.deepEqual(await guest.json(), { owner: false, uploadConfigured: true });
   const login = await auth({ request: new Request('https://www.mapkai.com/api/music/auth', {
@@ -111,10 +111,13 @@ test('owner cookie verifies and login sets only an HttpOnly signed cookie', asyn
   }), env });
   assert.equal(login.status, 200);
   const body = await login.json();
-  assert.deepEqual(body, { owner: true, uploadConfigured: true });
+  assert.deepEqual(body, { requiresVerification: true });
   assert.equal(Object.hasOwn(body, 'token'), false);
   assert.match(login.headers.get('Set-Cookie'), /HttpOnly; SameSite=Lax; Secure/);
-  const owner = await auth({ request: new Request('https://www.mapkai.com/api/music/auth', { headers: { Cookie: login.headers.get('Set-Cookie').split(';')[0] } }), env });
+  const status = cookie => auth({ request: new Request('https://www.mapkai.com/api/music/auth',
+    { headers: { Cookie: cookie.split(';')[0] } }), env });
+  assert.equal((await (await status(login.headers.get('Set-Cookie'))).json()).owner, false);
+  const owner = await status(await issueFounderTestCookie(env));
   assert.equal((await owner.json()).owner, true);
 });
 
@@ -136,7 +139,7 @@ test('public and forged-cookie uploads never touch R2 or the cost ledger', async
   forged.headers.set('Cookie', 'mapkai_pdc_founder=1.fake');
   assert.equal((await tracks({ request: forged, env })).status, 401);
   const crossSite = await tracks({ request: await uploadRequest(env, { origin: 'https://attacker.example' }), env });
-  assert.equal(crossSite.status, 403);
+  assert.equal(crossSite.status, 401);
   assert.deepEqual(calls, []);
   assert.equal(reservations(), 0);
 });

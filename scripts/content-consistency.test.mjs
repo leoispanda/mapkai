@@ -187,6 +187,7 @@ test('initial article HTML uses the reader title, canonical URL and social previ
         handler.element({
           setInnerContent(text) { values.set(selector, text); },
           setAttribute(key, text) { values.set(selector + ':' + key, text); },
+          remove() { values.set(selector, "removed"); },
           append() {},
         });
       }
@@ -201,6 +202,7 @@ test('initial article HTML uses the reader title, canonical URL and social previ
     values.clear();
     const url = new URL('https://www.mapkai.com' + path + '?lang=' + lang);
     articleShareMeta(new Response(html, { headers: { 'Content-Type': 'text/html' } }), url);
+    assert.equal(values.get('script[type="application/ld+json"]'), 'removed');
     const article = articles[lang].get(path);
     for (const key of ['title', 'meta[property="og:title"]:content', 'meta[name="twitter:title"]:content']) {
       assert.equal(values.get(key), article.title + ' · MapKAI', key);

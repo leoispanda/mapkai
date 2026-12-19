@@ -1,9 +1,10 @@
+import { recordFounderEvent } from '../_shared/founder-sessions.js';
 import { hasFounderApiAccess } from "./pdc/_shared.js";
 
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
     status,
-    headers: { "Content-Type": "application/json; charset=utf-8" },
+    headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, no-store" },
   });
 }
 
@@ -79,6 +80,7 @@ export async function onRequest({ request, env }) {
       new Date().toISOString(),
       id,
     ).run();
+    await recordFounderEvent(env, 'messages');
     return json({ ok: true });
   }
 

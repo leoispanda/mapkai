@@ -86,6 +86,8 @@ function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage 
     const element = document.createElement(match[1]); element.id = match[2]; element.hidden = /\bhidden\b/.test(match[3]); document.body.append(element);
   }
   ids.get('song-sort').value = savedSort;
+  ids.get('song-file').files = [];
+  ids.get('upload-form').querySelectorAll = () => [ids.get('publish-song'), ids.get('owner-logout')];
   const allSubjects = new Element('option'); allSubjects.value = ''; ids.get('subject-filter').append(allSubjects);
   const brand = new Element('a'), description = new Element('meta'), backLink = new Element('a');
   const languageButtons = ['en', 'zh'].map(language => { const button = new Element('button'); button.dataset.language = language; return button; });
@@ -115,9 +117,9 @@ function harness({ savedContinuous = null, savedLanguage = 'zh', legacyLanguage 
     },
     matchMedia: () => ({ matches: false, addEventListener() {} }), getComputedStyle: () => ({ paddingLeft: '0', paddingRight: '0' }),
     AbortController, AbortSignal, setTimeout, clearTimeout, queueMicrotask,
-    fetch: async url => {
+    fetch: async (url, options) => {
       requestUrls.push(url);
-      const data = requestPage ? await requestPage(url, fetchCalls++) : { tracks: currentSongs, nextCursor: null };
+      const data = requestPage ? await requestPage(url, fetchCalls++, options) : { tracks: currentSongs, nextCursor: null };
       const status = data.status || 200;
       return { ok: status === 200, status, json: async () => vm.runInContext(`JSON.parse(${JSON.stringify(JSON.stringify(data))})`, context) };
     },
@@ -173,6 +175,65 @@ test('music language switching preserves other URL parameters, fragment, and his
   assert.equal(h.location.href, 'https://www.mapkai.com/music/?lang=zh&filter=running#songs');
   assert.equal(h.values.get('mapkaiLanguageV3'), 'zh');
   assert.equal(h.history.state, previousState);
+});
+
+test('Studio waits for top-level verification or honors a completed owner login', async () => {
+  for (const requiresVerification of [true, false]) {
+    const calls = [];
+    const h = harness({ requestPage: (url, _, options) => {
+      if (url !== '/api/music/auth') return { tracks: catalog, nextCursor: null };
+      if (!options.method) return { owner: false, uploadConfigured: true };
+      calls.push(options);
+      return requiresVerification ? { requiresVerification } : { owner: true, uploadConfigured: true };
+    } });
+    await flush();
+    assert.equal(h.requestUrls.includes('/api/music/auth'), false);
+    const destinations = [];
+    h.location.assign = url => destinations.push(url);
+    h.click(h.element('manage-music')); await flush();
+    assert.equal(h.element('owner-form').hidden, false);
+    h.element('owner-code').value = 'synthetic-only';
+    h.element('owner-form').dispatchEvent({ type: 'submit', preventDefault() {} });
+    await flush();
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].method, 'POST');
+    assert.equal(calls[0].credentials, 'same-origin');
+    assert.deepEqual(JSON.parse(calls[0].body), { code: 'synthetic-only' });
+    assert.equal(h.element('owner-code').value, '');
+    assert.deepEqual(destinations, requiresVerification ? ['/api/founder/confirm'] : []);
+    assert.equal(h.element('upload-form').hidden, requiresVerification);
+  }
+});
+
+test('Studio return checks the session and all-device sign-out keeps the public player running', async () => {
+  const calls = [];
+  const h = harness({ url: 'https://www.mapkai.com/music/?studio=1&lang=en#songs', requestPage: (url, _, options) => {
+    if (url === '/api/music/auth') return { owner: true, uploadConfigured: true };
+    if (url === '/api/founder/logout') { calls.push(options); return { ok: calls.length > 1 }; }
+    return { tracks: catalog, nextCursor: null };
+  } });
+  await flush();
+  assert.equal(h.location.href, 'https://www.mapkai.com/music/?lang=en#songs');
+  assert.equal(h.element('music-studio').open, true);
+  assert.equal(h.element('upload-form').hidden, false);
+  h.page.play(catalog[0].id); await flush();
+  const audio = h.page.snapshot().audio;
+  audio.currentTime = 31;
+  h.click(h.element('owner-logout')); await flush();
+  assert.equal(h.element('upload-form').hidden, false);
+  assert.equal(h.element('upload-status').dataset.kind, 'error');
+  h.element('selected-file').textContent = 'demo.mp3';
+  h.click(h.element('owner-logout')); await flush();
+  assert.equal(calls.length, 2);
+  assert.equal(calls[1].method, 'POST');
+  assert.equal(calls[1].credentials, 'same-origin');
+  assert.equal(calls[1].headers['Content-Type'], 'application/json');
+  assert.deepEqual(JSON.parse(calls[1].body), { all: true });
+  assert.equal(h.element('selected-file').textContent, '');
+  assert.equal(h.element('upload-form').hidden, true);
+  assert.equal(h.element('owner-form').hidden, false);
+  assert.equal(audio.paused, false);
+  assert.equal(audio.currentTime, 31);
 });
 
 test('loading the library does not start audio and creates only preview plus one queue player', async () => {

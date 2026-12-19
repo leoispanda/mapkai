@@ -1,3 +1,4 @@
+import { recordFounderEvent } from '../../_shared/founder-sessions.js';
 import { createPassCode, ensurePdcTables, getIsoNow, getWeeklyBatchId, hasFounderApiAccess, json } from "./_shared.js";
 
 export async function onRequest({ request, env }) {
@@ -30,5 +31,6 @@ export async function onRequest({ request, env }) {
     if (inserted) passes.push({ pass_code: passCode, batch_id: batchId, status: "unused", pdc_type: "both", created_at: now });
   }
 
+  await recordFounderEvent(env, 'passes');
   return json({ ok: true, batch_id: batchId, passes });
 }

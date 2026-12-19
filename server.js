@@ -2,9 +2,10 @@ import { createServer } from "node:http";
 import { createReadStream } from "node:fs";
 import { readFile, stat } from "node:fs/promises";
 import { extname, join, normalize } from "node:path";
-import { createHash, randomInt, randomUUID, timingSafeEqual } from "node:crypto";
+import { createHash } from "node:crypto";
 import { pathToFileURL } from "node:url";
 import { Readable } from "node:stream";
+import { retiredEmailLogin } from "./functions/api/auth/_shared.js";
 import { retiredCourseResponse } from "./functions/_shared/retired-courses.js";
 import { embaLoginHtml, hasEmbaAccess } from "./functions/_shared/emba-access.js";
 
@@ -15,12 +16,8 @@ try {
 const root = process.cwd();
 const port = Number(process.env.PORT || 3000);
 const host = process.env.HOST || "127.0.0.1";
-const resendApiKey = process.env.RESEND_API_KEY || "";
-const emailFrom = process.env.EMAIL_FROM || "MapKAI <admissions@turnpo.com>";
 const appOrigin = process.env.APP_ORIGIN || `http://${host}:${port}`;
 
-const codes = new Map();
-const sessions = new Map();
 // This experiment is opt-in locally and is never included in the Pages output.
 const speakingLocal = process.env.MAPKAI_SPEAKING_LOCAL === "1"
   ? (await import("./tools/speaking-local/handler.mjs")).handleSpeakingLocal
@@ -48,6 +45,7 @@ const localFunctionRoutes = {
   "/api/factory/public-video": "functions/api/factory/public-video.js",
   "/api/music/listening": "functions/api/music/listening.js",
   "/api/music/votes": "functions/api/music/votes.js",
+  "/api/founder/logout": "functions/api/founder/logout.js",
   "/api/music/auth": "functions/api/music/auth.js",
   "/api/music/tracks": "functions/api/music/tracks.js",
   "/api/music/audio": "functions/api/music/audio.js",
@@ -75,7 +73,9 @@ const mimeTypes = {
 const server = createServer(async (request, response) => {
   try {
     const url = new URL(request.url, appOrigin);
-    const retired = retiredCourseResponse({ url: url.href, method: request.method });
+    const retired = url.pathname === "/api/auth/start" || url.pathname === "/api/auth/verify"
+      ? retiredEmailLogin({ request })
+      : retiredCourseResponse({ url: url.href, method: request.method });
     if (retired) {
       response.writeHead(retired.status, Object.fromEntries(retired.headers));
       response.end(await retired.text());
@@ -102,16 +102,6 @@ const server = createServer(async (request, response) => {
         configured: Boolean(process.env.EMBA_PASSWORD),
         incorrect: url.searchParams.get("error") === "1",
       }));
-      return;
-    }
-
-    if (request.method === "POST" && url.pathname === "/api/auth/start") {
-      await startAuth(request, response);
-      return;
-    }
-
-    if (request.method === "POST" && url.pathname === "/api/auth/verify") {
-      await verifyAuth(request, response);
       return;
     }
 
@@ -288,85 +278,6 @@ async function handleLocalFunctionRoute(request, response, url) {
   response.end(body);
 }
 
-async function startAuth(request, response) {
-  const { email } = await readJson(request);
-  const cleanEmail = normalizeEmail(email);
-
-  if (!cleanEmail) {
-    sendJson(response, 400, { error: "Enter a valid email address." });
-    return;
-  }
-
-  const code = createCode();
-  codes.set(cleanEmail, {
-    codeHash: hashCode(code),
-    expiresAt: Date.now() + 10 * 60 * 1000,
-    attempts: 0,
-  });
-
-  if (!resendApiKey) {
-    console.log(`Local MapKAI login code for ${cleanEmail}: ${code}`);
-    sendJson(response, 200, { ok: true, devCode: code });
-    return;
-  }
-
-  await sendLoginEmail(cleanEmail, code);
-  sendJson(response, 200, { ok: true });
-}
-
-async function verifyAuth(request, response) {
-  const { email, code } = await readJson(request);
-  const cleanEmail = normalizeEmail(email);
-  const cleanCode = String(code || "").replace(/\D/g, "");
-  const record = codes.get(cleanEmail);
-
-  if (!record || record.expiresAt < Date.now()) {
-    codes.delete(cleanEmail);
-    sendJson(response, 400, { error: "This code expired. Request a new one." });
-    return;
-  }
-
-  record.attempts += 1;
-  if (record.attempts > 5) {
-    codes.delete(cleanEmail);
-    sendJson(response, 429, { error: "Too many attempts. Request a new code." });
-    return;
-  }
-
-  const codeHash = hashCode(cleanCode);
-  if (!safeEqual(codeHash, record.codeHash)) {
-    sendJson(response, 400, { error: "That code is not correct." });
-    return;
-  }
-
-  codes.delete(cleanEmail);
-  const sessionId = randomUUID();
-  sessions.set(sessionId, { email: cleanEmail, createdAt: Date.now() });
-  sendJson(response, 200, { ok: true, sessionId, email: cleanEmail });
-}
-
-async function sendLoginEmail(email, code) {
-  const result = await fetch("https://api.resend.com/emails", {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${resendApiKey}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      from: emailFrom,
-      to: email,
-      subject: "Your MapKAI login code",
-      text: `Your MapKAI login code is ${code}. It expires in 10 minutes.`,
-      html: `<p>Your MapKAI login code is:</p><h1>${code}</h1><p>It expires in 10 minutes.</p>`,
-    }),
-  });
-
-  if (!result.ok) {
-    const details = await result.text();
-    throw new Error(`Email provider failed: ${details}`);
-  }
-}
-
 async function serveStatic(pathname, response) {
   // Factory source, catalogs and receipts are not part of the public site.
   // Keep the local convenience server from turning those backend files into
@@ -385,7 +296,7 @@ async function serveStatic(pathname, response) {
     response.end(content);
     return;
   }
-  const requested = pathname === "/" ? "/index.html" : pathname;
+  const requested = pathname === "/" ? "/index.html" : pathname === "/factory-review" ? "/factory-review.html" : pathname;
   const safePath = normalize(requested).replace(/^(\.\.[/\\])+/, "");
   const filePath = join(root, safePath);
 
@@ -435,29 +346,6 @@ async function serveStatic(pathname, response) {
     response.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
     response.end("Not found");
   }
-}
-
-function createCode() {
-  return String(randomInt(100000, 1000000));
-}
-
-function hashCode(code) {
-  return createHash("sha256").update(code).digest();
-}
-
-function safeEqual(left, right) {
-  return left.length === right.length && timingSafeEqual(left, right);
-}
-
-function normalizeEmail(email) {
-  const value = String(email || "").trim().toLowerCase();
-  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? value : "";
-}
-
-async function readJson(request) {
-  const body = await readRawBody(request);
-  if (!body.length) return {};
-  return JSON.parse(body.toString("utf8"));
 }
 
 async function readRawBody(request) {

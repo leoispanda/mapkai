@@ -26,7 +26,9 @@ function useDatabase(t) {
 
 test('Founder sign-ins share an attempt budget and stop when protection is unavailable', async t => {
   const db = useDatabase(t);
-  const env = { ...fixture, MAPKAI_DB: db };
+  const env = { ...fixture, MAPKAI_DB: db,
+    MAPKAI_FOUNDER_ACCESS_AUD: 'a'.repeat(64), MAPKAI_FOUNDER_ACCESS_ISSUER: 'https://test.cloudflareaccess.com',
+    MAPKAI_FOUNDER_ACCESS_EMAIL: 'owner@example.invalid' };
   const musicLogin = (code, headers) => music({ request: post('/api/music/auth', { code }, headers), env });
   const pdcLogin = (code, headers) => pass({ request: post('/api/pdc/validate-pass', { pass: code }, headers), env });
   assert.equal((await pdcLogin('x', { Origin: 'https://other.invalid' })).status, 403);
@@ -39,7 +41,9 @@ test('Founder sign-ins share an attempt budget and stop when protection is unava
   assert.equal(denied.headers.has('Set-Cookie'), false);
   assert.equal((await musicLogin(fixture.MAPKAI_FOUNDER_ACCESS_CODE)).status, 429);
   const valid = await pdcLogin(fixture.MAPKAI_FOUNDER_ACCESS_CODE, { 'CF-Connecting-IP': '192.0.2.2' });
-  assert.match(valid.headers.get('Set-Cookie'), /HttpOnly; SameSite=Lax; Secure/);
+  assert.equal(valid.status, 200);
+  assert.deepEqual(await valid.json(), { requiresVerification: true });
+  assert.match(valid.headers.get('Set-Cookie'), /^__Host-mapkai_founder_pending=.*HttpOnly; SameSite=Lax; Secure/);
   const noDb = await pass({ request: post('/api/pdc/validate-pass', { pass: fixture.MAPKAI_FOUNDER_ACCESS_CODE }), env: fixture });
   assert.equal(noDb.status, 503);
   assert.equal(noDb.headers.has('Set-Cookie'), false);

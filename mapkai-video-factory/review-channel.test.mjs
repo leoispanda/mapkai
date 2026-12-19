@@ -1,4 +1,6 @@
 import test from 'node:test';
+import { sqliteBinding } from '../scripts/fixtures/d1-sqlite.mjs';
+import { COST_GUARD_SCHEMA_SQL } from '../functions/_shared/cost-guard.js';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
@@ -9,7 +11,8 @@ import { onRequest as listVideos } from '../functions/api/factory/videos.js';
 import { onRequest as serveVideo } from '../functions/api/factory/video.js';
 import { onRequest as serveSource } from '../functions/api/factory/source.js';
 import { parseRange, CATALOG_KEY } from '../functions/api/factory/_media.js';
-import { createFounderAccessCookie } from '../functions/api/pdc/_shared.js';
+import { reviewKey } from '../functions/api/factory/_reviews.js';
+import { issueFounderTestCookie } from '../scripts/fixtures/founder-session.mjs';
 
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 const box = (type, bytes = Buffer.alloc(0)) => { const head = Buffer.alloc(8); head.writeUInt32BE(8 + bytes.length); head.write(type, 4); return Buffer.concat([head, bytes]); };
@@ -93,20 +96,25 @@ test('relative submittedSourceFiles schema retains actual hashes and historical 
   assert.equal(await sha256File(file), original);
 });
 
-async function apiFixture() {
+async function apiFixture(t) {
+  const db = sqliteBinding();
+  const quota = sqliteBinding();
+  t.after(() => { db.sqlite.close(); quota.sqlite.close(); });
+  quota.sqlite.exec(COST_GUARD_SCHEMA_SQL);
   const keyHash = digest(mp4);
   const item = { id: 'test-attempt', fieldId: '04', fieldName: 'Business', sha256: keyHash, fileSize: mp4.length, status: 'HUMAN_REVIEW_PENDING', sourceKeys: [{ name: 'overview.md', key: 'audit/test-attempt/overview.md' }] };
   item.objectKey = remoteVideoKey({ fieldId: item.fieldId, generationAttemptId: item.id, sha256: item.sha256 });
-  const env = { MAPKAI_FOUNDER_ACCESS_CODE: 'test-only-not-a-real-secret', MAPKAI_REVIEW_MEDIA: {
+  const env = { MAPKAI_DB: db, CLOUDFLARE_COST_DB: quota, MAPKAI_FOUNDER_ACCESS_CODE: 'test-only-not-a-real-secret', MAPKAI_REVIEW_MEDIA: {
     head: async key => key === item.objectKey ? { size: mp4.length } : null,
     get: async (key, options) => {
+      if (key === reviewKey(item)) return null;
       if (key === CATALOG_KEY) return { json: async () => ({ schemaVersion: 'mapkai-private-video-catalog.v1', visibility: 'FOUNDER_ONLY', items: [item] }) };
       if (key === item.objectKey) { const bytes = options?.range ? mp4.subarray(options.range.offset, options.range.offset + options.range.length) : mp4; return { body: new Response(bytes).body }; }
       if (key === 'audit/test-attempt/overview.md') return { body: new Response('source').body };
       throw new Error('Unexpected object access: ' + key);
     },
   } };
-  const cookie = (await createFounderAccessCookie(env, new Request('https://www.mapkai.com'))).split(';')[0];
+  const cookie = (await issueFounderTestCookie(env)).split(';')[0];
   const request = (url, options = {}) => new Request(`https://www.mapkai.com${url}`, { ...options, headers: { Cookie: cookie, ...options.headers } });
   return { env, request, item };
 }
@@ -116,8 +124,8 @@ test('private library, media and sources reject anonymous access', async () => {
     assert.equal(response.status, 401); assert.match(response.headers.get('Cache-Control'), /no-store/);
   }
 });
-test('authenticated video listing exposes URLs but never arbitrary storage access', async () => {
-  const { env, request } = await apiFixture();
+test('authenticated video listing exposes URLs but never arbitrary storage access', async t => {
+  const { env, request } = await apiFixture(t);
   const response = await listVideos({ env, request: request('/api/factory/videos') });
   const data = await response.json(); assert.equal(data.items.length, 1); assert.equal(data.items[0].objectKey, undefined);
   assert.equal(data.publicationStatus, 'NOT_PUBLISHED');
@@ -125,8 +133,8 @@ test('authenticated video listing exposes URLs but never arbitrary storage acces
   assert.equal((await serveVideo({ env, request: request('/api/factory/video?id=another-attempt') })).status, 404);
   assert.equal(await (await serveSource({ env, request: request('/api/factory/source?id=test-attempt&file=overview.md') })).text(), 'source');
 });
-test('video serves exact ranges, supports seek/HEAD, and rejects invalid ranges', async () => {
-  const { env, request } = await apiFixture();
+test('video serves exact ranges, supports seek/HEAD, and rejects invalid ranges', async t => {
+  const { env, request } = await apiFixture(t);
   const response = await serveVideo({ env, request: request('/api/factory/video?id=test-attempt', { headers: { Range: 'bytes=3-11' } }) });
   assert.equal(response.status, 206); assert.equal(response.headers.get('Content-Length'), '9');
   assert.equal(response.headers.get('Content-Range'), `bytes 3-11/${mp4.length}`);

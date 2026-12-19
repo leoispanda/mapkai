@@ -5,7 +5,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import test from 'node:test';
-import { createFounderAccessCookie } from '../../../functions/api/pdc/_shared.js';
+import { sqliteBinding } from '../../../scripts/fixtures/d1-sqlite.mjs';
+import { issueFounderTestCookie } from '../../../scripts/fixtures/founder-session.mjs';
 import { onRequest as publicVideos } from '../../../functions/api/factory/public-videos.js';
 import { onRequest as publicVideo } from '../../../functions/api/factory/public-video.js';
 import { onRequest as privateVideos } from '../../../functions/api/factory/videos.js';
@@ -54,7 +55,9 @@ async function fixture(t) {
       return { bind: (...bindings) => ({ first: () => query(sql, bindings) }) };
     },
   };
-  const env = { CLOUDFLARE_COST_DB: database };
+  const sessions = sqliteBinding();
+  t.after(() => sessions.sqlite.close());
+  const env = { CLOUDFLARE_COST_DB: database, MAPKAI_DB: sessions };
   const state = () => query('SELECT * FROM cloudflare_cost_guard WHERE guard_key = ?', [COST_GUARD_KEY]);
   return { database, env, query, state };
 }
@@ -285,7 +288,7 @@ function mediaBucket(calls) {
 
 async function routeRequest(pathname, env, { method = 'GET', founder = false, body } = {}) {
   const headers = {};
-  if (founder) headers.Cookie = (await createFounderAccessCookie(env)).split(';')[0];
+  if (founder) headers.Cookie = (await issueFounderTestCookie(env)).split(';')[0];
   if (body) {
     headers.Origin = 'https://www.mapkai.com';
     headers['Content-Type'] = 'application/json';
@@ -311,9 +314,11 @@ test('deployed module bytes match the tested canonical guard', async () => {
     await readFile(path.join(root, '../../../functions/_shared/cost-guard.js'), 'utf8'));
 });
 
-test('all factory public/private read and write routes block missing quota DB before bucket access', async () => {
+test('all factory public/private read and write routes block missing quota DB before bucket access', async t => {
   const calls = [];
-  const env = { MAPKAI_REVIEW_MEDIA: mediaBucket(calls), MAPKAI_FOUNDER_ACCESS_CODE: 'test-only-not-a-real-secret' };
+  const sessions = sqliteBinding();
+  t.after(() => sessions.sqlite.close());
+  const env = { MAPKAI_DB: sessions, MAPKAI_REVIEW_MEDIA: mediaBucket(calls), MAPKAI_FOUNDER_ACCESS_CODE: 'test-only-not-a-real-secret' };
   const variants = [
     [publicVideos, '/api/factory/public-videos', {}],
     [publicVideo, '/api/factory/public-video?field=education', {}],

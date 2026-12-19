@@ -3,6 +3,7 @@
 
   const copy = {
     zh: {
+      logoutAll: '退出所有设备', logoutFailed: '无法确认是否已退出所有设备，请重试。', signedOut: '所有设备已退出管理账号。',
       cadence: '180 步频', cadenceArmed: '播放歌曲时加入每分钟 180 声的节拍。', cadencePreparing: '正在加入节拍，请等节拍响起后再锁屏。',
       cadenceReady: '节拍已加入，可以锁屏。', cadencePaused: '继续播放即可听到音乐和节拍。', cadenceFailed: '节拍加载失败，已切回原曲。请重新打开开关再试。',
       carLyrics: '车载歌词（试用）', carNoTiming: '这首歌没有同步时间轴，车屏继续显示歌名。', carHint: '尝试在车屏歌名位置逐句显示歌词；手机锁屏后的效果需实测。', captionLyrics: '同步字幕（与 MV 相同）', captionHint: '字幕时间为近似值；省略号表示未确认的字句。完整原稿另行保留。',
@@ -14,10 +15,11 @@
       libraryTools: '创作与管理', continuousPlay: '连续播放', continuousHint: '播完一首自动接下一首，歌单循环播放', subjectFilter: '学科', allSubjects: '全部学科', tempoFilter: '节奏筛选', allTempos: '全部节奏', near180: '接近 180 步频', tempoHint: '≈ 表示检测估计；90/180 是半/倍速候选。筛选含约 90 BPM 的双倍脉冲，尚未实跑验证。', sortSongs: '排序', sortRank: '最受欢迎', sortNumber: '编号顺序', sortNewest: '最新编号', songDetails: '歌曲详情', detailsLabel: '{title} 的歌词与详情', fullTitle: '完整名称', playlistOptions: '歌词与设置', continuousOff: '连续播放已关闭，当前歌曲结束后停止。',
       createSong: '制作歌曲', composerIntro: '先在这里准备创作说明，复制后粘贴到 ElevenLabs。歌曲会在你自己的音乐账号中制作，并使用该账号的点数。', composerPrivacy: '你的主题和歌词只保留在当前页面；由你复制并粘贴到音乐工具。', composerTheme: '想法或主题', composerStyle: '音乐风格', composerDuration: '时长', styleMemphisHipHop: '孟菲斯 Hip-hop', styleRock: '摇滚', styleSymphonic: '交响', styleFolkRap: '民谣说唱', styleAcoustic: '原声', durationOne: '1 分钟', durationTwo: '2 分钟', composerLyrics: '原创歌词（可选）', composerLyricsPlaceholder: '留空即可按主题创作原创歌词。', preparePrompt: '生成创作说明', composerPrompt: '创作说明', copyPrompt: '复制创作说明', copyingPrompt: '正在复制…', openCreator: '打开音乐制作工具 ↗', composerReturn: '先复制说明，再打开音乐工具粘贴并制作。下载完成的歌曲后，回到这里通过“管理歌曲”上传成品。', composerReady: '创作说明已准备好。先复制，再到音乐工具中粘贴。', composerCopied: '已复制创作说明。打开音乐工具并粘贴，即可开始制作。', composerCopyFallback: '请复制已选中的创作说明：按 ⌘C 或 Ctrl+C，也可以长按复制。', composerThemeRequired: '请填写歌曲的想法或主题。', composerThemeLimit: '主题最多 1000 个字符。', composerLyricsLimit: '歌词最多 2400 个字符。', composerStyleRequired: '请选择一种音乐风格。', composerDurationRequired: '请选择 1 分钟或 2 分钟。', composerPromptLimit: '创作说明最多 4100 个字符，请缩短主题或歌词。', composerCount: '{count} / 4100 个字符',
       libraryError: '暂时无法载入歌曲列表，请再试一次。', retry: '重新载入', emptyTitle: '还没有歌曲。', emptyCopy: '歌曲上传后，会在这里展示。', noResults: '没有找到这首歌。', noResultsCopy: '试试其他关键词，或看看完整列表。', clearSearch: '查看全部歌曲', home: '回到 MapKAI ↗',
-      studioTitle: '上传歌曲', close: '关闭', checking: '正在打开歌曲工作室…', ownerIntro: '输入 MapKAI 管理密码，开始上传歌曲。', ownerCode: '管理密码', login: '打开工作室', unavailable: '暂时无法上传歌曲，请稍后再试。', uploadIntro: '下载你使用 AI 创作的歌曲，在这里上传，即可加入公开歌曲列表。', chooseFile: '选择歌曲文件', fileFormats: 'MP3 / M4A / WAV · 每首最多 25 MB', preview: '上传前试听', songTitle: '歌名', songLanguage: '歌曲语言', chooseLanguage: '请选择英语、荷兰语或中文。', songDescription: '一句介绍（可选）', titlePlaceholder: '给这首歌一个名字', descriptionPlaceholder: '这首歌的灵感，或你想说的话…', publishNote: '上传的歌曲和 AI 生成标识会公开展示。请确认你有权分享这首作品。', progress: '上传进度', publish: '上传并加入列表',
+      studioTitle: '上传歌曲', close: '关闭', checking: '正在打开歌曲工作室…', ownerIntro: '输入管理密码，然后在 Cloudflare Access 完成身份验证。', ownerCode: '管理密码', login: '打开工作室', unavailable: '暂时无法上传歌曲，请稍后再试。', uploadIntro: '下载你使用 AI 创作的歌曲，在这里上传，即可加入公开歌曲列表。', chooseFile: '选择歌曲文件', fileFormats: 'MP3 / M4A / WAV · 每首最多 25 MB', preview: '上传前试听', songTitle: '歌名', songLanguage: '歌曲语言', chooseLanguage: '请选择英语、荷兰语或中文。', songDescription: '一句介绍（可选）', titlePlaceholder: '给这首歌一个名字', descriptionPlaceholder: '这首歌的灵感，或你想说的话…', publishNote: '上传的歌曲和 AI 生成标识会公开展示。请确认你有权分享这首作品。', progress: '上传进度', publish: '上传并加入列表',
       loading: '正在载入歌曲…', count: '{count} 首歌曲', filteredCount: '{shown} / {count} 首歌曲', playing: '正在播放：{title}', buffering: '正在缓冲：{title}', playSong: '播放', pauseSong: '暂停', loadingSong: '正在缓冲…', retrySong: '点击重试', audioLabel: '播放 {title}', pauseLabel: '暂停 {title}', cancelLabel: '停止载入 {title}', retryLabel: '重新播放 {title}', controlsLabel: '{title} 的播放控制', audioError: '暂时无法播放这首歌，点击卡片重试。', previewAudio: '试听所选歌曲', authenticating: '正在打开工作室…', wrongCode: '管理密码不正确，请再试一次。', loginFailed: '暂时无法打开工作室，请稍后再试。', chooseFirst: '请先选择一首歌曲。', invalidFile: '请选择 MP3、M4A 或 WAV 格式的歌曲。', fileTooLarge: '这首歌超过 25 MB，请选择更小的文件。', emptyFile: '这个文件是空的，请重新选择。', addTitle: '请给这首歌填写一个名字。', uploading: '正在上传歌曲，请保持页面打开…', publishing: '文件已发送，正在加入歌曲列表…', uploaded: '上传成功，已加入公开歌曲列表。你可以继续上传下一首。', uploadedRefresh: '歌曲已上传。暂时无法刷新歌曲列表，请稍后重新载入。', uploadFailed: '上传未完成，请再试一次。', sessionExpired: '请重新输入管理密码，再上传这首歌。', tooMany: '操作太频繁，请稍后再试。', titleLimit: '歌名最多 120 个字。', descriptionLimit: '介绍最多 500 个字。', storageFull: '暂时无法保存这首歌，请稍后再试。', unknownOutcome: '连接中断，无法确认上传结果。请先重新载入歌曲列表，确认歌曲是否已经出现。',
     },
     en: {
+      logoutAll: 'Sign out on all devices', logoutFailed: 'Could not confirm sign-out on all devices. Please try again.', signedOut: 'Signed out on all devices.',
       cadence: '180 steps/min', cadenceArmed: 'Start a song to hear 180 clicks per minute.', cadencePreparing: 'Adding clicks. Wait until you hear them before locking your screen.',
       cadenceReady: 'Clicks are on. You can lock your screen.', cadencePaused: 'Resume to hear music and clicks together.', cadenceFailed: 'Could not add clicks. The original track is selected. Toggle again to retry.',
       carLyrics: 'Car lyrics (trial)', carNoTiming: 'No synchronized timing for this song; the car keeps the song title.', carHint: 'Try showing each lyric in the car’s title field. Updates with the phone locked need testing.', captionLyrics: 'Synchronized MV subtitles', captionHint: 'Approximate subtitle timing; ellipses mark uncertain words. Original written lyrics remain separate.',
@@ -29,7 +31,7 @@
       libraryTools: 'Create & manage', continuousPlay: 'Continuous play', continuousHint: 'Automatically play the next song and repeat the queue', subjectFilter: 'Subject', allSubjects: 'All subjects', tempoFilter: 'Tempo filter', allTempos: 'All tempos', near180: 'Near 180 steps/min', tempoHint: '≈ means an estimate; 90/180 are half/double-time candidates. The filter includes doubled pulses near 90 BPM; running suitability is untested.', sortSongs: 'Sort', sortRank: 'Most popular', sortNumber: 'Number order', sortNewest: 'Newest number', songDetails: 'Song details', detailsLabel: 'Lyrics and details for {title}', fullTitle: 'Full title', playlistOptions: 'Lyrics & settings', continuousOff: 'Continuous play is off. Playback stops after this song.',
       createSong: 'Create a song', composerIntro: 'Prepare a prompt here, then copy and paste it into ElevenLabs. The song is generated in your own music account and uses that account’s credits.', composerPrivacy: 'Your theme and lyrics stay on this page. You choose when to copy and paste them into the music tool.', composerTheme: 'Idea or theme', composerStyle: 'Music style', composerDuration: 'Duration', styleMemphisHipHop: 'Memphis hip-hop', styleRock: 'Rock', styleSymphonic: 'Symphonic', styleFolkRap: 'Folk rap', styleAcoustic: 'Acoustic', durationOne: '1 minute', durationTwo: '2 minutes', composerLyrics: 'Original lyrics (optional)', composerLyricsPlaceholder: 'Leave blank to create original lyrics from your theme.', preparePrompt: 'Prepare prompt', composerPrompt: 'Your creation prompt', copyPrompt: 'Copy prompt', copyingPrompt: 'Copying…', openCreator: 'Open music creator ↗', composerReturn: 'Copy the prompt first, then open the music tool, paste it, and create your song. Download the finished song and return here to upload it through Manage songs.', composerReady: 'Your prompt is ready. Copy it, then paste it into the music tool.', composerCopied: 'Prompt copied. Open the music tool and paste it to begin creating.', composerCopyFallback: 'Copy the selected prompt with ⌘C or Ctrl+C, or press and hold to copy.', composerThemeRequired: 'Add an idea or theme for your song.', composerThemeLimit: 'The theme can have up to 1000 characters.', composerLyricsLimit: 'The lyrics can have up to 2400 characters.', composerStyleRequired: 'Choose a music style.', composerDurationRequired: 'Choose 1 minute or 2 minutes.', composerPromptLimit: 'The prompt can have up to 4100 characters. Shorten the theme or lyrics.', composerCount: '{count} / 4100 characters',
       libraryError: 'The song list could not be loaded. Please try again.', retry: 'Try again', emptyTitle: 'No songs yet.', emptyCopy: 'Songs will appear here once uploaded.', noResults: 'No songs found.', noResultsCopy: 'Try another keyword, or see the full list.', clearSearch: 'See all songs', home: 'Back to MapKAI ↗',
-      studioTitle: 'Upload a song', close: 'Close', checking: 'Opening the music studio…', ownerIntro: 'Enter the MapKAI owner password to upload songs.', ownerCode: 'Owner password', login: 'Open the studio', unavailable: 'Uploads are temporarily unavailable. Please try again later.', uploadIntro: 'Download the song you created with AI, then upload it here to join the public song list.', chooseFile: 'Choose a song file', fileFormats: 'MP3 / M4A / WAV · Up to 25 MB per song', preview: 'Listen before uploading', songTitle: 'Song title', songLanguage: 'Song language', chooseLanguage: 'Choose English, Dutch, or Chinese.', songDescription: 'A few words (optional)', titlePlaceholder: 'Give your song a name', descriptionPlaceholder: 'The inspiration behind this song, or something you want to share…', publishNote: 'Uploaded songs and their AI-generated labels are public. Please make sure you have the right to share this work.', progress: 'Upload progress', publish: 'Upload to the list',
+      studioTitle: 'Upload a song', close: 'Close', checking: 'Opening the music studio…', ownerIntro: 'Enter your owner password, then verify your identity with Cloudflare Access.', ownerCode: 'Owner password', login: 'Open the studio', unavailable: 'Uploads are temporarily unavailable. Please try again later.', uploadIntro: 'Download the song you created with AI, then upload it here to join the public song list.', chooseFile: 'Choose a song file', fileFormats: 'MP3 / M4A / WAV · Up to 25 MB per song', preview: 'Listen before uploading', songTitle: 'Song title', songLanguage: 'Song language', chooseLanguage: 'Choose English, Dutch, or Chinese.', songDescription: 'A few words (optional)', titlePlaceholder: 'Give your song a name', descriptionPlaceholder: 'The inspiration behind this song, or something you want to share…', publishNote: 'Uploaded songs and their AI-generated labels are public. Please make sure you have the right to share this work.', progress: 'Upload progress', publish: 'Upload to the list',
       loading: 'Loading songs…', count: '{count} songs', filteredCount: '{shown} of {count} songs', playing: 'Now playing: {title}', buffering: 'Buffering: {title}', playSong: 'Play', pauseSong: 'Pause', loadingSong: 'Buffering…', retrySong: 'Tap to retry', audioLabel: 'Play {title}', pauseLabel: 'Pause {title}', cancelLabel: 'Stop loading {title}', retryLabel: 'Retry {title}', controlsLabel: 'Playback controls for {title}', audioError: 'This song cannot be played right now. Tap the card to retry.', previewAudio: 'Preview selected song', authenticating: 'Opening the studio…', wrongCode: 'The owner password is incorrect. Please try again.', loginFailed: 'The studio could not be opened. Please try again later.', chooseFirst: 'Choose a song file first.', invalidFile: 'Choose an MP3, M4A, or WAV song file.', fileTooLarge: 'This song is over 25 MB. Please choose a smaller file.', emptyFile: 'This file is empty. Please choose another one.', addTitle: 'Please give your song a title.', uploading: 'Uploading your song. Please keep this page open…', publishing: 'File sent. Adding your song to the list…', uploaded: 'Your song is uploaded and in the public song list. You can upload another.', uploadedRefresh: 'Your song is uploaded. The song list could not be refreshed; please reload it later.', uploadFailed: 'The upload did not finish. Please try again.', sessionExpired: 'Enter the owner password again, then upload your song.', tooMany: 'Too many attempts. Please try again later.', titleLimit: 'The title can have up to 120 characters.', descriptionLimit: 'The description can have up to 500 characters.', storageFull: 'Your song could not be saved right now. Please try again later.', unknownOutcome: 'The connection was interrupted, so we cannot confirm the upload. Reload the song list first to check whether your song is already there.',
     },
   };
@@ -91,6 +93,7 @@
   let cardSequence = 0;
   let previewUrl = null;
   let uploading = false;
+  let signingOut = false;
   let authenticating = false;
   let ownerStatus = null;
   let uploadStatus = null;
@@ -1193,10 +1196,14 @@
     $('progress-label').textContent = uploadSent ? (language === 'zh' ? '正在保存…' : 'Saving…') : `${uploadPercent}%`;
   }
 
-  function setUploading(value) {
-    uploading = value;
+  function setStudioBusy(value) {
     $('upload-form').querySelectorAll('input,textarea,select,button').forEach(element => { element.disabled = value; });
     $('close-studio').disabled = value;
+  }
+
+  function setUploading(value) {
+    uploading = value;
+    setStudioBusy(value);
     $('upload-progress').hidden = !value;
     $('publish-song').textContent = t(value ? (uploadSent ? 'publishing' : 'uploading') : 'publish');
   }
@@ -1284,13 +1291,14 @@
   });
   $('clear-search').addEventListener('click', () => { $('song-search').value = ''; $('subject-filter').value = ''; $('tempo-filter').value = ''; updateLibrary(); $('song-search').focus(); });
   $('retry-library').addEventListener('click', loadLibrary);
-  $('manage-music').addEventListener('click', () => {
+  function openStudio() {
     if (!$('song-lyrics').value.trim() && $('composer-lyrics').value.trim()) $('song-lyrics').value = $('composer-lyrics').value.trim();
     studio.showModal(); checkOwner();
-  });
+  }
+  $('manage-music').addEventListener('click', openStudio);
   $('retry-studio').addEventListener('click', checkOwner);
-  $('close-studio').addEventListener('click', () => { if (!uploading) studio.close(); });
-  studio.addEventListener('cancel', event => { if (uploading) event.preventDefault(); });
+  $('close-studio').addEventListener('click', () => { if (!uploading && !signingOut) studio.close(); });
+  studio.addEventListener('cancel', event => { if (uploading || signingOut) event.preventDefault(); });
   studio.addEventListener('close', () => { authSequence += 1; preview.pause(); $('owner-code').value = ''; });
   preview.addEventListener('play', () => stopOtherPlayers(preview));
   preview.addEventListener('pause', updatePlaying);
@@ -1300,6 +1308,7 @@
     if (authenticating) return;
     const code = $('owner-code').value;
     if (!code) return;
+    const sequence = ++authSequence;
     $('owner-code').value = '';
     authenticating = true;
     $('owner-code').disabled = true;
@@ -1308,10 +1317,14 @@
     setOwnerStatus('authenticating');
     try {
       const data = await jsonRequest('/api/music/auth', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code }) });
+      if (sequence !== authSequence) return;
+      if (data.requiresVerification === true) return location.assign('/api/founder/confirm');
       if (!data.owner) throw new Error('Not authenticated');
       setOwnerStatus(null);
       if (data.uploadConfigured) showUpload(); else { $('owner-form').hidden = true; $('upload-unavailable').hidden = false; }
-    } catch (error) { setOwnerStatus(error.status === 401 ? 'wrongCode' : error.status === 429 ? 'tooMany' : 'loginFailed', 'error'); }
+    } catch (error) {
+      if (sequence === authSequence) setOwnerStatus(error.status === 401 ? 'wrongCode' : error.status === 429 ? 'tooMany' : 'loginFailed', 'error');
+    }
     finally {
       authenticating = false;
       $('owner-code').disabled = false;
@@ -1319,6 +1332,27 @@
       $('owner-login').textContent = t('login');
       if (!$('owner-form').hidden && studio.open) $('owner-code').focus();
     }
+  });
+
+  $('owner-logout').addEventListener('click', async () => {
+    if (signingOut || uploading || $('upload-form').hidden) return;
+    signingOut = true;
+    setStudioBusy(true);
+    setUploadStatus(null);
+    try {
+      const data = await jsonRequest('/api/founder/logout', {
+        method: 'POST', redirect: 'error', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ all: true }),
+      });
+      if (data.ok !== true) throw new Error('Sign-out failed');
+      authSequence += 1;
+      revokePreview();
+      $('selected-file').textContent = '';
+      $('upload-form').reset();
+      $('owner-code').value = '';
+      showOwner();
+      setOwnerStatus('signedOut', 'success');
+    } catch { setUploadStatus('logoutFailed', 'error'); }
+    finally { signingOut = false; setStudioBusy(false); }
   });
 
   $('song-file').addEventListener('change', () => {
@@ -1337,7 +1371,7 @@
 
   $('upload-form').addEventListener('submit', async event => {
     event.preventDefault();
-    if (uploading) return;
+    if (uploading || signingOut) return;
     const file = $('song-file').files[0];
     const title = $('song-title').value.trim();
     const description = $('song-description').value.trim();
@@ -1486,4 +1520,10 @@
   initialVotesReady = musicPreferences?.refresh();
   loadLibrary();
   listening?.refresh();
+  const returnUrl = new URL(location.href);
+  if (returnUrl.searchParams.get('studio') === '1') {
+    returnUrl.searchParams.delete('studio');
+    history.replaceState(history.state, '', returnUrl.pathname + returnUrl.search + returnUrl.hash);
+    openStudio();
+  }
 })();

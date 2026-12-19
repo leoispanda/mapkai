@@ -1,4 +1,6 @@
-import { createFounderAccessCookie, getFounderAccessCode, hasValidFounderAccessCookie, isFounderAccessCode } from '../pdc/_shared.js';
+import { beginFounderVerification } from '../../_shared/founder-access.js';
+import { recordFounderEvent } from '../../_shared/founder-sessions.js';
+import { getFounderAccessCode, hasValidFounderAccessCookie, isFounderAccessCode } from '../pdc/_shared.js';
 import { checkFounderAttempts } from '../_shared/rate-limit.js';
 import { errorResponse, inputError, json, readBoundedBody, requireSameOrigin, uploadConfigured } from './_shared.js';
 
@@ -19,8 +21,10 @@ export async function onRequest({ request, env = {} }) {
       throw inputError('Enter an owner access code.');
     }
     const code = typeof body?.code === 'string' ? body.code.trim() : '';
-    if (!code || code.length > 256 || !isFounderAccessCode(env, code)) throw inputError('The owner access code is incorrect.', 401);
-    const cookie = await createFounderAccessCookie(env, request);
-    return json({ owner: true, uploadConfigured: uploadConfigured(env) }, 200, { 'Set-Cookie': cookie });
+    if (!code || code.length > 256 || !isFounderAccessCode(env, code)) {
+      await recordFounderEvent(env, 'login_failed');
+      throw inputError('The owner access code is incorrect.', 401);
+    }
+    return beginFounderVerification(request, env, 'music');
   } catch (error) { return errorResponse(error, 'Owner sign-in is temporarily unavailable.'); }
 }

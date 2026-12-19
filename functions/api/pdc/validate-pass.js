@@ -1,5 +1,6 @@
+import { beginFounderVerification } from "../../_shared/founder-access.js";
+import { recordFounderEvent } from "../../_shared/founder-sessions.js";
 import {
-  createFounderAccessCookie,
   createPdcSessionCookie,
   ensurePdcTables,
   getPass,
@@ -49,19 +50,14 @@ export async function onRequest({ request, env = {} }) {
   }
 
   if (isFounderAccessCode(env, passCode)) {
-    const founderCookie = await createFounderAccessCookie(env, request);
-    if (!founderCookie) return json({ ok: false, valid: false, message: "Sign-in is temporarily unavailable." }, 503);
-    return json(
-      { ok: true, valid: true, founder_preview: true },
-      200,
-      { "Set-Cookie": founderCookie },
-    );
+    return beginFounderVerification(request, env, "review");
   }
 
   await ensurePdcTables(env.MAPKAI_DB);
   const pass = passCode ? await getPass(env.MAPKAI_DB, passCode) : null;
 
   if (!isPassUsable(pass)) {
+    await recordFounderEvent(env, "login_failed");
     if (pass?.expires_at && new Date(pass.expires_at).getTime() < Date.now() && pass.status !== "expired") {
       await env.MAPKAI_DB.prepare(
         `UPDATE pdc_access_passes SET status = 'expired' WHERE pass_code = ? AND status != 'used'`,

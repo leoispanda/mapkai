@@ -1,3 +1,4 @@
+import { recordFounderEvent } from '../../_shared/founder-sessions.js';
 import { validateAudio } from './_audio-validation.js';
 import { GENERATION_PROVIDER, InvalidTrackMetadata, MAX_MUSIC_UPLOAD_BYTES, SONG_LANGUAGES, TRACK_PREFIX, TRACK_SCHEMA, TRACK_ID_PATTERN, audioKey, errorResponse, inputError, json, metadataKey,
   musicBucket, normalizeLyrics, publicTrack, readBoundedBody, readTrack, requireOwner } from './_shared.js';
@@ -85,6 +86,7 @@ async function uploadTrack(request, env) {
     onlyIf: { etagDoesNotMatch: '*' }, httpMetadata: { contentType: 'application/json; charset=utf-8' },
   });
   if (!published) throw new Error('Track publication did not complete.');
+  await recordFounderEvent(env, 'upload');
   return json({ track: publicTrack(track) }, 201);
 }
 

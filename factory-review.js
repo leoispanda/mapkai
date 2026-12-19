@@ -10,6 +10,7 @@ const scoreLabels = [
 ];
 let selected = null;
 let saving = false;
+let signingOut = false;
 const pendingCommands = new Map();
 const duration = seconds => Number.isFinite(seconds) ? Math.floor(seconds / 60) + ':' + String(Math.floor(seconds) % 60).padStart(2, '0') : 'Unknown duration';
 function message(text, error = false) { byId('status').textContent = text; byId('status').classList.toggle('error', error); }
@@ -52,10 +53,27 @@ function selectVideo(item, button) {
   byId('review-status').textContent = local.recordedAt ? 'Local draft from ' + new Date(local.recordedAt).toLocaleString() : item.humanReview ? 'Saved · ' + item.humanReview.status + ' · revision ' + item.humanReview.revision : 'Not reviewed yet.';
   byId('viewer').hidden = false;
 }
+function showLogin(text) {
+  byId('library').hidden = true;
+  byId('viewer').hidden = true;
+  selected = null;
+  pendingCommands.clear();
+  const player = byId('player');
+  player.pause();
+  player.removeAttribute('src');
+  player.load();
+  byId('review').reset();
+  for (const id of ['video-list', 'links', 'summary', 'field-title', 'video-meta', 'provenance', 'review-status']) {
+    byId(id).replaceChildren();
+  }
+  byId('access-code').value = '';
+  byId('login').hidden = false;
+  message(text);
+}
 async function loadLibrary() {
   try {
     const response = await fetch('/api/factory/videos', { credentials: 'same-origin', cache: 'no-store' });
-    if (response.status === 401) { byId('login').hidden = false; byId('library').hidden = true; message('Sign in to view the private library.'); return; }
+    if (response.status === 401) return showLogin('Sign in to view the private library.');
     const data = await response.json();
     if (!response.ok) throw new Error(data.error || 'Video library unavailable.');
     byId('login').hidden = true; byId('library').hidden = false; byId('video-list').replaceChildren();
@@ -75,10 +93,27 @@ byId('login').addEventListener('submit', async event => {
     const pass = byId('access-code').value; byId('access-code').value = '';
     const response = await fetch('/api/pdc/validate-pass', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pass }) });
     const data = await response.json();
-    if (!data.founder_preview) throw new Error('Founder access code was not accepted.');
+    if (response.status === 200 && data.requiresVerification === true) return location.assign('/api/founder/confirm');
+    if (!response.ok || !data.founder_preview) throw new Error('Founder access code was not accepted.');
     await loadLibrary();
   } catch (error) { message(error.message, true); }
   finally { button.disabled = false; }
+});
+byId('founder-logout').addEventListener('click', async event => {
+  if (saving || signingOut || byId('library').hidden) return;
+  const button = event.currentTarget;
+  signingOut = true;
+  button.disabled = true;
+  try {
+    const response = await fetch('/api/founder/logout', {
+      method: 'POST', credentials: 'same-origin', redirect: 'error', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ all: true }), signal: AbortSignal.timeout(20000),
+    });
+    if (!response.ok || (await response.json()).ok !== true) throw new Error('Sign-out failed');
+    showLogin('Signed out on all devices.');
+    byId('access-code').focus();
+  } catch { message('Could not confirm sign-out on all devices. Please try again.', true); }
+  finally { signingOut = false; button.disabled = false; }
 });
 byId('save-draft').addEventListener('click', () => {
   if (!selected) return;
@@ -87,10 +122,11 @@ byId('save-draft').addEventListener('click', () => {
 });
 byId('review').addEventListener('submit', async event => {
   event.preventDefault();
-  if (!selected || saving || !byId('review').reportValidity()) return;
+  if (!selected || saving || signingOut || !byId('review').reportValidity()) return;
   const item = selected, draft = reviewData();
   if (draft.decision === 'Undecided') { byId('review-status').textContent = 'Choose Accept or Regenerate, or save a draft.'; return; }
   saving = true;
+  byId('founder-logout').disabled = true;
   const button = event.submitter; button.disabled = true;
   try {
     try { localStorage.setItem(draftKey(item), JSON.stringify(draft)); } catch {}
@@ -117,7 +153,7 @@ byId('review').addEventListener('submit', async event => {
     item.listButton.querySelector('small').textContent = duration(item.videoDuration) + ' · ' + data.record.status;
     if (selected.id === item.id) byId('review-status').textContent = 'Saved · ' + data.record.status + ' · revision ' + data.revision;
   } catch (error) { if (selected?.id === item.id) byId('review-status').textContent = error.message; }
-  finally { saving = false; button.disabled = false; }
+  finally { saving = false; button.disabled = false; byId('founder-logout').disabled = false; }
 });
 byId('export-review').addEventListener('click', () => {
   if (!selected || !byId('review').reportValidity()) return;

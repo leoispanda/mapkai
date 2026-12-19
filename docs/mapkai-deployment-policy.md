@@ -25,3 +25,13 @@ Cloudflare build-watch exclusions are `docs/*`, `review/*`, `question-banks/*`, 
 For the 2026-10-03 incident, commit `1a57f54` changed only question-bank material, but automatic Git deployment used the older v0.1.225 public snapshot and replaced the newer directly uploaded v0.1.291 site. Production was restored to the verified successful deployment `2d8054fa-aa85-4006-adce-7154abba9d7f`. The v0.1.291 website, approved stories, API sources and editable build inputs are synchronized into Git in the recovery commit.
 
 The restoration evidence and complete public hash inventory are in [the recovery manifest](releases/mapkai-restoration-2026-10-04.json). Keep unrelated pending work outside a recovery commit. Preserve production snapshot bytes during restoration; asset-version generation can be verified in an isolated directory.
+
+## Founder sign-in and preview isolation
+
+Keep production on main. Automatic previews are limited to `codex/preview-*` and `preview/*`. Use the separate preview D1 databases and R2 bucket from `env.preview`. Initialize only the empty preview budget database with `tools/cloudflare-cost-guard/shared/schema.sql`. Preview has no production secrets or AI binding. Check actual bindings on a successful preview before releasing configuration changes. Keep the owner-only Access policy on `*.mapkai.pages.dev` in place because historical deployments retain their original bindings.
+
+The two Founder sign-in forms on www.mapkai.com start a five-minute check. Only the exact `/api/founder/confirm` path uses the Founder Access application. Keep its owner-only email policy and independent MFA enabled. Enroll a backup authenticator in Cloudflare Access. If enrollment takes longer than five minutes, return to the sign-in form and start again. On recovery, use Cloudflare's administrator MFA reset for the affected identity and keep verification enabled.
+
+The Access team issuer (HTTPS URL without trailing slash), application audience and verified email must match the three production secrets described in the README. A change to these settings or to the Founder code invalidates existing sessions on deployment. Sign out on all devices from Music Studio or Video Review to revoke MapKAI sessions immediately. Cloudflare Access has its own identity session.
+
+Verify that public pages load anonymously, both retired email routes return 410, and a signed-out request for the Founder confirmation page goes to Access. Test complete logins with synthetic identities using `node --test scripts/founder-*.test.mjs scripts/phase1-api-guards.test.mjs`. An actual owner must complete enrollment on their own device. Avoid rolling back to a build that accepts legacy Founder cookies.

@@ -19,25 +19,30 @@ Open:
 http://127.0.0.1:3000
 ```
 
-When `RESEND_API_KEY` is not set locally, the server returns a temporary dev code in the browser so you can test the login flow without sending email.
+Email sign-in has been retired. The local server and Cloudflare Pages return HTTP 410 for `/api/auth/start` and `/api/auth/verify`. Neither route sends mail or issues a session.
 
 ## Cloudflare Deployment
 
 MapKAI is set up for Cloudflare Pages:
 
 - Static site output: `public`
-- Pages Functions: `functions/api/auth/start.js` and `functions/api/auth/verify.js`
+- Pages Functions: `functions/`
 - Config: `wrangler.toml`
 
-Set these Cloudflare Pages environment variables:
+Configure Founder access and PDC sessions in Cloudflare Pages. PDC uses `AUTH_SECRET` as a fallback if `MAPKAI_PDC_SESSION_SECRET` is unset.
 
 ```bash
-RESEND_API_KEY=your_resend_api_key
-EMAIL_FROM="MapKAI <your_verified_sender@mapkai.com>"
 AUTH_SECRET=generate_a_long_random_secret
 MAPKAI_FOUNDER_ACCESS_CODE=generate_a_private_founder_code
 MAPKAI_PDC_SESSION_SECRET=generate_a_long_random_secret
+MAPKAI_FOUNDER_ACCESS_AUD=access_application_audience
+MAPKAI_FOUNDER_ACCESS_ISSUER=https://your-team.cloudflareaccess.com
+MAPKAI_FOUNDER_ACCESS_EMAIL=verified_owner_email
 ```
+
+Keep these values in production secrets. See [Founder sign-in and preview isolation](docs/mapkai-deployment-policy.md#founder-sign-in-and-preview-isolation) before changing an Access application.
+
+The EMBA Club application form can still send notifications through Resend after a successful save. Configure `RESEND_API_KEY` and `EMAIL_FROM` for those notifications. An optional `ADMIN_EMAIL` receives a copy.
 
 Build settings in Cloudflare Pages:
 

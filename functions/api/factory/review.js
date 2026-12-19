@@ -1,3 +1,4 @@
+import { recordFounderEvent } from '../../_shared/founder-sessions.js';
 import { authorize, factoryMedia, readCatalog, responseJson, safeItem } from './_media.js';
 import { readReview, reviewKey, reviewTransition, validateReview } from './_reviews.js';
 import { costResponse } from '../../_shared/cost-guard.js';
@@ -51,6 +52,7 @@ export async function onRequest({ request, env }) {
     // Decision and queue transition are one conditional write, so they cannot diverge.
     const saved = await bucket.put(reviewKey(item), JSON.stringify(record), { onlyIf: etag ? { etagMatches: etag } : { etagDoesNotMatch: '*' }, httpMetadata: { contentType: 'application/json', cacheControl: 'private, no-store' } });
     if (!saved) return responseJson({ error: 'A concurrent review was saved first. Reload before saving.' }, 409);
+    await recordFounderEvent(env, 'review');
     return responseJson({ record, revision: record.revision });
   } catch (error) { return costResponse(error) || responseJson({ error: 'Review storage temporarily unavailable. Your local draft is retained.' }, 503); }
 }

@@ -18,3 +18,19 @@ binding = "AI"
 [[r2_buckets]]
 binding = "MAPKAI_REVIEW_MEDIA"
 bucket_name = "mapkai-video-review"
+
+# Pages previews must never point at live records or the shared media ledger.
+# Keep the preview IAM policy and branch allowlist in Cloudflare Access / Pages.
+[[env.preview.d1_databases]]
+binding = "MAPKAI_DB"
+database_name = "mapkai-preview"
+database_id = "64960469-b1f4-4bbd-99fd-522270e84b1b"
+
+[[env.preview.d1_databases]]
+binding = "CLOUDFLARE_COST_DB"
+database_name = "mapkai-preview-budget"
+database_id = "9223081d-b9f3-4dca-919c-d7c56ff9b965"
+
+[[env.preview.r2_buckets]]
+binding = "MAPKAI_REVIEW_MEDIA"
+bucket_name = "mapkai-preview-media"
