@@ -71,3 +71,35 @@ test('the first receipt is empty and duplicate request IDs cannot displace an ex
   await settle(null);
   assert.equal((await a.summary()).remainingUsd, 10);
 });
+
+test('a late settlement and a missing receipt both stay with the day of reservation', async t => {
+  const db = sqliteBinding();
+  t.after(() => db.sqlite.close());
+  const meeting = crypto.randomUUID(), receipt = crypto.randomUUID();
+  const old = await astraLedger(db, meeting, crypto.randomUUID(), receipt);
+  const oneDollar = 'x'.repeat(75904);
+  const settleLate = await old.reserve(oneDollar, 5000);
+  for (let i = 0; i < 9; i++) await old.reserve(oneDollar, 5000);
+  assert.equal((await old.summary()).limitReached, true);
+  await assert.rejects(old.checkCapacity(oneDollar, 5000), { code: 'ASTRA_BUDGET_LIMIT' });
+  db.sqlite.exec("UPDATE pdc_astra_calls SET created_at = unixepoch('now','start of day') - 1");
+  const current = await astraLedger(db, '', '');
+  const visitor = await astraLedger(db, crypto.randomUUID(), crypto.randomUUID(), crypto.randomUUID());
+  assert.equal((await current.summary()).remainingUsd, 10);
+  await visitor.checkCapacity(oneDollar, 5000);
+  const settleNew = await visitor.reserve(oneDollar, 5000);
+  db.sqlite.exec("UPDATE pdc_astra_calls SET created_at = unixepoch('now','start of day') WHERE created_at >= unixepoch('now','start of day')");
+  await settleLate({ input_tokens: 10000, output_tokens: 1000 });
+  assert.equal((await current.summary()).remainingUsd, 9);
+  await settleNew({ input_tokens: 1000, output_tokens: 100 });
+  const day = await current.summary();
+  assert.equal(day.remainingUsd, 9.988);
+  assert.equal(day.spentUsd, 0.012);
+  assert.equal(day.meetingUsd, 0);
+  assert.equal(day.heldUsd, 0);
+  assert.equal(day.limitReached, false);
+  const previous = await old.summary();
+  assert.equal(previous.meetingUsd, 0.12);
+  assert.equal(previous.meetingHeldUsd, 9);
+  assert.equal(previous.remainingUsd, day.remainingUsd);
+});

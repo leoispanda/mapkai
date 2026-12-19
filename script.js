@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.479";
+const appVersion = "0.1.480";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -303,26 +303,24 @@ const uiText = {
     pdcQuestionPlaceholder: "Write one question you want to examine.",
     pdcCharactersRemaining: (count) => `${count} characters left`,
     pdcStartStandard: "Start council",
-    astraOwner: "Founder only · GPT-6.3 Astra",
-    astraCheck: "Checking access and trial balance…",
-    astraLogin: "Sign in as the founder and complete Cloudflare verification in the new tab. Then return here to verify access.",
-    astraSignIn: "Founder sign-in",
-    astraVerify: "Check access",
+    astraTitle: "GPT-6.3 Astra",
+    astraOpen: "Try GPT-6.3 Astra",
+    astraGemini: "Use free Gemini",
+    astraCheck: "Checking today’s budget…",
     astraRefresh: "Refresh costs",
-    astraPrivacy: "OpenAI receives your question and meeting context. Each stage uses the shared trial budget. Check the AI’s advice before acting.",
-    astraMeeting: "This meeting",
-    astraLast: "Latest meeting",
-    astraSpent: "Spent to date",
-    astraRemaining: "Trial balance",
-    astraBudget: amount => `All meetings share a ${amount} trial budget. Costs are estimated from API usage. Account credits are tracked separately.`,
-    astraCredits: "OpenAI account credits",
+    astraPrivacy: "OpenAI receives your question and meeting context. This tab keeps a random receipt for your latest meeting. Avoid sharing sensitive details.",
+    astraMeeting: "Your meeting",
+    astraLast: "Your last meeting",
+    astraSpent: "Spent today · sitewide",
+    astraRemaining: "Left today · sitewide",
+    astraBudget: amount => `Everyone shares ${amount} per day. Resets at 00:00 UTC. Costs are estimated from API usage.`,
     astraTokens: (calls, input, output) => `${calls} API calls · ${input} input and ${output} output tokens`,
-    astraHeld: (total, meeting) => `${total} pending verification, including ${meeting} for this meeting. The trial balance already excludes these holds.`,
+    astraHeld: (total, meeting) => `Pending verification · ${total} sitewide today · ${meeting} for this meeting. Today’s holds are deducted from the available budget.`,
     astraStale: "Costs may have changed. Refresh before retrying to check for charges.",
-    astraBudgetLimit: "The remaining trial budget cannot cover this request. No further call was made.",
+    astraBudgetLimit: "Today’s limit has been reached.",
     astraDuplicate: "This request was already received. Refresh costs before retrying.",
-    astraUnavailable: "The private service is unavailable. Try again later.",
-    astraQuota: "OpenAI has reached an account limit. Check your API credits.",
+    astraUnavailable: "Astra is unavailable. Try again later.",
+    astraQuota: "OpenAI is at its usage limit. Try again later.",
     astraUsagePending: "Usage is pending verification. Refresh costs before trying again.",
     pdcBackToOptions: "Back to PDC",
     pdcCheckingAccess: "Preparing your question...",
@@ -774,7 +772,8 @@ const uiText = {
     aiTransparencyTitle: "How AI is used at MapKAI",
     aiTransparencyLead: "MapKAI combines fixed rules, prepared material, and AI services. This page shows where a model may be involved, where it is not, and how to read the labels.",
     aiTransparencyWhereTitle: "Where AI may be involved",
-    aiTransparencyPdc: "PDC is free and open to everyone. AI drafts its council discussions and summaries. The optional example uses content stored in advance.",
+    pdcAstraEntry: "Discuss with GPT-6.3 Astra",
+    aiTransparencyPdc: "PDC is free and open to everyone. Gemini or GPT-6.3 Astra drafts the discussion and summary. All visitors share the daily Astra budget. The optional example uses prepared content.",
     aiTransparencyFallback: "If live PDC generation fails, the interface reports the error and lets you retry. Prepared PDC content is used only in the demo.",
     aiTransparencySpeaking: "Speaking Studio uses Google Gemini for its AI conversation partner Kai and AI-assisted conversation summaries. Its notices explain what you send to that service.",
     aiTransparencyLearning: "AI may assist learning material and framework stories. Prepared content describes when material was stored, not whether a person has reviewed it. Automated AI reviews alone are not human review.",
@@ -820,7 +819,7 @@ const uiText = {
     privacyTechP1: "Basic technical logs may exist through hosting and security providers such as Cloudflare.",
     privacyTechP2: "A browser visitor ID supports aggregate visit counts and article ratings. Submitting a rating sends that ID, the rating, the article path and the interface language to MapKAI.",
     privacyServicesTitle: "AI tools and listening statistics",
-    privacyAiData: "PDC sends your question and relevant discussion context to Google Gemini. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.",
+    privacyAiData: "PDC sends your question and relevant discussion context to Google Gemini by default, or to OpenAI when you choose GPT-6.3 Astra. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.",
     privacyMusicData: "Music sends a random playback session ID, the song ID and progress to count plays, completion and skips. Votes and article ratings contribute to shared totals. Clearing browser data removes local records. Contact MapKAI about server records.",
     privacyFutureTitle: "Future changes",
     privacyFutureP1: "If MapKAI introduces new features, accounts, or data practices in the future, this page should be updated clearly.",
@@ -954,26 +953,24 @@ const uiText = {
     pdcQuestionPlaceholder: "写下一个你想认真思考的问题。",
     pdcCharactersRemaining: (count) => `还可以输入 ${count} 个字符`,
     pdcStartStandard: "开始讨论",
-    astraOwner: "站主专用 · GPT-6.3 Astra",
-    astraCheck: "正在核验站主身份和试用余额……",
-    astraLogin: "请在新标签页登录站主账号，完成 Cloudflare 验证后回到这里重新核验。",
-    astraSignIn: "站主登录",
-    astraVerify: "重新核验",
+    astraTitle: "GPT-6.3 Astra",
+    astraOpen: "试用 GPT-6.3 Astra",
+    astraGemini: "切换到免费 Gemini",
+    astraCheck: "正在查询今日预算……",
     astraRefresh: "刷新账单",
-    astraPrivacy: "问题和会议上下文将发送给 OpenAI。各阶段共用试用预算，AI 建议请在行动前核对。",
-    astraMeeting: "本场费用",
-    astraLast: "最近一场费用",
-    astraSpent: "累计已用",
-    astraRemaining: "剩余试用预算",
-    astraBudget: amount => `所有会议共用 ${amount} 试用预算。费用按 API 用量估算，账户余额请在 OpenAI 核对。`,
-    astraCredits: "查看 OpenAI 账户赠额",
+    astraPrivacy: "问题和会议上下文将发送给 OpenAI。此标签页仅保留最近一场的随机账单凭证。请勿填写敏感信息。",
+    astraMeeting: "我的本场费用",
+    astraLast: "我的上一场费用",
+    astraSpent: "全站今日已用",
+    astraRemaining: "全站今日剩余",
+    astraBudget: amount => `全站所有人每天共享 ${amount}，每天 UTC 00:00 重置。费用按 API 用量估算。`,
     astraTokens: (calls, input, output) => `${calls} 次 API 调用 · 输入 ${input}、输出 ${output} Token`,
-    astraHeld: (total, meeting) => `共预留 ${total} 待核实，其中本场 ${meeting}。可用预算已扣除预留金额。`,
+    astraHeld: (total, meeting) => `全站今日预留 ${total}，本场累计预留 ${meeting}，费用待核实。可用预算已扣除今日预留金额。`,
     astraStale: "账单可能有变化，重试前请刷新核对是否已计费。",
-    astraBudgetLimit: "剩余试用预算不足以覆盖这次请求，已停止后续调用。",
+    astraBudgetLimit: "今天已经到了限额了",
     astraDuplicate: "此请求已收到，重试前请先刷新账单。",
-    astraUnavailable: "私有服务暂时不可用，请稍后重试。",
-    astraQuota: "OpenAI 账户达到用量上限，请核对 API 额度。",
+    astraUnavailable: "Astra 暂时不可用，请稍后重试。",
+    astraQuota: "OpenAI 暂时达到用量上限，请稍后重试。",
     astraUsagePending: "调用费用待核实，请先刷新账单再重试。",
     pdcBackToOptions: "返回 PDC 选项",
     pdcCheckingAccess: "正在准备问题输入……",
@@ -1422,7 +1419,8 @@ const uiText = {
     aiTransparencyTitle: "MapKAI 如何使用 AI",
     aiTransparencyLead: "MapKAI 将固定规则、预先准备的内容和 AI 服务结合起来。本页说明哪些地方可能使用模型、哪些地方没有使用模型，以及如何理解内容标签。",
     aiTransparencyWhereTitle: "可能使用 AI 的地方",
-    aiTransparencyPdc: "PDC 免费向所有人开放。AI 会生成委员会讨论和总结草稿，可选的案例使用提前准备的内容。",
+    pdcAstraEntry: "用 GPT-6.3 Astra 开会",
+    aiTransparencyPdc: "PDC 免费向所有人开放。Gemini 或 GPT-6.3 Astra 会生成委员会讨论和总结。所有访客共享 Astra 每日额度。演示使用提前准备的案例。",
     aiTransparencyFallback: "如果实时 PDC 生成失败，界面会说明错误并支持重试。预先准备的 PDC 内容只用于演示。",
     aiTransparencySpeaking: "英语对话中的 AI 伙伴 Kai 及 AI 辅助生成的对话回顾使用 Google Gemini。功能提示会说明哪些内容会发送给该服务。",
     aiTransparencyLearning: "学习材料和思维框架故事可能由 AI 辅助制作。预先准备内容说明材料提前保存，并不代表已经人工复核。仅由 AI 自动完成的审查，也不等同于人工复核。",
@@ -1468,7 +1466,7 @@ const uiText = {
     privacyTechP1: "托管和安全服务提供方，例如 Cloudflare，可能产生基础技术日志。",
     privacyTechP2: "浏览器访客标识用于访问统计和文章评分。提交评分时，MapKAI 会收到该标识、评分、文章路径与界面语言。",
     privacyServicesTitle: "AI 工具与收听统计",
-    privacyAiData: "PDC 会把你的问题和相关讨论上下文发送给 Google Gemini。Speaking Studio 会把语音和你提供的背景发送给 Gemini。生成回顾时，MapKAI 会把对话文字发送给 Gemini。",
+    privacyAiData: "PDC 默认将问题和相关讨论上下文发送给 Google Gemini。选择 GPT-6.3 Astra 时，这些内容会发送给 OpenAI。Speaking Studio 会把语音和你提供的背景发送给 Gemini。生成回顾时，MapKAI 会把对话文字发送给 Gemini。",
     privacyMusicData: "音乐会发送随机播放会话标识、歌曲编号和播放进度，用于计算播放、听完和切歌次数。歌曲投票和文章评价会计入共享统计。清除浏览器数据可移除本机记录。如需查询服务器上的记录，请联系 MapKAI。",
     privacyFutureTitle: "未来变化",
     privacyFutureP1: "如果 MapKAI 未来引入新功能、账户或新的数据实践，本页面应清楚更新。",
@@ -12849,7 +12847,7 @@ async function loadFounderMessages() {
   }
 }
 
-function clearPdcPrivateState() {
+function clearPdcProviderState() {
   cancelPdcGenerationRequest();
   pdcGenerationRequest = null;
   clearPdcPlaybackTimer();
@@ -12863,11 +12861,29 @@ function isPdcAstraRoute() {
     && new URLSearchParams(window.location.search).get("astra") === "1";
 }
 
+function createPdcAstraState() {
+  const state = { meetingId: "", receiptId: "", billing: null, loading: false };
+  try {
+    const saved = JSON.parse(browserSessionStorage.getItem("mapkaiPdcAstraReceipt"));
+    const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+    if (uuid.test(saved?.meetingId) && uuid.test(saved?.receiptId) && saved.meetingId !== saved.receiptId) {
+      state.meetingId = saved.meetingId;
+      state.receiptId = saved.receiptId;
+    }
+  } catch { /* Ignore malformed receipts. */ }
+  return state;
+}
+
+function pdcAstraReceiptHeaders(astra) {
+  return astra.meetingId ? { "X-PDC-Meeting-ID": astra.meetingId, "X-PDC-Receipt-ID": astra.receiptId } : {};
+}
+
 function acceptPdcAstraBill(astra, billing) {
-  if (!billing || (astra.meetingId && billing.meetingId !== astra.meetingId)) return false;
+  if (!billing || (billing.meetingId ?? "") !== astra.meetingId) return false;
   const amounts = ["meetingUsd", "spentUsd", "remainingUsd", "budgetUsd", "heldUsd", "meetingHeldUsd", "calls", "inputTokens", "outputTokens"];
   if (!amounts.every(key => Number.isFinite(billing[key]) && billing[key] >= 0)) return false;
   astra.billing = billing;
+  astra.limited = billing.limitReached === true || billing.remainingUsd === 0;
   astra.stale = false;
   return true;
 }
@@ -12878,24 +12894,16 @@ async function refreshPdcAstraBill() {
   astra.loading = true;
   renderPdcPilot();
   try {
-    const headers = { "X-MapKAI-Founder": "true" };
-    if (astra.meetingId) headers["X-PDC-Meeting-ID"] = astra.meetingId;
     const response = await fetch("/api/pdc/astra", {
-      headers, credentials: "same-origin", cache: "no-store", redirect: "error", signal: AbortSignal.timeout(15000),
+      headers: pdcAstraReceiptHeaders(astra), credentials: "omit", cache: "no-store", redirect: "error", signal: AbortSignal.timeout(15000),
     });
-    if (response.status === 401 || response.status === 403) {
-      astra.billing = null;
-      astra.signIn = true;
-      return;
-    }
     const data = await response.json();
     if (!response.ok || data.ok !== true || !acceptPdcAstraBill(astra, data.billing)) throw new Error("BILL_UNAVAILABLE");
-    if (astra.signIn && pdcState.astra === astra) {
-      pdcState.message = "";
-      pdcState.phaseMessage = "";
-      pdcState.finalRecapError = "";
+    if (pdcState.astra === astra && !astra.limited) {
+      for (const key of ["message", "phaseMessage", "finalRecapError"]) {
+        if (pdcState[key] === t("astraBudgetLimit")) pdcState[key] = "";
+      }
     }
-    astra.signIn = false;
   } catch {
     astra.stale = true;
   } finally {
@@ -12904,14 +12912,17 @@ async function refreshPdcAstraBill() {
   }
 }
 
-function renderPdcAstraAccess(astra) {
-  const notice = astra.loading ? "astraCheck" : astra.signIn ? "astraLogin" : "astraUnavailable";
+function renderPdcProviderLink() {
+  const target = pdcState.astra ? "" : "astra=1&amp;";
+  return `<a class="button secondary" href="/toolbox/pdc/session?${target}lang=${currentLanguage}">${escapeHtml(t(pdcState.astra ? "astraGemini" : "astraOpen"))}</a>`;
+}
+
+function renderPdcAstraStatus(astra) {
   return `<section class="pdc-card" aria-live="polite">
     <p class="eyebrow">MapKAI PDC</p>
-    <h1>${escapeHtml(t("astraOwner"))}</h1>
-    <p class="pdc-status">${escapeHtml(t(notice))}</p>
-    ${!astra.loading && astra.signIn ? `<a class="button primary" href="/factory-review" target="_blank" rel="noopener noreferrer">${escapeHtml(t("astraSignIn"))}</a>` : ""}
-    ${!astra.loading ? `<button class="button secondary" type="button" data-pdc-astra-refresh>${escapeHtml(t("astraVerify"))}</button>` : ""}
+    <h1>${escapeHtml(t("astraTitle"))}</h1>
+    <p class="pdc-status">${escapeHtml(t(astra.loading ? "astraCheck" : "astraUnavailable"))}</p>
+    ${!astra.loading ? `<button class="button secondary" type="button" data-pdc-astra-refresh>${escapeHtml(t("astraRefresh"))}</button> ${renderPdcProviderLink()}` : ""}
   </section>`;
 }
 
@@ -12921,11 +12932,11 @@ function renderPdcAstraBill() {
   if (!bill) return "";
   const usd = value => value.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 7 });
   const current = !astra.meetingId || astra.meetingId === bill.meetingId;
-  const last = !astra.meetingId && bill.meetingId;
+  const last = !astra.openingQuestion && bill.meetingId;
   const busy = astra.loading || pdcState.status === "generating" || pdcState.phaseLoading || pdcState.finalRecapLoading;
-  return `<section class="pdc-astra-bill" aria-label="${escapeHtml(t("astraOwner"))}">
+  return `<section class="pdc-astra-bill" aria-label="${escapeHtml(t("astraTitle"))}">
     <div class="pdc-astra-head">
-      <strong>${escapeHtml(t("astraOwner"))}</strong>
+      <strong>${escapeHtml(t("astraTitle"))}</strong>
       <button type="button" data-pdc-astra-refresh ${busy ? "disabled" : ""}>${escapeHtml(t(astra.loading ? "astraCheck" : "astraRefresh"))}</button>
     </div>
     <dl aria-live="polite">
@@ -12934,26 +12945,25 @@ function renderPdcAstraBill() {
       <div><dt>${escapeHtml(t("astraRemaining"))}</dt><dd>${usd(bill.remainingUsd)}</dd></div>
     </dl>
     ${current && bill.calls ? `<p>${escapeHtml(t("astraTokens", ...[bill.calls, bill.inputTokens, bill.outputTokens].map(n => n.toLocaleString("en-US"))))}</p>` : ""}
-    ${bill.heldUsd ? `<p role="status">${escapeHtml(t("astraHeld", usd(bill.heldUsd), current ? usd(bill.meetingHeldUsd) : "—"))}</p>` : ""}
+    ${bill.heldUsd || (current && bill.meetingHeldUsd) ? `<p role="status">${escapeHtml(t("astraHeld", usd(bill.heldUsd), current ? usd(bill.meetingHeldUsd) : "—"))}</p>` : ""}
     ${astra.stale ? `<p role="status">${escapeHtml(t("astraStale"))}</p>` : ""}
-    ${bill.remainingUsd === 0 ? `<p role="status">${escapeHtml(t("astraBudgetLimit"))}</p>` : ""}
-    <p>${escapeHtml(t("astraBudget", usd(bill.budgetUsd)))} <a href="https://platform.openai.com/settings/organization/billing/credit-grants" target="_blank" rel="noopener noreferrer">${escapeHtml(t("astraCredits"))}</a></p>
+    ${astra.limited ? `<p role="status">${escapeHtml(t("astraBudgetLimit"))}</p>` : ""}
+    <p>${escapeHtml(t("astraBudget", usd(bill.budgetUsd)))}</p>
   </section>`;
 }
 
 async function initPdcPilotPage() {
   if (normalizeRoute(window.location.pathname) !== "/toolbox/pdc/session") return;
   replacePdcPilotUrl();
-  // The URL requests a private view. Only the server can authorize it.
-  const privateView = isPdcAstraRoute();
-  if (privateView !== Boolean(pdcState.astra)) {
-    clearPdcPrivateState();
-    if (privateView) pdcState.astra = { meetingId: "", billing: null, loading: false };
+  const astraView = isPdcAstraRoute();
+  if (astraView !== Boolean(pdcState.astra)) {
+    clearPdcProviderState();
+    if (astraView) pdcState.astra = createPdcAstraState();
   }
   if (pdcState.status === "idle" || !pdcState.valid) {
-    const question = privateView ? "" : globalThis.MapKAISubjectPractice?.fromHash(window.location.hash || "", "pdc", currentLanguage) || "";
+    const question = astraView ? "" : globalThis.MapKAISubjectPractice?.fromHash(window.location.hash || "", "pdc", currentLanguage) || "";
     resetPdcSessionState({ question, status: "ready", message: "" });
-    if (privateView) return refreshPdcAstraBill();
+    if (astraView) return refreshPdcAstraBill();
   }
   renderPdcPilot();
 }
@@ -12962,7 +12972,7 @@ function renderPdcPilot() {
   const root = document.querySelector("[data-pdc-root]");
   if (!root) return;
   if (pdcState.astra && !pdcState.astra.billing) {
-    root.innerHTML = renderPdcAstraAccess(pdcState.astra);
+    root.innerHTML = renderPdcAstraStatus(pdcState.astra);
     return;
   }
   const visibleRecap = pdcState.recap;
@@ -12986,14 +12996,15 @@ function renderPdcPilot() {
   }
   const remaining = 1200 - pdcState.question.length;
   root.innerHTML = pdcShellTemplate(`
+    ${renderPdcProviderLink()}
     <label class="pdc-question-label">
       <span>${escapeHtml(t("pdcQuestionLabel"))}</span>
       <textarea data-pdc-question maxlength="1200" rows="6" placeholder="${escapeHtml(t("pdcQuestionPlaceholder"))}">${escapeHtml(pdcState.question)}</textarea>
     </label>
     <p class="pdc-count">${escapeHtml(t("pdcCharactersRemaining", remaining))}</p>
-    <button class="button primary" type="button" data-pdc-start ${pdcState.astra?.loading || pdcState.astra?.billing?.remainingUsd === 0 ? "disabled" : ""}>${escapeHtml(t("pdcStartStandard"))}</button>
+    <button class="button primary" type="button" data-pdc-start ${pdcState.astra?.loading || pdcState.astra?.limited ? "disabled" : ""}>${escapeHtml(t("pdcStartStandard"))}</button>
     ${pdcState.astra ? "" : `<button class="button secondary" type="button" data-pdc-watch-demo>${escapeHtml(t("pdcWatchDemo"))}</button>`}
-    ${pdcState.message ? `<p class="pdc-status" role="status">${escapeHtml(pdcState.message)}</p>` : ""}
+    ${pdcState.message && !(pdcState.astra?.limited && pdcState.message === t("astraBudgetLimit")) ? `<p class="pdc-status" role="status">${escapeHtml(pdcState.message)}</p>` : ""}
   `);
 }
 
@@ -13015,7 +13026,6 @@ function renderPdcPublicEntry() {
 
 function openPdcQuestionForm() {
   if (pdcState.astra) {
-    pdcState.astra.meetingId = "";
     pdcState.astra.openingQuestion = "";
   }
   resetPdcSessionState({ question: "", status: "ready", message: "" });
@@ -13498,7 +13508,7 @@ function renderPdcRoundControls({ hasDialogue, playbackActive = false }) {
   }
   const currentPhase = pdcState.pdcPhases[clampPdcIndex(pdcState.activeRoundIndex, pdcState.pdcPhases.length)] || null;
   const suggestSummary = currentPhase && Number(currentPhase.roundNumber) >= pdcRecapSuggestedRound && currentPhase.phaseType === "B";
-  const disabled = pdcState.astra?.loading || pdcState.astra?.billing?.remainingUsd === 0 ? "disabled" : "";
+  const disabled = pdcState.astra?.loading || pdcState.astra?.limited ? "disabled" : "";
   return `${suggestSummary ? `<p class="trust-note">${escapeHtml(t("pdcSummarySuggestion"))}</p>` : ""}
     <div class="pdc-round-controls">
       <button class="button secondary" type="button" data-pdc-continue-phase ${disabled}>${escapeHtml(t("pdcContinue"))}</button>
@@ -13935,8 +13945,8 @@ async function fetchPdcGeneration(options) {
   const sessionState = pdcState;
   const sessionId = pdcState.pdcSessionId;
   const astra = sessionState.astra;
-  if (astra && (!isPdcAstraRoute() || astra.loading || !astra.billing || !astra.meetingId)) throw new Error(t("astraUnavailable"));
-  if (astra?.billing?.remainingUsd === 0) throw new Error(t("astraBudgetLimit"));
+  if (astra && (!isPdcAstraRoute() || astra.loading || !astra.billing || !astra.meetingId || !astra.receiptId)) throw new Error(t("astraUnavailable"));
+  if (astra?.limited) throw new Error(t("astraBudgetLimit"));
   const request = { controller: new AbortController(), timedOut: false };
   cancelPdcGenerationRequest();
   pdcGenerationRequest = request;
@@ -13947,11 +13957,8 @@ async function fetchPdcGeneration(options) {
   try {
     const response = astra
       ? await fetch("/api/pdc/astra", {
-        ...options, credentials: "same-origin", cache: "no-store", redirect: "error", signal: request.controller.signal,
-        headers: {
-          ...options.headers, "X-MapKAI-Founder": "true",
-          "X-PDC-Meeting-ID": astra.meetingId, "X-PDC-Request-ID": crypto.randomUUID(),
-        },
+        ...options, credentials: "omit", cache: "no-store", redirect: "error", signal: request.controller.signal,
+        headers: { ...options.headers, ...pdcAstraReceiptHeaders(astra), "X-PDC-Request-ID": crypto.randomUUID() },
       })
       : await fetch("/api/pdc/start", { ...options, credentials: "omit", signal: request.controller.signal });
     const data = await response.json().catch((error) => {
@@ -13962,13 +13969,9 @@ async function fetchPdcGeneration(options) {
       throw new Error(t("pdcGenerationCancelled"));
     }
     if (astra) {
-      if (response.status === 401 || response.status === 403) {
-        astra.billing = null;
-        astra.signIn = true;
-        throw new Error(t("astraLogin"));
-      }
       // Partial or failed generations may still have billable usage.
       if (!acceptPdcAstraBill(astra, data.billing)) astra.stale = true;
+      if (response.status === 402 || data.code === "ASTRA_BUDGET_LIMIT") astra.limited = true;
     }
     return { response, data };
   } catch (error) {
@@ -15118,7 +15121,7 @@ async function startPdcExperience() {
   if (!pdcState.valid || pdcState.status === "generating" || pdcState.phaseLoading || pdcState.finalRecapLoading || isPdcPlaybackActive()) return;
   const astra = pdcState.astra;
   if (Boolean(astra) !== isPdcAstraRoute()) return;
-  if (astra && (!astra.billing || astra.loading || !astra.billing.remainingUsd)) return;
+  if (astra && (!astra.billing || astra.loading || astra.limited)) return;
   const question = document.querySelector("[data-pdc-question]")?.value.trim() || "";
   const nextQuestion = question.slice(0, 1200);
   if (nextQuestion.length < 8) {
@@ -15129,6 +15132,8 @@ async function startPdcExperience() {
   // Retrying the same opening keeps any charges from the previous attempt.
   if (astra && astra.openingQuestion !== nextQuestion) {
     astra.meetingId = crypto.randomUUID();
+    astra.receiptId = crypto.randomUUID();
+    browserSessionStorage.setItem("mapkaiPdcAstraReceipt", JSON.stringify({ meetingId: astra.meetingId, receiptId: astra.receiptId }));
     astra.openingQuestion = nextQuestion;
   }
   resetPdcSessionState({ question: nextQuestion, status: "generating", message: "" });
@@ -15760,6 +15765,7 @@ function sendCourseEvent(eventName) {
 }
 
 function applyLanguage() {
+  document.querySelectorAll('[data-pdc-astra-entry]').forEach(link => { link.href = '/toolbox/pdc/session?astra=1&lang=' + currentLanguage; });
   document.querySelectorAll('.nav-toolbox, [data-toolbox-recommend], [data-toolbox-return]').forEach(link => { link.href = currentLanguage === 'en' ? '/toolbox/en/' : '/toolbox/'; });
   document.querySelectorAll('[data-speaking-recommend]').forEach(link => { link.href = currentLanguage === 'en' ? '/speaking/en/' : '/speaking/'; });
   updateLanguageButtons();
@@ -15988,7 +15994,7 @@ function goToRoute(route, replace = false, link) {
   const visibleTarget = target;
   document.querySelectorAll?.('.mapkai-video-preview video, .story-music-video video').forEach(player => player.pause());
   if (visibleTarget !== "/toolbox/pdc/session" && typeof cancelPdcGenerationRequest === "function") cancelPdcGenerationRequest();
-  if (visibleTarget !== "/toolbox/pdc/session" && typeof pdcState !== "undefined" && pdcState.astra) clearPdcPrivateState();
+  if (visibleTarget !== "/toolbox/pdc/session" && typeof pdcState !== "undefined" && pdcState.astra) clearPdcProviderState();
   document.body.classList.toggle("pdc-public-route", visibleTarget === "/toolbox/pdc" || visibleTarget === "/toolbox/pdc/session");
   const toolboxNav = document.querySelector('.nav-toolbox');
   if (toolboxNav) {
@@ -27990,7 +27996,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.479").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.480").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -28320,7 +28326,7 @@ window.addEventListener("storage", event => {
 window.addEventListener("popstate", () => goToRoute(normalizeRoute(window.location.pathname), true));
 window.addEventListener("hashchange", () => goToRoute(normalizeRoute(window.location.pathname), true));
 window.addEventListener("pagehide", () => {
-  if (pdcState.astra) clearPdcPrivateState();
+  if (pdcState.astra) clearPdcProviderState();
 });
 window.addEventListener("pageshow", event => {
   if (event.persisted && isPdcAstraRoute()) initPdcPilotPage();

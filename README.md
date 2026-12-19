@@ -42,11 +42,11 @@ MAPKAI_FOUNDER_ACCESS_EMAIL=verified_owner_email
 
 Keep these values in production secrets. See [Founder sign-in and preview isolation](docs/mapkai-deployment-policy.md#founder-sign-in-and-preview-isolation) before changing an Access application.
 
-### Founder PDC trial
+### Public Astra PDC
 
-Sign in at `/factory-review` on www.mapkai.com and use the Astra link in the private library. The server verifies the Founder session for both generation and billing. The trial uses the production `openai_free_credit_key` secret with GPT-6.3 Astra. Public PDC remains on Gemini.
+Anyone can open [PDC with GPT-6.3 Astra](https://www.mapkai.com/toolbox/pdc/session?astra=1) without an account. Standard PDC uses Gemini. Only the production Astra route uses the server-side `openai_free_credit_key` secret. The browser keeps a random receipt key and meeting ID in tab storage to restore the most recent receipt. Requests without these identifiers receive only site-wide totals.
 
-All Astra meetings share a $10 budget in `MAPKAI_DB`. Before each model call, including repairs, the server reserves a conservative estimate. It then uses reported tokens and [standard pricing](https://developers.openai.com/api/docs/models/gpt-6.3-astra) to estimate the charge. If the next call cannot fit, generation stops. A missing usage receipt leaves the reservation in place for reconciliation against OpenAI usage. The trial balance is independent of account credits. Do not clear the ledger during a deployment.
+All Astra meetings share $10 per UTC day. D1 reserves a conservative estimate before each model call, including repairs. If there is too little left to cover the next request, generation stops and the page displays the daily limit notice. Reported tokens and [standard pricing](https://developers.openai.com/api/docs/models/gpt-6.3-astra) determine the estimated charge. A missing receipt holds its reservation against the original day. The allowance resets at 00:00 UTC without deleting records. Meeting totals include calls made across midnight. The daily budget is independent of OpenAI account credits.
 
 The EMBA Club application form can still send notifications through Resend after a successful save. Configure `RESEND_API_KEY` and `EMAIL_FROM` for those notifications. An optional `ADMIN_EMAIL` receives a copy.
 

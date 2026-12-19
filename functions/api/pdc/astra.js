@@ -1,8 +1,9 @@
 import { privateHeaders } from '../../_shared/founder-access.js';
 import { admitAiRequest } from '../_shared/ai-usage.js';
-import { hasFounderApiAccess, json } from './_shared.js';
+import { json } from './_shared.js';
+import { isSameOrigin } from '../_shared/rate-limit.js';
 import { runCouncilRequest } from './start.js';
-import { astraError, astraLedger, astraModel } from './astra-billing.js';
+import { astraError, astraLedger, astraModel, finalOutputFloor } from './astra-billing.js';
 import { matchesSchema, pdcProviderError, readProviderJson } from './gemini-provider.js';
 
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
@@ -12,28 +13,35 @@ const failures = {
 };
 const quotaCodes = new Set(['credit_balance_exhausted', 'insufficient_quota', 'billing_hard_limit_reached',
   'api_key_spend_limit_exceeded', 'project_spend_limit_exceeded', 'organization_spend_limit_exceeded']);
-const reject = (code, status, billing) => json({ ok: false, code, error: code, billing }, status, privateHeaders);
+const reject = (code, status, billing) => json({
+  ok: false, code, error: code, billing,
+  message: code === 'ASTRA_BUDGET_LIMIT' ? '今天已经到了限额了' : undefined,
+}, status, privateHeaders);
 
 export async function onRequest({ request, env = {}, waitUntil }) {
-  if (new URL(request.url).origin !== 'https://www.mapkai.com' || !await hasFounderApiAccess(request, env)) {
-    return reject('FOUNDER_REQUIRED', 403);
+  const post = request.method === 'POST';
+  if (new URL(request.url).origin !== 'https://www.mapkai.com'
+    || request.headers.get('Sec-Fetch-Site') === 'cross-site'
+    || ((post || request.headers.has('Origin')) && !isSameOrigin(request))) {
+    return reject('INVALID_ORIGIN', 403);
   }
   if (!['GET', 'POST'].includes(request.method)) return reject('METHOD_NOT_ALLOWED', 405);
   const meetingId = request.headers.get('X-PDC-Meeting-ID') || '';
   const requestId = request.headers.get('X-PDC-Request-ID') || '';
-  const post = request.method === 'POST';
-  if (((post || meetingId) && !uuid.test(meetingId)) || (post && !uuid.test(requestId))) {
+  const receiptId = request.headers.get('X-PDC-Receipt-ID') || '';
+  if (((post || meetingId || receiptId) && (!uuid.test(meetingId) || !uuid.test(receiptId)))
+    || (post && !uuid.test(requestId))) {
     return reject('INVALID_REQUEST_ID', 400);
   }
   const key = String(env.openai_free_credit_key || '').trim();
   let ledger;
   try {
-    ledger = await astraLedger(env.MAPKAI_DB, meetingId, requestId);
+    ledger = await astraLedger(env.MAPKAI_DB, meetingId, requestId, receiptId);
     if (!post) return json({ ok: true, model: astraModel, billing: await ledger.summary() }, 200, privateHeaders);
     if (!key) throw astraError('ASTRA_UNAVAILABLE');
     const deadline = Date.now() + 60000;
-    // The public handler never receives this capability. No fallback or automatic
-    // switch to another credential when access, accounting or a response fails.
+    // The Gemini route never receives this capability. No fallback or automatic
+    // switch to another credential when accounting or a response fails.
     const response = await runCouncilRequest(request, {
       PDC_DIALOGUE_PROVIDER: 'openai',
       PDC_OPENAI_PHASE_MODEL: astraModel,
@@ -60,13 +68,14 @@ async function generate(options, { env, request, key, ledger, deadline }) {
   }
   const started = Date.now();
   if (started >= deadline || request.signal?.aborted) throw pdcProviderError('MODEL_TIMEOUT', 504);
-  const maxOutput = Math.max(options.maxOutputTokens, schemaName === 'pdc_final_recap' ? 3200 : 5000);
+  const maxOutput = Math.max(options.maxOutputTokens, schemaName === 'pdc_final_recap' ? finalOutputFloor : 5000);
   const body = JSON.stringify({
     model, store: false, service_tier: 'default', reasoning: { effort: 'low' },
     prompt_cache_options: { ttl: '30m' }, max_output_tokens: maxOutput,
     instructions: instructions + ' Preserve the positions actually expressed. When voting, ground each concern in the prior statements and use distinct active peer IDs for the two votes. Never infer a position from a role alone.',
     input: prompt, text: { format: { type: 'json_schema', name: schemaName, strict: true, schema } },
   });
+  await ledger.checkCapacity(body, maxOutput);
   const slot = await admitAiRequest(env, 'pdc', request);
   if (slot.status !== 200) throw pdcProviderError(slot.status === 429 ? 'MODEL_RATE_LIMITED' : 'MODEL_UNAVAILABLE', slot.status);
   try {

@@ -1,4 +1,5 @@
-// One lifetime allowance in D1, independent of browser, date, deploy and key rotation.
+// One site-wide allowance per UTC day. D1 timestamps the reservation and tests
+// the allowance with the same clock, including across simultaneous requests.
 // Each integer unit is $0.0000001. Never round a request to cents before summing it.
 const perDollar = 10_000_000;
 const budget = 10 * perDollar;
@@ -7,6 +8,9 @@ export const astraModel = 'gpt-6.3-astra';
 // Standard short-context text. See developers.openai.com/api/docs/models/gpt-6.3-astra
 // and /api/docs/guides/prompt-caching. Reads and writes are subsets of input.
 const rate = { input: 80, cached: 4, write30m: 100, write12h: 200, output: 400 };
+const framingTokens = 4096;
+export const finalOutputFloor = 3200;
+const minimumReservation = framingTokens * rate.write30m + finalOutputFloor * rate.output;
 const setup = `CREATE TABLE IF NOT EXISTS pdc_astra_calls (
   request_id TEXT NOT NULL, attempt INTEGER NOT NULL, meeting_id TEXT NOT NULL,
   created_at INTEGER NOT NULL, reserved INTEGER NOT NULL CHECK (reserved > 0),
@@ -17,10 +21,12 @@ const setup = `CREATE TABLE IF NOT EXISTS pdc_astra_calls (
 
 // The INSERT and balance check run as a single D1 write. Uncertain requests
 // remain reserved across restarts. Only a confirmed result can release a hold.
+const today = "created_at >= unixepoch('now','start of day') AND created_at < unixepoch('now','start of day','+1 day')";
+const committed = `SELECT COALESCE(SUM(COALESCE(charged, reserved)), 0) AS total FROM pdc_astra_calls WHERE ${today}`;
 const insert = `INSERT INTO pdc_astra_calls
   (request_id, attempt, meeting_id, created_at, reserved)
   SELECT ?1, ?2, ?3, unixepoch(), ?4
-  WHERE (SELECT COALESCE(SUM(COALESCE(charged, reserved)), 0) FROM pdc_astra_calls) + ?4 <= ?5
+  WHERE (${committed}) + ?4 <= ?5
   ON CONFLICT(request_id, attempt) DO NOTHING RETURNING reserved`;
 
 export function astraError(code, status = 503) {
@@ -44,19 +50,43 @@ export function priceUsage(usage) {
   return { charged, input, cached, short, long, output };
 }
 
-export async function astraLedger(db, meetingId, requestId) {
-  const ready = await db.prepare(setup).run();
-  if (!ready?.success) throw astraError('ASTRA_UNAVAILABLE');
+// A public visitor can only retrieve their own receipt. Keep both the receipt
+// secret and the raw meeting ID out of the database and URLs.
+async function receiptKey(meetingId, receiptId) {
+  const raw = new TextEncoder().encode(meetingId + ':' + receiptId);
+  const digest = await crypto.subtle.digest('SHA-256', raw);
+  return Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2, '0')).join('');
+}
+
+export async function astraLedger(db, meetingId, requestId, receiptId = '') {
+  const ready = await db.batch([
+    db.prepare(setup),
+    db.prepare('CREATE INDEX IF NOT EXISTS pdc_astra_time ON pdc_astra_calls(created_at)'),
+    db.prepare('CREATE INDEX IF NOT EXISTS pdc_astra_meeting ON pdc_astra_calls(meeting_id)'),
+  ]);
+  if (ready?.length !== 3 || !ready.every(r => r?.success)) throw astraError('ASTRA_UNAVAILABLE');
+  const key = meetingId ? await receiptKey(meetingId, receiptId) : '';
   let attempt = 0;
-  async function reserve(body, maxOutput) {
+  function estimate(body, maxOutput) {
     // Text only, no tools, previous_response_id or remote files. Allow one token
     // per UTF-8 byte of the entire payload plus framing, at the 30m write rate.
-    const maxInput = new TextEncoder().encode(body).length + 4096;
+    const maxInput = new TextEncoder().encode(body).length + framingTokens;
     if (maxInput > 272000 || !Number.isSafeInteger(maxOutput) || maxOutput < 1 || maxOutput > 8000)
       throw astraError('ASTRA_UNAVAILABLE');
-    const reserved = maxInput * rate.write30m + maxOutput * rate.output;
+    return maxInput * rate.write30m + maxOutput * rate.output;
+  }
+  async function checkCapacity(body, maxOutput) {
+    // Do not consume a shared AI rate-limit slot once today's budget is spent.
+    // The atomic INSERT still rechecks the amount after admission.
+    const amount = estimate(body, maxOutput);
+    const row = await db.prepare(committed).first();
+    if (!Number.isSafeInteger(row?.total)) throw astraError('ASTRA_UNAVAILABLE');
+    if (row.total + amount > budget) throw astraError('ASTRA_BUDGET_LIMIT', 402);
+  }
+  async function reserve(body, maxOutput) {
+    const reserved = estimate(body, maxOutput);
     const seq = ++attempt;
-    const row = await db.prepare(insert).bind(requestId, seq, meetingId, reserved, budget).first();
+    const row = await db.prepare(insert).bind(requestId, seq, key, reserved, budget).first();
     if (!row) {
       const duplicate = await db.prepare('SELECT 1 AS found FROM pdc_astra_calls WHERE request_id = ? AND attempt = ?')
         .bind(requestId, seq).first();
@@ -75,28 +105,29 @@ export async function astraLedger(db, meetingId, requestId) {
     };
   }
   async function summary() {
-    const row = await db.prepare(`WITH target AS (
-        SELECT COALESCE(NULLIF(?1, ''), (SELECT meeting_id FROM pdc_astra_calls ORDER BY rowid DESC LIMIT 1), '') AS id
-      )
-      SELECT (SELECT id FROM target) AS meetingId,
+    // A meeting can span midnight. Only the shared budget resets.
+    const row = await db.prepare(`WITH daily AS (
+      SELECT unixepoch('now','start of day','+1 day') AS resetAt,
         COALESCE(SUM(charged),0) AS spent,
-        COALESCE(SUM(reserved) FILTER (WHERE charged IS NULL),0) AS held,
-        COALESCE(SUM(charged) FILTER (WHERE meeting_id = target.id),0) AS meeting,
-        COALESCE(SUM(reserved) FILTER (WHERE meeting_id = target.id AND charged IS NULL),0) AS meetingHeld,
-        COUNT(input_tokens) FILTER (WHERE meeting_id = target.id) AS calls,
-        COALESCE(SUM(input_tokens) FILTER (WHERE meeting_id = target.id),0) AS inputTokens,
-        COALESCE(SUM(output_tokens) FILTER (WHERE meeting_id = target.id),0) AS outputTokens,
-        COALESCE(SUM(cached_tokens) FILTER (WHERE meeting_id = target.id),0) AS cachedTokens
-      FROM pdc_astra_calls CROSS JOIN target`).bind(meetingId).first();
-    if (!row || !Number.isSafeInteger(row.spent) || !Number.isSafeInteger(row.held)) throw astraError('ASTRA_UNAVAILABLE');
+        COALESCE(SUM(reserved) FILTER (WHERE charged IS NULL),0) AS held
+      FROM pdc_astra_calls WHERE ${today}
+    ), own AS (
+      SELECT COALESCE(SUM(charged),0) AS meeting,
+        COALESCE(SUM(reserved) FILTER (WHERE charged IS NULL),0) AS meetingHeld,
+        COUNT(input_tokens) AS calls, COALESCE(SUM(input_tokens),0) AS inputTokens,
+        COALESCE(SUM(output_tokens),0) AS outputTokens, COALESCE(SUM(cached_tokens),0) AS cachedTokens
+      FROM pdc_astra_calls WHERE meeting_id = ?1 AND ?1 <> ''
+    ) SELECT * FROM daily CROSS JOIN own`).bind(key).first();
+    if (!row || ![row.spent, row.held, row.resetAt].every(Number.isSafeInteger)) throw astraError('ASTRA_UNAVAILABLE');
+    const available = Math.max(0, budget - row.spent - row.held);
     return {
-      meetingId: row.meetingId, calls: row.calls, inputTokens: row.inputTokens,
+      meetingId, calls: row.calls, inputTokens: row.inputTokens,
       cachedTokens: row.cachedTokens, outputTokens: row.outputTokens,
       budgetUsd: budget / perDollar, meetingUsd: row.meeting / perDollar,
       spentUsd: row.spent / perDollar, heldUsd: row.held / perDollar,
       meetingHeldUsd: row.meetingHeld / perDollar,
-      remainingUsd: Math.max(0, budget - row.spent - row.held) / perDollar,
+      remainingUsd: available / perDollar, resetAt: row.resetAt, limitReached: available <= minimumReservation,
     };
   }
-  return { reserve, summary };
+  return { checkCapacity, reserve, summary };
 }

@@ -16,6 +16,8 @@ The public Gemini endpoints require the production `MAPKAI_DB` binding. The firs
 
 The three operations share a daily site limit of 500 calls. The Speaking token occupies its slot for 31 minutes on successful issuance because the browser talks directly to Gemini. The site meters API calls and token issuance. Monitor Gemini usage separately for billing.
 
+The public Astra route shares the PDC call limits and adds a site-wide $10 daily allowance in `MAPKAI_DB`. D1 assigns each reservation to the UTC day when it starts. Keep its ledger across deployments. Verify that an anonymous GET to `/api/pdc/astra` returns the day's totals with no meeting details and that cross-origin requests are refused. The Founder login still protects the private library.
+
 The two Founder sign-in routes share five attempts per network address in 15 minutes. Limits use a digest of the Cloudflare client address. Missing address headers share a fallback bucket, and unavailable storage prevents new sign-ins and new paid AI work.
 
 Before publishing, compare the current production version and core asset hashes with the Git snapshot. If production came from a newer direct upload, synchronize that approved release into Git first. A clean Git working tree alone does not establish that Git is newer than production.
