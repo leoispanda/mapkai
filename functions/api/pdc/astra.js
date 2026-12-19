@@ -10,6 +10,7 @@ const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{1
 const failures = {
   ASTRA_BUDGET_LIMIT: 402, ASTRA_DUPLICATE: 409, ASTRA_QUOTA: 429,
   ASTRA_USAGE_PENDING: 503, ASTRA_UNAVAILABLE: 503,
+  ASTRA_AUTH: 503, ASTRA_ACCESS: 503, ASTRA_MODEL: 503, ASTRA_FORMAT: 502, ASTRA_REQUEST: 502,
 };
 const quotaCodes = new Set(['credit_balance_exhausted', 'insufficient_quota', 'billing_hard_limit_reached',
   'api_key_spend_limit_exceeded', 'project_spend_limit_exceeded', 'organization_spend_limit_exceeded']);
@@ -71,7 +72,8 @@ async function generate(options, { env, request, key, ledger, deadline }) {
   const maxOutput = Math.max(options.maxOutputTokens, schemaName === 'pdc_final_recap' ? finalOutputFloor : 5000);
   const body = JSON.stringify({
     model, store: false, service_tier: 'default', reasoning: { effort: 'low' },
-    prompt_cache_options: { ttl: '30m' }, max_output_tokens: maxOutput,
+    // Standard short cache lifetime is the default. No optional cache overrides.
+    max_output_tokens: maxOutput,
     instructions: instructions + ' Preserve the positions actually expressed. When voting, ground each concern in the prior statements and use distinct active peer IDs for the two votes. Never infer a position from a role alone.',
     input: prompt, text: { format: { type: 'json_schema', name: schemaName, strict: true, schema } },
   });
@@ -108,8 +110,17 @@ async function generate(options, { env, request, key, ledger, deadline }) {
       clearTimeout(timer);
     }
     if (!response.ok || payload.error) {
+      // Only fixed categories reach visitors. Provider error bodies can include
+      // credentials, account identifiers and excerpts from submitted content.
       if (quotaCodes.has(payload.error?.code || payload.error?.type)) throw astraError('ASTRA_QUOTA', 429);
       if (response.status === 429) throw pdcProviderError('MODEL_RATE_LIMITED', 429);
+      if (response.status === 401 || payload.error?.code === 'invalid_api_key') throw astraError('ASTRA_AUTH');
+      if (response.status === 404 || payload.error?.code === 'model_not_found') throw astraError('ASTRA_MODEL');
+      if (response.status === 403) throw astraError('ASTRA_ACCESS');
+      if (payload.error?.code === 'invalid_json_schema' || /^text\.format/.test(payload.error?.param || '')) {
+        throw astraError('ASTRA_FORMAT', 502);
+      }
+      if ([400, 413, 422].includes(response.status)) throw astraError('ASTRA_REQUEST', 502);
       throw astraError('ASTRA_UNAVAILABLE');
     }
     const parts = Array.isArray(payload.output) ? payload.output.flatMap(row => row?.content || []) : [];

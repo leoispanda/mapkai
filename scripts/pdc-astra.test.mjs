@@ -381,10 +381,26 @@ test('an upstream auth failure never leaks the provider response or switches to 
   const { send, env, calls } = await fixture(t, () => Response.json({
     error: { code: 'invalid_api_key', message: 'Rejected ' + env.openai_free_credit_key },
   }, { status: 401 }));
-  const { status } = await send();
-  assert.ok(status >= 400);
+  const { status, data } = await send();
+  assert.equal(status, 503);
+  assert.equal(data.code, 'ASTRA_AUTH');
+  assert.equal(data.billing.remainingUsd, 10);
   assert.equal(calls.length, 1);
   assert.equal(calls[0].headers.get('authorization'), 'Bearer ' + env.openai_free_credit_key);
+});
+
+test('upstream rejections give visitors only a fixed category, never provider details', async t => {
+  const cases = [[403, 'permission_denied', 'ASTRA_ACCESS'], [404, 'model_not_found', 'ASTRA_MODEL'],
+    [400, 'invalid_json_schema', 'ASTRA_FORMAT'], [400, 'unsupported_parameter', 'ASTRA_REQUEST']];
+  const { send, calls } = await fixture(t, ...cases.map(([status, code]) =>
+    Response.json({ error: { code, message: 'do not expose', param: 'sensitive' } }, { status })));
+  for (const [, , expected] of cases) {
+    const { data } = await send();
+    assert.equal(data.code, expected);
+    assert.equal(data.billing.remainingUsd, 10);
+    assert.doesNotMatch(JSON.stringify(data), /do not expose|sensitive/);
+  }
+  assert.equal(calls.length, cases.length);
 });
 
 test('escaped credentials in generated JSON are never returned even in a valid phase', async t => {

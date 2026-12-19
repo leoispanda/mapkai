@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.481";
+const appVersion = "0.1.482";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -320,6 +320,11 @@ const uiText = {
     astraBudgetLimit: "Today’s limit has been reached.",
     astraDuplicate: "This request was already received. Refresh costs before retrying.",
     astraUnavailable: "Astra is unavailable. Try again later.",
+    astraAuth: "OpenAI could not authenticate MapKAI. The site owner needs to check the API credentials.",
+    astraAccess: "OpenAI denied this project access. The site owner needs to check its permissions.",
+    astraModel: "GPT-6.3 Astra is unavailable to this API project. The site owner needs to check model access.",
+    astraFormat: "Astra could not accept the requested meeting output format.",
+    astraRequest: "Astra rejected the meeting request. Please report this to the site owner.",
     astraQuota: "OpenAI is at its usage limit. Try again later.",
     astraUsagePending: "Usage is pending verification. Refresh costs before trying again.",
     pdcBackToOptions: "Back to PDC",
@@ -970,6 +975,11 @@ const uiText = {
     astraBudgetLimit: "今天已经到了限额了",
     astraDuplicate: "此请求已收到，重试前请先刷新账单。",
     astraUnavailable: "Astra 暂时不可用，请稍后重试。",
+    astraAuth: "OpenAI 未通过 MapKAI 的身份验证，请站主检查 API 凭证。",
+    astraAccess: "OpenAI 拒绝了此项目的访问，请站主检查项目权限。",
+    astraModel: "此 API 项目无法使用 GPT-6.3 Astra，请站主检查模型权限。",
+    astraFormat: "Astra 未接受本次会议的输出格式，请联系站主。",
+    astraRequest: "Astra 未接受本次会议的请求参数，请联系站主。",
     astraQuota: "OpenAI 暂时达到用量上限，请稍后重试。",
     astraUsagePending: "调用费用待核实，请先刷新账单再重试。",
     pdcBackToOptions: "返回 PDC 选项",
@@ -13996,6 +14006,11 @@ function getPdcRequestErrorMessage(data, fallback = t("pdcLiveUnavailable")) {
     ASTRA_BUDGET_LIMIT: "astraBudgetLimit",
     ASTRA_DUPLICATE: "astraDuplicate",
     ASTRA_UNAVAILABLE: "astraUnavailable",
+    ASTRA_AUTH: "astraAuth",
+    ASTRA_ACCESS: "astraAccess",
+    ASTRA_MODEL: "astraModel",
+    ASTRA_FORMAT: "astraFormat",
+    ASTRA_REQUEST: "astraRequest",
     ASTRA_QUOTA: "astraQuota",
     ASTRA_USAGE_PENDING: "astraUsagePending",
     MODEL_NOT_CONFIGURED: "pdcServiceUnavailable",
@@ -27996,7 +28011,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.481").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.482").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
