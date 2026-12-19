@@ -55,8 +55,8 @@ test('estimates account for multibyte text, and unknown usage never silently res
   assert.equal(receipt.meetingHeldUsd, 0.24102);
   assert.equal(receipt.heldUsd, 0.24102);
   assert.equal(receipt.spentUsd, 0);
-  await assert.rejects(b.reserve('文'.repeat(93000), 5000), { code: 'ASTRA_UNAVAILABLE' });
-  await assert.rejects(b.reserve('test', 8001), { code: 'ASTRA_UNAVAILABLE' });
+  await assert.rejects(b.reserve('文'.repeat(93000), 5000), { code: 'ASTRA_CONTEXT_LIMIT' });
+  await assert.rejects(b.reserve('test', 16001), { code: 'ASTRA_UNAVAILABLE' });
 });
 
 test('the first receipt is empty and duplicate request IDs cannot displace an existing hold', async t => {

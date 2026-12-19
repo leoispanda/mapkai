@@ -3,8 +3,9 @@ import { astraModel } from "./astra-billing.js";
 import { isSameOrigin } from "../_shared/rate-limit.js";
 import { readBoundedBody } from "../_shared/bounded-body.js";
 import { generatePdcCouncilRecap, generatePdcDialogue, generatePdcFinalRecap, pdcModes, resolveCouncilTier, resolveDialogueProvider, resolvePdcModels, resolveSessionRoster, toCouncilRoomPersona } from "./pdc-service.js";
+import { applyVotingRules, readDiscussionHistory, readRecap, reviewDecision, runTieBreak, runoffCandidates } from "./council-depth.js";
 
-const MAX_REQUEST_BYTES = 64 * 1024;
+const MAX_REQUEST_BYTES = 192 * 1024;
 
 export async function onRequest() {
   return json({
@@ -28,19 +29,24 @@ export async function runCouncilRequest(request, { astraGenerate } = {}) {
     const code = Object.hasOwn(inputErrors, error?.code) ? error.code : "INVALID_JSON";
     return json({ ok: false, error: code, code, message: inputErrors[code].message }, inputErrors[code].status);
   }
-  if (body.advanced_final_audit === true) return json({ ok: false, error: "AUDIT_UNAVAILABLE", code: "AUDIT_UNAVAILABLE", message: "This PDC operation is no longer available." }, 410);
-  if (body.continue_phase === true && body.final_recap === true) return json({ ok: false, error: "INVALID_OPERATION", message: "Choose a discussion phase or a recap." }, 400);
+  const operations = [body.continue_phase, body.final_recap, body.advanced_final_audit].filter(value => value === true);
+  if (operations.length > 1) return json({ ok: false, code: "INVALID_OPERATION", message: "Choose only one step of the meeting." }, 400);
   const modeId = body.mode_id || "personal";
   if (!["personal", "company"].includes(modeId) || !pdcModes[modeId]) return json({ ok: false, error: "INVALID_MODE", message: "Choose a PDC type before starting." }, 400);
   if (typeof body.user_question !== "string") return json({ ok: false, error: "INVALID_QUESTION", message: "Please enter a decision question before starting." }, 400);
   const userQuestion = body.user_question.trim();
   if (userQuestion.length < 8) return json({ ok: false, error: "INVALID_QUESTION", message: "Please enter a decision question before starting." }, 400);
-  if (userQuestion.length > 1200) return json({ ok: false, error: "QUESTION_TOO_LONG", message: "Please keep the decision question under 1200 characters." }, 400);
+  if (userQuestion.length > 8000) return json({ ok: false, error: "QUESTION_TOO_LONG", message: "Please keep the decision question within 8000 characters." }, 400);
 
   const guidance = readPdcGuidance(body);
   if (guidance.error) return json({ ok: false, code: guidance.error, ...guidance }, 400);
 
-  const phase = body.final_recap === true ? "final" : body.continue_phase === true ? "continue" : "start";
+  const phase = body.advanced_final_audit === true ? "review"
+    : body.final_recap === true ? "final" : body.continue_phase === true ? "continue" : "start";
+  const history = readDiscussionHistory(body.discussion_history, resolveRosterByIds(modeId));
+  if (!history || (phase === "start" && history.length)) {
+    return json({ ok: false, code: "INVALID_HISTORY", message: "Check the meeting transcript before continuing." }, 400);
+  }
   // Accept only the budgeted generator from astra.js. Never forward diagnostic
   // credentials or caller-selected models to a live council, even on retries.
   const providerEnv = {
@@ -53,23 +59,31 @@ export async function runCouncilRequest(request, { astraGenerate } = {}) {
     if (typeof astraGenerate !== "function") {
       throw Object.assign(new Error("PDC provider is not configured."), { code: "MODEL_NOT_CONFIGURED", status: 503 });
     }
-    const tierInfo = resolveCouncilTier("standard");
-    const modelInfo = resolvePdcModels("standard", providerEnv);
+    const tierInfo = resolveCouncilTier();
+    const modelInfo = resolvePdcModels(tierInfo.effectiveTier, providerEnv);
     const provider = resolveDialogueProvider(providerEnv);
-    const metadata = { councilTier: "standard", requestedTier: "standard", effectiveTier: "standard", phaseModel: modelInfo.phaseModel, finalModel: modelInfo.finalModel, founderOnlyFullFunction: false };
+    const metadata = { ...tierInfo, ...modelInfo };
     if (phase === "start") {
       const sessionRoster = resolveSessionRoster({ modeId, sessionRoster: null });
-      const recap = await generatePdcCouncilRecap({ modeId, sessionRoster, userQuestion, isPlaceholder: false, includeContentDiagnostics: false, env: providerEnv, tierInfo });
+      const recap = await generatePdcCouncilRecap({ modeId, sessionRoster, userQuestion, userIntervention: guidance.texts.join("\n"), isPlaceholder: false, includeContentDiagnostics: false, env: providerEnv, tierInfo });
       requireGeneratedResult(recap, provider);
       return json({ ok: true, ...metadata, recap });
     }
     const activeRoster = resolveRosterByIds(modeId, body.active_roster_ids);
     if (!activeRoster.length) return json({ ok: false, error: "INVALID_ROSTER", code: "INVALID_ROSTER", message: "The active council members could not be found. Please restart the discussion." }, 400);
     const observerRoster = mergeObserverRosterContext(resolveRosterByIds(modeId, body.observer_roster_ids, { defaultAll: false }), body.observer_roster_context);
+    const context = { question: userQuestion, history, conditions: guidance.texts, active: activeRoster, observers: observerRoster, generate: astraGenerate };
+    if (phase === "review") {
+      const recap = readRecap(body.final_recap_data);
+      if (!recap || !history.length) return json({ ok: false, code: "RECAP_REQUIRED", message: "Summarize this discussion before requesting a review." }, 400);
+      const audit = await reviewDecision(context, recap, body);
+      return json({ ok: true, ...metadata, provider, actualProvider: provider, fallbackUsed: false, audit });
+    }
+    const meetingMemory = history.length ? { discussionHistory: history } : sanitizeMeetingMemory(body.meeting_memory);
     if (phase === "final") {
       const result = await generatePdcFinalRecap({
         modeId, modeLabel: pdcModes[modeId].label, userQuestion, activeRoster, observerRoster,
-        latestPhase: sanitizeLatestPhase(body.latest_phase), meetingMemory: sanitizeMeetingMemory(body.meeting_memory),
+        latestPhase: history.length ? null : sanitizeLatestPhase(body.latest_phase), meetingMemory,
         voteSummary: sanitizeVoteSummary(body.vote_summary),
         userInterventions: guidance.texts,
         provider, env: providerEnv, tierInfo,
@@ -77,19 +91,30 @@ export async function runCouncilRequest(request, { astraGenerate } = {}) {
       requireGeneratedResult(result, provider);
       return json({ ok: true, ...metadata, ...result });
     }
+    const phaseType = String(body.phase_type || "A").toUpperCase();
+    const candidates = runoffCandidates(history, activeRoster);
+    if (candidates.length && phaseType !== "PK") return json({ ok: false, code: "RUNOFF_REQUIRED", message: "Resolve the tied concern votes before the next round." }, 400);
+    if (phaseType === "PK") {
+      if (!candidates.length) return json({ ok: false, code: "NO_RUNOFF", message: "There is no tied concern vote." }, 400);
+      const runoff = await runTieBreak(context, candidates);
+      return json({ ok: true, ...metadata, provider, actualProvider: provider, fallbackUsed: false, phase: runoff });
+    }
+    if (!["A", "B"].includes(phaseType) || (phaseType === "B" && activeRoster.length < 3)) {
+      return json({ ok: false, code: "INVALID_OPERATION", message: "This council cannot hold that round. You can still request a summary." }, 400);
+    }
     const suppliedRound = Number(body.round_number);
     const roundNumber = Number.isSafeInteger(suppliedRound) && suppliedRound > 0 ? suppliedRound : 1;
     const result = await generatePdcDialogue({
       modeId, modeLabel: pdcModes[modeId].label, sessionRoster: activeRoster, observerRoster, userQuestion,
-      provider, roundNumber, phaseType: String(body.phase_type || "A").toUpperCase() === "B" ? "B" : "A",
-      previousSummary: cleanText(body.previous_summary, 1200), meetingMemory: sanitizeMeetingMemory(body.meeting_memory),
+      provider, roundNumber, phaseType,
+      previousSummary: history.length ? "" : cleanText(body.previous_summary, MAX_REQUEST_BYTES), meetingMemory,
       userIntervention: guidance.texts.join("\n"), env: providerEnv, tierInfo,
     });
     requireGeneratedResult(result, provider);
     const nextPhase = Array.isArray(result.rounds) && result.rounds.length ? result.rounds[0] : null;
     if (!nextPhase) throw Object.assign(new Error("No PDC phase returned."), { code: "MODEL_INVALID_RESPONSE", status: 502 });
     return json({
-      ok: true, ...metadata, phase: nextPhase, provider: result.provider,
+      ok: true, ...metadata, phase: applyVotingRules(nextPhase, activeRoster), provider: result.provider,
       requestedProvider: result.requestedProvider, actualProvider: result.actualProvider || result.provider,
       fallbackUsed: false, fallbackReason: "", providerErrorShort: "", jsonParseFailed: false,
       modelName: result.modelName || modelInfo.phaseModel, schemaName: result.schemaName || "", strict: result.strict === true,
@@ -112,7 +137,7 @@ function readPdcGuidance(body) {
     const raw = legacy ? entry : entry?.text;
     if (typeof raw !== "string") return invalid;
     const text = raw.replace(/\r\n?/g, "\n");
-    if (text.length > 500) return { error: "GUIDANCE_TOO_LONG", message: "Shorten each condition to at most 500 units." };
+    if (text.length > 4000) return { error: "GUIDANCE_TOO_LONG", message: "Shorten each condition to at most 4000 characters." };
     if (!legacy) {
       if (!text.trim() || typeof entry.id !== "string" || !entry.id || entry.id.length > 80) return invalid;
       if (seen.has(entry.id)) {

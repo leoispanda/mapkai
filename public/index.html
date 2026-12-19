@@ -83,12 +83,12 @@
     <link rel="icon" type="image/png" sizes="48x48" href="/assets/icons/favicon-48.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="stylesheet" href="/styles.css?v=0.1.485" />
-    <link rel="stylesheet" href="/map3d.css?v=0.1.485" />
-    <link rel="stylesheet" href="/site-shell.css?v=0.1.485" />
+    <link rel="stylesheet" href="/styles.css?v=0.1.486" />
+    <link rel="stylesheet" href="/map3d.css?v=0.1.486" />
+    <link rel="stylesheet" href="/site-shell.css?v=0.1.486" />
     <link rel="stylesheet" href="/home-toolbox.css?v=1" />
     <script src="/home-toolbox.js?v=1" defer></script>
-    <script src="/site-shell.js?v=0.1.485" defer></script>
+    <script src="/site-shell.js?v=0.1.486" defer></script>
     <script type="importmap">{"imports":{"three":"/assets/vendor/three/three.module.js"}}</script>
     <link rel="stylesheet" href="/content-share.css?v=quiet-actions-20261024">
     <script src="/content-share.js?v=quiet-actions-20261024" defer></script>
@@ -394,7 +394,7 @@
           </section>
           <section class="legal-block">
             <h2 data-i18n="privacyServicesTitle">AI tools and listening statistics</h2>
-            <p data-i18n="privacyAiData">PDC sends your question and relevant discussion context to OpenAI for GPT-6.3 Astra. This tab stores random IDs to retrieve your latest meeting costs. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.</p>
+            <p data-i18n="privacyAiData">PDC sends your question, active follow-ups and the full discussion, including vote reasons, to OpenAI for GPT-6.3 Astra. An optional review also sends the summary. This tab stores random IDs to retrieve your latest meeting costs. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.</p>
             <p data-i18n="privacyMusicData">Music sends a random playback session ID, the song ID and progress to count plays, completion and skips. Votes and article ratings contribute to shared totals. Clearing browser data removes local records. Contact MapKAI about server records.</p>
           </section>
           <section class="legal-block">
@@ -482,7 +482,7 @@
           </section>
           <section class="legal-block">
             <h2 data-i18n="aiTransparencyWhereTitle">Where AI may be involved</h2>
-            <p data-i18n="aiTransparencyPdc">PDC is free and open to everyone. OpenAI’s GPT-6.3 Astra drafts the discussion and summary. All visitors share a $10 daily budget that resets at 00:00 UTC. The optional example uses prepared content.</p>
+            <p data-i18n="aiTransparencyPdc">PDC is free and open to everyone. OpenAI’s GPT-6.3 Astra simulates nine council members and generates the discussion, summary and optional review. All visitors share a $10 daily budget that resets at 00:00 UTC. The optional example uses prepared content.</p>
             <p data-i18n="aiTransparencyFallback">If live PDC generation fails, the interface reports the error and lets you retry. Prepared PDC content is used only in the demo.</p>
             <p data-i18n="aiTransparencySpeaking">Speaking Studio uses Google Gemini for its AI conversation partner Kai and AI-assisted conversation summaries. Its notices explain what you send to that service.</p>
             <p data-i18n="aiTransparencyLearning">AI may assist learning material and framework stories. Prepared content describes when material was stored, not whether a person has reviewed it. Automated AI reviews alone are not human review.</p>
@@ -545,7 +545,7 @@
           <section class="pdc-access-card" aria-labelledby="pdc-start-title">
             <div>
               <h2 id="pdc-start-title" data-i18n="pdcOpenCouncil">Discuss my question</h2>
-              <p data-i18n="pdcOpenCopy">Discuss a decision with GPT-6.3 Astra, add context as you go, then ask for a summary.</p>
+              <p data-i18n="pdcOpenCopy">Start an advanced GPT-6.3 Astra discussion with a personal or business council. Follow up over multiple rounds, export the transcript and review the decision.</p>
               <button class="button primary" type="button" data-pdc-open-council data-i18n="pdcOpenCouncil">Discuss my question</button>
               <p class="trust-note" data-i18n="pdcSessionTrust">Free, no account needed. Everyone shares $10 a day, resetting at 00:00 UTC. Avoid sharing sensitive information.</p>
             </div>
@@ -572,7 +572,7 @@
             <article>
               <span>02</span>
               <h3 data-i18n="pdcStepTwoTitle">Open, challenge, and compare perspectives</h3>
-              <p data-i18n="pdcStepTwoCopy">The council surfaces assumptions, risks, opportunities, and competing priorities.</p>
+              <p data-i18n="pdcStepTwoCopy">In A, members develop their positions. In B, they challenge each other, respond and vote. Tied concern votes trigger a runoff.</p>
             </article>
             <article>
               <span>03</span>
@@ -589,7 +589,7 @@
           <section class="pdc-card" aria-live="polite">
             <p class="eyebrow" data-i18n="pdcSessionEyebrow">PDC Council</p>
             <h1>MapKAI PDC</h1>
-            <p class="pdc-subtitle" data-i18n="pdcSessionSubtitle">A structured council debate for clearer decisions.</p>
+            <p class="pdc-subtitle" data-i18n="pdcSessionSubtitle">Advanced discussion · A builds the case. B challenges it, responds and votes. Ask follow-up questions between rounds.</p>
             <p class="trust-note" data-i18n="pdcSessionTrust">Free, no account needed. Everyone shares $10 a day, resetting at 00:00 UTC. Avoid sharing sensitive information.</p>
           </section>
         </div>
@@ -864,10 +864,10 @@
         <ol class="learning-timeline" id="foundationTimeline"></ol>
       </section>
     </main>
-    <script src="/content/field-fables-index.js?v=0.1.485"></script>
-    <script src="/map-progress.js?v=0.1.485"></script>
-    <script src="/content/question-banks.js?v=0.1.485"></script>
-    <script src="/subject-practice.js?v=0.1.485"></script>
-    <script src="/script.js?v=0.1.485"></script>
+    <script src="/content/field-fables-index.js?v=0.1.486"></script>
+    <script src="/map-progress.js?v=0.1.486"></script>
+    <script src="/content/question-banks.js?v=0.1.486"></script>
+    <script src="/subject-practice.js?v=0.1.486"></script>
+    <script src="/script.js?v=0.1.486"></script>
   </body>
 </html>

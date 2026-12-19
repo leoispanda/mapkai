@@ -8,7 +8,7 @@ export function pdcProviderError(code, status) {
 }
 
 export function safePdcProviderError(error) {
-  if (/^ASTRA_(BUDGET_LIMIT|DUPLICATE|UNAVAILABLE|QUOTA|USAGE_PENDING|AUTH|ACCESS|MODEL|FORMAT|REQUEST)$/.test(error?.code || '')) return error;
+  if (/^ASTRA_(CONTEXT_LIMIT|BUDGET_LIMIT|DUPLICATE|UNAVAILABLE|QUOTA|USAGE_PENDING|AUTH|ACCESS|MODEL|FORMAT|REQUEST)$/.test(error?.code || '')) return error;
   if (/^MODEL_(NOT_CONFIGURED|TIMEOUT|RATE_LIMITED|UNAVAILABLE|INVALID_RESPONSE|BLOCKED)$/.test(error?.code || '')) return error;
   const message = String(error?.message || '');
   if (/timeout|abort/i.test(message)) return pdcProviderError('MODEL_TIMEOUT', 504);

@@ -31,7 +31,7 @@ test('Astra receives whole active conditions for discussion and recap, including
   });
   t.mock.method(console, 'warn', () => {});
   for (const action of [{ continue_phase: true }, { final_recap: true }]) {
-    const texts = [299, 300, 301, 500].map(condition);
+    const texts = [299, 500, 501, 4000].map(condition);
     for (const length of [6, 9]) {
       const entries = Array.from({ length }, (_, i) => ({ id: 'key-' + i, text: texts[i] || 'Extra ' + i }));
       const response = await request({ ...action, user_interventions: [...entries, entries[0]] });
@@ -40,20 +40,20 @@ test('Astra receives whole active conditions for discussion and recap, including
       for (const entry of entries) assert.ok(prompt.includes(entry.text));
       assert.equal(prompt.split(texts[0]).length, 2);
     }
-    const legacy = action.final_recap ? { user_interventions: [condition(500)] } : { user_intervention: condition(500) };
+    const legacy = action.final_recap ? { user_interventions: [condition(4000)] } : { user_intervention: condition(4000) };
     assert.equal((await request({ ...action, ...legacy })).status, 429);
-    assert.ok(calls.at(-1).includes(condition(500)));
+    assert.ok(calls.at(-1).includes(condition(4000)));
     const count = calls.length;
-    const invalid = await request({ ...action, user_interventions: [{ id: 'x', text: condition(501) }] });
+    const invalid = await request({ ...action, user_interventions: [{ id: 'x', text: condition(4001) }] });
     assert.equal(invalid.status, 400);
     assert.equal((await invalid.json()).code, 'GUIDANCE_TOO_LONG');
-    assert.equal((await request({ ...action, user_intervention: condition(501) })).status, 400);
-    assert.equal((await request({ ...action, user_question: 'a'.repeat(1201) })).status, 400);
-    assert.equal((await request({ ...action, previous_summary: '中'.repeat(22000) })).status, 413);
+    assert.equal((await request({ ...action, user_intervention: condition(4001) })).status, 400);
+    assert.equal((await request({ ...action, user_question: 'a'.repeat(8001) })).status, 400);
+    assert.equal((await request({ ...action, previous_summary: '中'.repeat(66000) })).status, 413);
     assert.equal(calls.length, count);
   }
-  assert.equal((await request({ continue_phase: true, user_question: 'b'.repeat(1200), user_intervention: condition(500).replace('\n', '\r\n') })).status, 429);
-  assert.ok(calls.at(-1).includes(condition(500)));
+  assert.equal((await request({ continue_phase: true, user_question: 'b'.repeat(8000), user_intervention: condition(4000).replace('\n', '\r\n') })).status, 429);
+  assert.ok(calls.at(-1).includes(condition(4000)));
 });
 
 const uiNames = [
@@ -99,24 +99,24 @@ function client() {
 
 test('oversize paste stays editable, retries reuse ids, edits and removals reach the recap', async () => {
   const { ctx, draft, requests, state } = client();
-  draft.value = condition(501);
+  draft.value = condition(4001);
   await ctx.continuePdcPhase();
   await ctx.stopAndSummarizePdc();
   assert.equal(requests.length, 0);
-  assert.match(ctx.renderPdcPhaseGuidance(), /501\/500/);
-  assert.equal(draft.value, condition(501));
-  draft.value = condition(500);
+  assert.match(ctx.renderPdcPhaseGuidance(), /4001\/4000/);
+  assert.equal(draft.value, condition(4001));
+  draft.value = condition(4000);
   ctx.reply = () => Response.json({ code: 'MODEL_RATE_LIMITED' }, { status: 429 });
   await ctx.continuePdcPhase();
   assert.equal(state.userInterventions.length, 0);
-  assert.equal(draft.value, condition(500));
+  assert.equal(draft.value, condition(4000));
   ctx.reply = live;
   await ctx.continuePdcPhase();
   assert.deepEqual(requests[0].user_interventions, requests[1].user_interventions);
   for (let i = 2; i <= 9; i++) {
     draft.value = 'Extra ' + i;
     await ctx.continuePdcPhase();
-    assert.equal(requests.at(-1).user_interventions[0].text, condition(500));
+    assert.equal(requests.at(-1).user_interventions[0].text, condition(4000));
   }
   assert.equal(new Set(state.userInterventions.map(x => x.id)).size, 9);
   ctx.removePdcCondition('condition-1');
@@ -151,15 +151,16 @@ test('timeout, cancellation and a late response never append or clear a draft', 
   }
 });
 
-test('64 KiB budget first removes redundant details and never drops a condition', async () => {
+test('192 KiB budget includes the full transcript and rejects excess without silently dropping conditions', async () => {
   const { ctx, draft, requests, state } = client();
-  const conditions = [{ id: 'a', text: condition(500) }];
-  const encoded = ctx.serializePdcContext({
-    user_interventions: conditions, latest_phase: { dialogue: ['中'.repeat(24000)], blueWhaleSummary: { text: 'Summary' } },
-  });
-  assert.ok(Buffer.byteLength(encoded) <= 65536);
+  const conditions = [{ id: 'a', text: condition(4000) }];
+  const transcript = '中'.repeat(24000) + ' end of statement';
+  state.pdcPhases[0].dialogue = [{ speakerId: 'ethan-shen', text: transcript }];
+  const encoded = ctx.serializePdcContext({ user_interventions: conditions });
+  assert.ok(Buffer.byteLength(encoded) > 65536 && Buffer.byteLength(encoded) <= 192 * 1024);
+  assert.equal(JSON.parse(encoded).discussion_history[0].dialogue[0].text, transcript);
   assert.deepEqual(JSON.parse(encoded).user_interventions, conditions);
-  state.userInterventions = Array.from({ length: 46 }, (_, i) => ({ id: 'x' + i, text: condition(500) }));
+  state.userInterventions = Array.from({ length: 46 }, (_, i) => ({ id: 'x' + i, text: condition(4000) }));
   draft.value = 'Keep draft';
   await ctx.stopAndSummarizePdc();
   assert.equal(requests.length, 0);

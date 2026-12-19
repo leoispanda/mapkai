@@ -703,6 +703,121 @@ body:not(.founder-mode) .founder-public-entry {
   margin: 0;
 }
 
+.pdc-council-choice {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  min-width: 0;
+  margin: 22px 0;
+  padding: 0;
+  border: 0;
+}
+
+.pdc-council-choice legend {
+  margin-bottom: 8px;
+  font-weight: 750;
+}
+
+.pdc-council-choice label {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  cursor: pointer;
+}
+
+.pdc-council-choice input {
+  accent-color: var(--blue);
+  margin: 5px 0 0;
+}
+
+.pdc-council-choice label:has(:checked) {
+  border-color: var(--blue);
+  background: rgba(37, 99, 235, 0.06);
+}
+
+.pdc-council-choice small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+}
+
+.pdc-past-phase {
+  display: grid;
+  gap: 16px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.pdc-round-nav,
+.pdc-finish-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pdc-round-nav button {
+  min-height: 40px;
+  padding: 7px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.pdc-round-nav button:hover,
+.pdc-round-nav button:focus-visible {
+  border-color: var(--blue);
+}
+
+.pdc-page [data-pdc-round],
+.pdc-page .pdc-advanced-audit {
+  scroll-margin-top: 100px;
+}
+
+.pdc-page .pdc-dialogue-panel,
+.pdc-page .pdc-recap-section,
+.pdc-page .pdc-advanced-audit-grid article {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.pdc-page .pdc-round-controls button,
+.pdc-page .pdc-finish-actions button {
+  white-space: normal;
+  height: auto;
+  line-height: 1.45;
+}
+
+.pdc-page :is(.pdc-table-topic, .pdc-dialogue-board li, .pdc-trail-entry, .pdc-round-summary, .pdc-reintroduced, .pdc-recap-section, .pdc-advanced-audit-grid) :is(p, dd, li, blockquote) {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.75;
+}
+
+.pdc-page .pdc-recap-recommendation,
+.pdc-page .pdc-recap-review,
+.pdc-page .pdc-recap-judgment {
+  grid-column: 1 / -1;
+}
+
+.pdc-page textarea[aria-invalid="true"] {
+  outline: 2px solid #b45309;
+}
+
+@media (max-width: 540px) {
+  .pdc-council-choice,
+  .pdc-page .pdc-advanced-audit-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 .pdc-question-label {
   display: grid;
   gap: 9px;
@@ -830,7 +945,11 @@ body:not(.founder-mode) .founder-public-entry {
 .pdc-roster-panel {
   padding: 14px;
   position: sticky;
-  top: 18px;
+  top: 90px;
+}
+
+.pdc-roster-panel.has-selected-profile {
+  position: static;
 }
 
 .pdc-roster-layout {
@@ -969,11 +1088,7 @@ body:not(.founder-mode) .founder-public-entry {
 }
 
 .pdc-table-topic p {
-  display: -webkit-box;
   margin: 8px 0 0;
-  overflow: hidden;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 4;
   color: var(--ink);
   font-size: 1rem;
   font-weight: 760;
@@ -1003,9 +1118,7 @@ body:not(.founder-mode) .founder-public-entry {
 .pdc-roster-copy strong,
 .pdc-roster-copy small,
 .pdc-roster-copy em {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
 }
 
 .pdc-roster-copy strong {

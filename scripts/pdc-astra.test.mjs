@@ -162,9 +162,9 @@ test('a same-origin preview cannot invoke Astra or retrieve receipts', async t =
   assert.equal(calls.length, 0);
 });
 
-test('the 64 KiB body limit applies to UTF-8 bytes before any model reservation', async t => {
+test('the 192 KiB body limit applies to UTF-8 bytes before any model reservation', async t => {
   const { send, calls, balance } = await fixture(t);
-  const result = await send({ body: { previous_summary: '中'.repeat(22000) } });
+  const result = await send({ body: { previous_summary: '中'.repeat(66000) } });
   assert.equal(result.status, 413);
   assert.equal(result.data.code, 'BODY_TOO_LARGE');
   assert.equal(calls.length, 0);
@@ -248,7 +248,8 @@ test('Astra bills the opening, vote and recap once each, with separate meeting a
     assert.equal(headers.has('x-goog-api-key'), false);
     assert.equal(body.model, model);
     assert.equal(body.store, false);
-    assert.ok(body.max_output_tokens > 0);
+    assert.equal(body.max_output_tokens, 16000);
+    assert.equal(body.reasoning.effort, 'high');
     assert.equal(body.text.format.strict, true);
     assert.equal(body.text.format.name, i === 2 ? 'pdc_final_recap' : 'pdc_phase_dialogue');
     assert.ok(body.input.includes(question));
@@ -464,4 +465,165 @@ test('repairing missing speakers charges both model calls under one meeting', as
   assert.equal(calls.length, 2);
   expectAmounts(result.data.billing, meeting, 2);
   expectAmounts(await balance(meeting), meeting, 2);
+});
+
+function historyRow(row) {
+  return {
+    roundNumber: row.roundNumber, phaseType: row.phaseType, summary: row.blueWhaleSummary.text,
+    dialogue: row.dialogue.map(({ speakerId, text, targetSpeakerId, contributionVote, concernVote }) =>
+      ({ speakerId, text, targetSpeakerId, contributionVote, concernVote })),
+  };
+}
+
+const review = {
+  verdict: 'Revise the pilot.', strongestObjection: 'Volunteers might leave.',
+  assumptions: ['Stable team'], missingEvidence: ['Availability'],
+  reversalConditions: ['Only one volunteer remains'], nextActions: ['Interview both volunteers'],
+};
+
+test('company debate preserves back-and-forth speaking order and counts one ballot per member', async t => {
+  const members = resolveSessionRoster({ modeId: 'company' });
+  const ids = members.map(person => person.id);
+  assert.equal(ids.length, 9);
+  const base = { mode_id: 'company', active_roster_ids: ids };
+  const opening = structuredClone(phase), debate = structuredClone(vote);
+  for (const data of [opening, debate]) {
+    data.visibleStatements.forEach((line, i) => {
+      line.speakerId = ids[i];
+      line.targetSpeakerId = data === opening ? null : ids[(i + 1) % ids.length];
+    });
+    data.memberHistoryPatch.forEach((entry, i) => {
+      entry.speakerId = ids[i];
+      if (data === debate) {
+        entry.contributionVoteGiven = ids[(i + 1) % ids.length];
+        entry.concernVoteGiven = ids[(i + 2) % ids.length];
+      }
+    });
+  }
+  debate.visibleStatements.unshift({ speakerId: ids[1], statementType: 'challenge', targetSpeakerId: ids[0], text: 'Can the team handle extra demand?' });
+  debate.visibleStatements[1].text = 'Cap the pilot at ten readers.';
+  debate.visibleStatements[2].text = 'Then measure the queue before expanding.';
+  const { calls, send, balance, meeting } = await fixture(t, response(opening), response(debate), response(final));
+  const first = await send({ body: base });
+  assert.equal(first.status, 200);
+  const history = [historyRow(first.data.recap.councilRoom.rounds[0])];
+  const next = await send({ body: { ...base, continue_phase: true, phase_type: 'B', discussion_history: history } });
+  assert.equal(next.status, 200);
+  const { dialogue, voteSummary } = next.data.phase;
+  assert.deepEqual(dialogue.map(row => row.text), debate.visibleStatements.map(row => row.text));
+  assert.equal(dialogue[0].concernVote, null);
+  assert.equal(dialogue[2].concernVote.targetSpeakerId, ids[3]);
+  for (const votes of [voteSummary.contributionVotes, voteSummary.concernVotes]) {
+    assert.equal(votes.reduce((sum, row) => sum + row.count, 0), 9);
+  }
+  history.push(historyRow(next.data.phase));
+  const recap = await send({ body: { ...base, final_recap: true, discussion_history: history } });
+  assert.equal(recap.status, 200);
+  assert.match(calls[2].body.input, /extra demand.*ten readers.*measure the queue/);
+  history[1].dialogue[0].concernVote = dialogue[2].concernVote;
+  const invalid = await send({ body: { ...base, final_recap: true, discussion_history: history } });
+  assert.equal(invalid.data.code, 'INVALID_HISTORY');
+  expectAmounts(await balance(meeting), meeting, 3);
+  assert.equal(calls.length, 3);
+});
+
+test('a full meeting carries long turns, replies and votes into a separately metered review', async t => {
+  const opening = structuredClone(phase), debate = structuredClone(vote), summary = structuredClone(final);
+  const marker = '原话保留到末尾';
+  const full = '要先检验读者是否会来，再判断能否每周举办。'.repeat(43) + '\n\n' + marker;
+  const objection = '先检查第一周是否有读者重复参加。'.repeat(32) + '质疑的完整原因';
+  opening.visibleStatements[0].text = full;
+  opening.blueWhaleSummary.text = '先检查来访意愿。'.repeat(100) + '不可遗漏的主持人结论';
+  debate.visibleStatements[1].text = '我不同意改变时间就能解决到场率问题。'.repeat(29) + '质询原话末尾';
+  debate.memberHistoryPatch[1].historyNote = objection;
+  summary.recap.finalRecommendation = '行动取决于志愿者确认的排班。'.repeat(87) + '完整建议结尾';
+  summary.recap.nextActions = Array.from({ length: 11 }, (_, i) => 'Step ' + (i + 1));
+  const { calls, meeting, send, balance } = await fixture(t, response(opening), response(debate), response(summary), response(review));
+  const ask = '我打算组织一次读书会。'.repeat(240) + '\n第二段的关键约束';
+  const base = { user_question: ask, council_tier: 'standard', user_interventions: [{ id: 'key-1', text: condition }] };
+  const initial = await send({ body: base });
+  assert.equal(initial.status, 200);
+  assert.equal(initial.data.effectiveTier, 'advanced');
+  assert.equal(initial.data.recap.councilTier, 'advanced');
+  const first = historyRow(initial.data.recap.councilRoom.rounds[0]);
+  assert.equal(first.dialogue[0].text, full);
+  assert.equal(first.summary, opening.blueWhaleSummary.text);
+  const next = await send({ body: { ...base, continue_phase: true, phase_type: 'B', discussion_history: [first] } });
+  assert.equal(next.status, 200);
+  const second = historyRow(next.data.phase);
+  assert.equal(second.dialogue[1].text, debate.visibleStatements[1].text);
+  assert.equal(second.dialogue[1].concernVote.reason, objection);
+  const context = { ...base, discussion_history: [first, second] };
+  const result = await send({ body: { ...context, final_recap: true } });
+  assert.equal(result.status, 200);
+  assert.deepEqual(result.data.recap, summary.recap);
+  assert.equal(calls.length, 3);
+  const audited = await send({ body: { ...context, advanced_final_audit: true, final_recap_data: result.data.recap } });
+  assert.equal(audited.status, 200);
+  assert.deepEqual(audited.data.audit, review);
+  expectAmounts(await balance(meeting), meeting, 4);
+  assert.equal(calls.length, 4);
+  for (const [index, call] of calls.entries()) {
+    const { input, reasoning, model: chosen, text } = call.body;
+    assert.equal(chosen, model);
+    assert.equal(reasoning.effort, 'high');
+    assert.ok(input.includes('第二段的关键约束'));
+    assert.ok(input.includes(condition));
+    if (index > 0) {
+      assert.equal(input.split(marker).length, 2);
+      assert.ok(input.includes('不可遗漏的主持人结论'));
+    }
+    if (index > 1) {
+      assert.ok(input.includes('质询原话末尾'));
+      assert.ok(input.includes('质疑的完整原因'));
+    }
+    if (index === 3) {
+      assert.equal(text.format.name, 'pdc_decision_review');
+      assert.ok(input.includes('完整建议结尾'));
+    }
+  }
+});
+
+test('a concern tie requires a defense and revote, never a subjective or automatic removal', async t => {
+  const candidates = roster.slice(0, 2).map(p => p.id);
+  const tied = structuredClone(vote);
+  // 4–4–1. Use distinct targets other than the speaker for each ballot.
+  tied.memberHistoryPatch.forEach((row, i) => {
+    row.concernVoteGiven = roster[i === 8 ? 2 : 1 - i % 2].id;
+    row.contributionVoteGiven = roster.find(p => p.id !== row.speakerId && p.id !== row.concernVoteGiven).id;
+  });
+  const runoff = { summary: 'A controlled pilot can resolve the dispute.', statements: roster.map(({ id }, i) => ({
+    speakerId: id, text: 'Consider the objection raised in the opening. Defense ' + i,
+    concernTargetId: candidates[i === 0 ? 1 : 0], reason: 'Unclear threshold ' + i,
+  })) };
+  const { calls, send, meeting, balance } = await fixture(t, response(tied), response(runoff));
+  const first = await send({ body: { continue_phase: true, phase_type: 'B' } });
+  assert.equal(first.status, 200);
+  assert.equal(first.data.phase.rosterUpdate.shouldArchivePerspective, false);
+  assert.deepEqual(new Set(first.data.phase.voteSummary.runoffIds), new Set(candidates));
+  const context = { continue_phase: true, discussion_history: [historyRow(first.data.phase)] };
+  assert.equal((await send({ body: { ...context, phase_type: 'A' } })).status, 400);
+  const second = await send({ body: { ...context, phase_type: 'PK' } });
+  assert.equal(second.status, 200);
+  assert.equal(second.data.phase.phaseType, 'PK');
+  assert.equal(second.data.phase.dialogue.length, roster.length);
+  assert.ok(second.data.phase.dialogue.every(row => row.contentSource === 'model' && row.concernVote && !row.contributionVote));
+  assert.equal(second.data.phase.rosterUpdate.archivedSpeakerId, candidates[0]);
+  assert.deepEqual(second.data.phase.voteSummary.runoffIds, []);
+  assert.equal(calls.length, 2);
+  assert.equal(calls[1].body.text.format.name, 'pdc_concern_runoff');
+  expectAmounts(await balance(meeting), meeting, 2);
+});
+
+test('invalid transcript, runoff or review requests stop before any billing or inference', async t => {
+  const { calls, send, balance } = await fixture(t);
+  for (const body of [
+    { continue_phase: true, phase_type: 'PK' },
+    { continue_phase: true, discussion_history: [{ phaseType: 'A', roundNumber: 1, dialogue: [{ speakerId: 'outsider', text: 'Hello' }], summary: '' }] },
+    { advanced_final_audit: true, final_recap: true },
+    { advanced_final_audit: true, final_recap_data: final.recap },
+    { advanced_final_audit: true, final_recap_data: { finalRecommendation: '' }, discussion_history: [{ phaseType: 'A', roundNumber: 1, dialogue: [{ speakerId: roster[0].id, text: 'Hello' }], summary: '' }] },
+  ]) assert.equal((await send({ body })).status, 400);
+  assert.equal(calls.length, 0);
+  assert.equal((await balance()).remainingUsd, 10);
 });

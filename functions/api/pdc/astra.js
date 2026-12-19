@@ -3,12 +3,12 @@ import { admitAiRequest } from '../_shared/ai-usage.js';
 import { json } from './_shared.js';
 import { isSameOrigin } from '../_shared/rate-limit.js';
 import { runCouncilRequest } from './start.js';
-import { astraError, astraLedger, astraModel, finalOutputFloor } from './astra-billing.js';
+import { astraError, astraLedger, astraModel, councilOutputTokens } from './astra-billing.js';
 import { matchesSchema, pdcProviderError, readProviderJson } from './provider-response.js';
 
 const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
 const failures = {
-  ASTRA_BUDGET_LIMIT: 402, ASTRA_DUPLICATE: 409, ASTRA_QUOTA: 429,
+  ASTRA_CONTEXT_LIMIT: 413, ASTRA_BUDGET_LIMIT: 402, ASTRA_DUPLICATE: 409, ASTRA_QUOTA: 429,
   ASTRA_USAGE_PENDING: 503, ASTRA_UNAVAILABLE: 503,
   ASTRA_AUTH: 503, ASTRA_ACCESS: 503, ASTRA_MODEL: 503, ASTRA_FORMAT: 422, ASTRA_REQUEST: 422,
 };
@@ -91,7 +91,7 @@ export async function onRequest({ request, env = {}, waitUntil }) {
     if (!post) return json({ ok: true, model: astraModel, billing: await ledger.summary() }, 200, privateHeaders);
     if (!key) throw astraError('ASTRA_UNAVAILABLE');
     if (/\s/.test(key) || !key.startsWith('sk-')) throw astraError('ASTRA_AUTH');
-    const deadline = Date.now() + 60000;
+    const deadline = Date.now() + 88000;
     const response = await runCouncilRequest(request, {
       astraGenerate(options) {
         const job = generate(options, { env, request, key, ledger, deadline });
@@ -111,17 +111,18 @@ export async function onRequest({ request, env = {}, waitUntil }) {
 
 async function generate(options, { env, request, key, ledger, deadline }) {
   const { model, instructions, prompt, schemaName, schema, diagnostics, durationKey } = options;
-  if (model !== astraModel || !['pdc_phase_dialogue', 'pdc_final_recap'].includes(schemaName)) {
+  if (model !== astraModel || !['pdc_phase_dialogue', 'pdc_final_recap', 'pdc_concern_runoff', 'pdc_decision_review'].includes(schemaName)) {
     throw astraError('ASTRA_UNAVAILABLE');
   }
   const started = Date.now();
   if (started >= deadline || request.signal?.aborted) throw pdcProviderError('MODEL_TIMEOUT', 504);
-  const maxOutput = Math.max(options.maxOutputTokens, schemaName === 'pdc_final_recap' ? finalOutputFloor : 5000);
+  const maxOutput = councilOutputTokens;
   const body = JSON.stringify({
-    model, store: false, service_tier: 'default', reasoning: { effort: 'low' },
+    model, store: false, service_tier: 'default', reasoning: { effort: 'high' },
     // Standard short cache lifetime is the default. No optional cache overrides.
     max_output_tokens: maxOutput,
-    instructions: instructions + ' Preserve the positions actually expressed. When voting, ground each concern in the prior statements and use distinct active peer IDs for the two votes. Never infer a position from a role alone.',
+    instructions: instructions + ' Preserve the positions actually expressed. Never infer a position from a role alone.'
+      + (schemaName === 'pdc_phase_dialogue' ? ' When voting, justify each concern from the discussion and use distinct active peer IDs for the two votes.' : ''),
     input: prompt, text: { format: { type: 'json_schema', name: schemaName, strict: true, schema } },
   });
   await ledger.checkCapacity(body, maxOutput);

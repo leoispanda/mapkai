@@ -9,8 +9,8 @@ export const astraModel = 'gpt-6.3-astra';
 // and /api/docs/guides/prompt-caching. Reads and writes are subsets of input.
 const rate = { input: 80, cached: 4, write30m: 100, write12h: 200, output: 400 };
 const framingTokens = 4096;
-export const finalOutputFloor = 3200;
-const minimumReservation = framingTokens * rate.write30m + finalOutputFloor * rate.output;
+export const councilOutputTokens = 16_000;
+const minimumReservation = framingTokens * rate.write30m + councilOutputTokens * rate.output;
 const setup = `CREATE TABLE IF NOT EXISTS pdc_astra_calls (
   request_id TEXT NOT NULL, attempt INTEGER NOT NULL, meeting_id TEXT NOT NULL,
   created_at INTEGER NOT NULL, reserved INTEGER NOT NULL CHECK (reserved > 0),
@@ -71,7 +71,8 @@ export async function astraLedger(db, meetingId, requestId, receiptId = '') {
     // Text only, no tools, previous_response_id or remote files. Allow one token
     // per UTF-8 byte of the entire payload plus framing, at the 30m write rate.
     const maxInput = new TextEncoder().encode(body).length + framingTokens;
-    if (maxInput > 272000 || !Number.isSafeInteger(maxOutput) || maxOutput < 1 || maxOutput > 8000)
+    if (maxInput > 272000) throw astraError('ASTRA_CONTEXT_LIMIT', 413);
+    if (!Number.isSafeInteger(maxOutput) || maxOutput < 1 || maxOutput > councilOutputTokens)
       throw astraError('ASTRA_UNAVAILABLE');
     return maxInput * rate.write30m + maxOutput * rate.output;
   }

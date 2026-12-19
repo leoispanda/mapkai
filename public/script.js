@@ -11,7 +11,7 @@ const founderIndicator = document.querySelector(".founder-indicator");
 const canvas = document.getElementById("knowledgeCanvas");
 const ctx = canvas ? canvas.getContext("2d") : null;
 const contactEmail = "hello@mapkai.com";
-const appVersion = "0.1.485";
+const appVersion = "0.1.486";
 const messageBoardKey = "mapkaiMessageBoard";
 const visitorIdKey = "mapkaiVisitorId";
 const storyRatingsKey = "mapkaiStoryRatings";
@@ -292,7 +292,7 @@ const uiText = {
     pdcWatchDemo: "Watch demo",
     pdcEnterLabel: "Enter PDC",
     pdcSessionEyebrow: "PDC Council",
-    pdcSessionSubtitle: "A structured council debate for clearer decisions.",
+    pdcSessionSubtitle: "Advanced discussion · A builds the case. B challenges it, responds and votes. Ask follow-up questions between rounds.",
     pdcSessionTrust: "Free, no account needed. Everyone shares $10 a day, resetting at 00:00 UTC. Avoid sharing sensitive information.",
     pdcResponsibleTitle: "Responsible use & privacy",
     pdcResponsibleFree: "MapKAI is currently a free knowledge initiative.",
@@ -300,13 +300,32 @@ const uiText = {
     pdcResponsibleJudgment: "The final judgment remains yours.",
     pdcResponsibleSensitive: "Please avoid sharing sensitive personal, medical, legal, financial, or confidential business information.",
     pdcQuestionLabel: "Question",
-    pdcQuestionPlaceholder: "Write one question you want to examine.",
-    pdcCharactersRemaining: (count) => `${count} characters left`,
-    pdcStartStandard: "Start council",
+    pdcQuestionPlaceholder: "What are you deciding? Include the options, evidence and constraints.",
+    pdcCharactersRemaining: (count) => count < 0 ? `${-count} characters over the 8,000 limit` : `${count} of 8,000 characters left`,
+    pdcStartAdvanced: "Start advanced discussion",
+    pdcChooseCouncil: "Choose your council",
+    pdcPersonal: "Personal council",
+    pdcPersonalHint: "Life, career and relationships",
+    pdcCompany: "Business council",
+    pdcCompanyHint: "Strategy, customers and execution",
+    pdcQuestionTooLong: "Please shorten your question to 8,000 characters. Your full draft is still here.",
+    pdcExport: "Export transcript (.txt)",
+    pdcJumpEnd: "Discussion controls",
+    pdcRunoff: "Several members tied for the most concern votes. Continue for a runoff debate and another concern vote.",
+    pdcAudit: "Deep review",
+    pdcAuditCost: "Optional. Astra will review the entire discussion and summary. This extra API call uses the shared daily budget.",
+    pdcAuditBusy: "Reviewing the discussion…",
+    pdcAuditRetry: "Retry deep review",
+    pdcAuditVerdict: "Verdict",
+    pdcAuditObjection: "Strongest objection",
+    pdcAuditAssumptions: "Assumptions to test",
+    pdcAuditEvidence: "Missing evidence",
+    pdcAuditReversal: "What would change the decision",
+    pdcFinalNote: "Blue Whale’s closing note",
     astraTitle: "GPT-6.3 Astra",
     astraCheck: "Checking today’s budget…",
     astraRefresh: "Refresh costs",
-    astraPrivacy: "OpenAI receives your question and meeting context. This tab keeps a random receipt for your latest meeting. Avoid sharing sensitive details.",
+    astraPrivacy: "OpenAI receives your question, active follow-ups and the full discussion so far. Export the transcript before leaving. This tab saves only the latest receipt. Avoid sensitive details.",
     astraMeeting: "Your meeting",
     astraLast: "Your last meeting",
     astraSpent: "Spent today · sitewide",
@@ -337,26 +356,27 @@ const uiText = {
     pdcPreparingPhase: "Preparing this phase...",
     pdcRetryRecap: "Retry Council Recap",
     pdcCancelGeneration: "Cancel generation",
-    pdcGenerationTimeout: "PDC took too long to respond. Your question and discussion are saved. Please retry.",
-    pdcGenerationCancelled: "Generation cancelled. Your question and discussion are saved.",
-    pdcDiscussionSaved: "Your discussion is saved. Retry the recap when you are ready.",
+    pdcGenerationTimeout: "PDC took too long to respond. Your question and discussion remain on this page. Please retry.",
+    pdcGenerationCancelled: "Generation cancelled. Your question and discussion remain on this page.",
+    pdcDiscussionSaved: "Your discussion remains on this page. Retry the recap when you are ready.",
     pdcOpenCouncil: "Discuss my question",
-    pdcOpenCopy: "Discuss a decision with GPT-6.3 Astra, add context as you go, then ask for a summary.",
+    pdcOpenCopy: "Start an advanced GPT-6.3 Astra discussion with a personal or business council. Follow up over multiple rounds, export the transcript and review the decision.",
     pdcNewQuestion: "Start a new question",
     pdcContinue: "Continue discussion",
     pdcSummarize: "Summarize discussion",
     pdcRecapReady: "Your discussion summary is ready.",
     pdcCouncilSpeaking: "The council is still speaking...",
     pdcSummarySuggestion: "You have enough discussion to ask for a summary. You can also continue exploring.",
-    pdcRoundLabel: (round, phase) => `Round ${round}${phase} — ${phase === "A" ? "Views" : "Challenges & votes"}`,
-    pdcGuideLabel: "Add a condition (optional)",
+    pdcRoundLabel: (round, phase) => `Round ${round}${phase} — ${phase === "A" ? "Build the case" : phase === "PK" ? "Runoff debate & revote" : "Challenges, replies & votes"}`,
+    pdcGuideLabel: "Ask a follow-up or add a condition (optional)",
     pdcGuidePlaceholder: "Optional: what should the council focus on next?",
-    pdcGuideCopy: "These conditions apply to the next discussion and the recap. Edit or remove them here. Each has a 500-unit limit. Some emoji count as two.",
+    pdcGuideCopy: "Each follow-up or condition can take up to 4,000 characters. Edit or remove it before the next round. The council sees the full discussion and all active conditions.",
     pdcActiveCondition: (n) => `Active condition ${n}`,
     pdcRemoveCondition: "Remove condition",
-    pdcConditionTooLong: "Please shorten each condition to 500 units or fewer. Your draft is still here.",
+    pdcConditionTooLong: "Each condition can have up to 4,000 characters. Your draft is still here.",
     pdcConditionEmpty: "Enter a condition or remove the empty one.",
-    pdcContextTooLarge: "The discussion is too large to send. Shorten or remove a condition and try again. Your draft is still here.",
+    pdcContextTooLarge: "The full discussion exceeds the request limit (up to 192 KiB in UTF-8). No text was removed. Export the transcript, then shorten a condition or start a new discussion.",
+    pdcContextWarning: "The transcript is nearing the request limit. Another round could leave too little room for a summary. Consider summarizing now and exporting the full transcript.",
     pdcCouncilMembers: "Council members",
     pdcActiveMembers: "Speaking members",
     pdcObservers: "Observers",
@@ -417,9 +437,9 @@ const uiText = {
     pdcObserverReturnReason: "Why this view returns",
     pdcCouncilPreview: "Decision council",
     pdcCouncilRoomLabel: "PDC Council Room",
-    pdcCouncilRoundsCopy: "The council reviews your decision in structured rounds.",
-    pdcCurrentRoundLabel: "Current round",
-    pdcLiveDialogueLabel: "Live council dialogue",
+    pdcCouncilRoundsCopy: "Read every turn below. Use the round numbers to jump to a phase. Export your transcript before leaving this page.",
+    pdcCurrentRoundLabel: "Council",
+    pdcLiveDialogueLabel: "Full transcript",
     pdcDecisionLabel: "Decision on the table",
 
     homeTitle: "Map your knowledge with AI",
@@ -698,7 +718,7 @@ const uiText = {
     pdcStepOneTitle: "Bring one real question",
     pdcStepOneCopy: "Start with a decision, tension, or trade-off you actually face.",
     pdcStepTwoTitle: "Open, challenge, and compare perspectives",
-    pdcStepTwoCopy: "The council surfaces assumptions, risks, opportunities, and competing priorities.",
+    pdcStepTwoCopy: "In A, members develop their positions. In B, they challenge each other, respond and vote. Tied concern votes trigger a runoff.",
     pdcStepThreeTitle: "Leave with a clearer decision memo",
     pdcStepThreeCopy: "Blue Whale summarizes the strongest views, remaining tensions, and practical next steps.",
     pdcAccessEyebrow: "Private Access",
@@ -775,7 +795,7 @@ const uiText = {
     aiTransparencyTitle: "How AI is used at MapKAI",
     aiTransparencyLead: "MapKAI combines fixed rules, prepared material, and AI services. This page shows where a model may be involved, where it is not, and how to read the labels.",
     aiTransparencyWhereTitle: "Where AI may be involved",
-    aiTransparencyPdc: "PDC is free and open to everyone. OpenAI’s GPT-6.3 Astra drafts the discussion and summary. All visitors share a $10 daily budget that resets at 00:00 UTC. The optional example uses prepared content.",
+    aiTransparencyPdc: "PDC is free and open to everyone. OpenAI’s GPT-6.3 Astra simulates nine council members and generates the discussion, summary and optional review. All visitors share a $10 daily budget that resets at 00:00 UTC. The optional example uses prepared content.",
     aiTransparencyFallback: "If live PDC generation fails, the interface reports the error and lets you retry. Prepared PDC content is used only in the demo.",
     aiTransparencySpeaking: "Speaking Studio uses Google Gemini for its AI conversation partner Kai and AI-assisted conversation summaries. Its notices explain what you send to that service.",
     aiTransparencyLearning: "AI may assist learning material and framework stories. Prepared content describes when material was stored, not whether a person has reviewed it. Automated AI reviews alone are not human review.",
@@ -821,7 +841,7 @@ const uiText = {
     privacyTechP1: "Basic technical logs may exist through hosting and security providers such as Cloudflare.",
     privacyTechP2: "A browser visitor ID supports aggregate visit counts and article ratings. Submitting a rating sends that ID, the rating, the article path and the interface language to MapKAI.",
     privacyServicesTitle: "AI tools and listening statistics",
-    privacyAiData: "PDC sends your question and relevant discussion context to OpenAI for GPT-6.3 Astra. This tab stores random IDs to retrieve your latest meeting costs. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.",
+    privacyAiData: "PDC sends your question, active follow-ups and the full discussion, including vote reasons, to OpenAI for GPT-6.3 Astra. An optional review also sends the summary. This tab stores random IDs to retrieve your latest meeting costs. Speaking Studio sends audio and the background you provide to Gemini. When you generate a review, MapKAI sends the conversation transcript to Gemini.",
     privacyMusicData: "Music sends a random playback session ID, the song ID and progress to count plays, completion and skips. Votes and article ratings contribute to shared totals. Clearing browser data removes local records. Contact MapKAI about server records.",
     privacyFutureTitle: "Future changes",
     privacyFutureP1: "If MapKAI introduces new features, accounts, or data practices in the future, this page should be updated clearly.",
@@ -944,7 +964,7 @@ const uiText = {
     pdcWatchDemo: "观看演示",
     pdcEnterLabel: "进入 PDC",
     pdcSessionEyebrow: "PDC 讨论室",
-    pdcSessionSubtitle: "通过有序讨论和不同观点，把决定想得更清楚。",
+    pdcSessionSubtitle: "高级讨论 · A 轮深入立论，B 轮相互质询、回应和投票。每轮结束都可以追问。",
     pdcSessionTrust: "免费开放，无需注册。全站每天共享 10 美元，UTC 00:00 重置。请勿分享敏感信息。",
     pdcResponsibleTitle: "负责任使用与隐私",
     pdcResponsibleFree: "MapKAI 目前是一个免费的知识探索项目。",
@@ -952,13 +972,32 @@ const uiText = {
     pdcResponsibleJudgment: "最终判断仍由你自己做出。",
     pdcResponsibleSensitive: "请勿分享个人隐私、医疗、法律、财务等敏感信息，或保密的商业信息。",
     pdcQuestionLabel: "你的问题",
-    pdcQuestionPlaceholder: "写下一个你想认真思考的问题。",
-    pdcCharactersRemaining: (count) => `还可以输入 ${count} 个字符`,
-    pdcStartStandard: "开始讨论",
+    pdcQuestionPlaceholder: "你正在做什么决定？可以写下备选方案、已有证据和现实约束。",
+    pdcCharactersRemaining: (count) => count < 0 ? `已超过 8,000 字符上限 ${-count} 个字符` : `最多 8,000 个字符 · 还可输入 ${count} 个字符`,
+    pdcStartAdvanced: "开始高级讨论",
+    pdcChooseCouncil: "选择委员会",
+    pdcPersonal: "个人委员会",
+    pdcPersonalHint: "生活、职业与人际关系",
+    pdcCompany: "企业委员会",
+    pdcCompanyHint: "战略、用户与执行",
+    pdcQuestionTooLong: "问题最多 8,000 个字符，请精简后再提交。草稿已完整保留。",
+    pdcExport: "导出会议全文（TXT）",
+    pdcJumpEnd: "跳到讨论操作",
+    pdcRunoff: "最高质疑票出现并列。继续讨论时，并列委员将进行对质，全体发言委员重新投出质疑票。",
+    pdcAudit: "深度复核",
+    pdcAuditCost: "可选。Astra 会重新审视会议全文及总结。本次调用额外计费，计入全站每日预算。",
+    pdcAuditBusy: "正在复核会议全文……",
+    pdcAuditRetry: "重试深度复核",
+    pdcAuditVerdict: "复核结论",
+    pdcAuditObjection: "最有力的反对意见",
+    pdcAuditAssumptions: "待验证的假设",
+    pdcAuditEvidence: "缺少的证据",
+    pdcAuditReversal: "哪些变化会推翻结论",
+    pdcFinalNote: "蓝鲸最终判断",
     astraTitle: "GPT-6.3 Astra",
     astraCheck: "正在查询今日预算……",
     astraRefresh: "刷新账单",
-    astraPrivacy: "问题和会议上下文将发送给 OpenAI。此标签页仅保留最近一场的随机账单凭证。请勿填写敏感信息。",
+    astraPrivacy: "问题、生效中的追问和此前的讨论全文会发送给 OpenAI。离开前请导出全文，此标签页只保存最近一场的账单凭证。请勿填写敏感信息。",
     astraMeeting: "我的本场费用",
     astraLast: "我的上一场费用",
     astraSpent: "全站今日已用",
@@ -993,22 +1032,23 @@ const uiText = {
     pdcGenerationCancelled: "已取消生成。你的问题和讨论记录已保留。",
     pdcDiscussionSaved: "讨论记录已保留，你可以重新生成总结。",
     pdcOpenCouncil: "讨论我的问题",
-    pdcOpenCopy: "让 GPT-6.3 Astra 围绕你的决定展开讨论。你可以随时补充条件，准备好时再生成总结。",
+    pdcOpenCopy: "默认使用 GPT-6.3 Astra 高级讨论。可选个人或企业委员会，多轮追问、导出全文，并在总结后进行深度复核。",
     pdcNewQuestion: "开始一个新问题",
     pdcContinue: "继续讨论",
     pdcSummarize: "总结讨论",
     pdcRecapReady: "讨论总结已准备好。",
     pdcCouncilSpeaking: "委员会还在发言……",
     pdcSummarySuggestion: "讨论已经积累了一些观点，你可以生成总结，也可以继续深入。",
-    pdcRoundLabel: (round, phase) => `第 ${round} 轮 ${phase} — ${phase === "A" ? "观点" : "挑战与投票"}`,
-    pdcGuideLabel: "新增条件（选填）",
+    pdcRoundLabel: (round, phase) => `第 ${round} 轮 ${phase} — ${phase === "A" ? "深度立论" : phase === "PK" ? "平票对质与复投" : "质询、回应与投票"}`,
+    pdcGuideLabel: "追问或补充条件（选填）",
     pdcGuidePlaceholder: "选填：下一轮希望重点讨论什么？",
-    pdcGuideCopy: "这些条件会用于后续讨论和总结，可在这里编辑或撤销。每条最多 500 个字符，部分表情占两个字符。",
+    pdcGuideCopy: "每条追问或条件最多 4,000 个字符，可在下一轮前编辑或撤销。讨论、总结和复核会读取会议全文及生效条件。",
     pdcActiveCondition: (n) => `生效条件 ${n}`,
     pdcRemoveCondition: "撤销条件",
-    pdcConditionTooLong: "请将每条条件缩短至 500 个字符以内。草稿已保留。",
+    pdcConditionTooLong: "每条条件最多 4,000 个字符。草稿已完整保留。",
     pdcConditionEmpty: "请填写空白条件或将它撤销。",
-    pdcContextTooLarge: "讨论内容超过发送上限。请缩短或撤销部分条件后重试，草稿已保留。",
+    pdcContextTooLarge: "会议全文超出请求上限（UTF-8 最多 192 KiB）。原文已完整保留，请导出全文，再精简条件或另开新会。",
+    pdcContextWarning: "会议全文接近单次请求上限。再讨论一轮可能没有空间生成总结，建议现在总结并导出全文。",
     pdcCouncilMembers: "委员会成员",
     pdcActiveMembers: "发言成员",
     pdcObservers: "观察成员",
@@ -1069,9 +1109,9 @@ const uiText = {
     pdcObserverReturnReason: "为什么重新听取这个观点",
     pdcCouncilPreview: "决策委员会",
     pdcCouncilRoomLabel: "PDC 讨论室",
-    pdcCouncilRoundsCopy: "通过有序的多轮讨论，审视你的决定。",
-    pdcCurrentRoundLabel: "当前轮次",
-    pdcLiveDialogueLabel: "讨论记录",
+    pdcCouncilRoundsCopy: "下方保留每轮完整发言。点轮次可跳转，离开页面前请导出全文。",
+    pdcCurrentRoundLabel: "委员会",
+    pdcLiveDialogueLabel: "会议全文",
     pdcDecisionLabel: "正在讨论的决定",
 
     speakingRecommendEyebrow: "为你推荐 · 语音对话",
@@ -1349,7 +1389,7 @@ const uiText = {
     pdcStepOneTitle: "带来一个真实问题",
     pdcStepOneCopy: "从一个你真实面对的决定、张力或取舍开始。",
     pdcStepTwoTitle: "打开、挑战并比较视角",
-    pdcStepTwoCopy: "委员会会呈现假设、风险、机会和相互竞争的优先级。",
+    pdcStepTwoCopy: "A 轮深入立论，B 轮针对分歧质询、回应和投票。质疑票最高并列时，可进入 PK 对质并复投。",
     pdcStepThreeTitle: "带走一份更清晰的决策备忘录",
     pdcStepThreeCopy: "Blue Whale 会总结最强观点、仍然存在的张力和可执行的下一步。",
     pdcAccessEyebrow: "私人访问",
@@ -1424,7 +1464,7 @@ const uiText = {
     aiTransparencyTitle: "MapKAI 如何使用 AI",
     aiTransparencyLead: "MapKAI 将固定规则、预先准备的内容和 AI 服务结合起来。本页说明哪些地方可能使用模型、哪些地方没有使用模型，以及如何理解内容标签。",
     aiTransparencyWhereTitle: "可能使用 AI 的地方",
-    aiTransparencyPdc: "PDC 免费向所有人开放。OpenAI 的 GPT-6.3 Astra 会生成委员会讨论和总结。全站每天共享 10 美元额度，UTC 00:00 重置。演示使用提前准备的案例。",
+    aiTransparencyPdc: "PDC 免费向所有人开放。OpenAI 的 GPT-6.3 Astra 模拟九位委员，生成讨论、总结和可选的深度复核。全站每天共享 10 美元额度，UTC 00:00 重置。演示使用提前准备的案例。",
     aiTransparencyFallback: "如果实时 PDC 生成失败，界面会说明错误并支持重试。预先准备的 PDC 内容只用于演示。",
     aiTransparencySpeaking: "英语对话中的 AI 伙伴 Kai 及 AI 辅助生成的对话回顾使用 Google Gemini。功能提示会说明哪些内容会发送给该服务。",
     aiTransparencyLearning: "学习材料和思维框架故事可能由 AI 辅助制作。预先准备内容说明材料提前保存，并不代表已经人工复核。仅由 AI 自动完成的审查，也不等同于人工复核。",
@@ -1470,7 +1510,7 @@ const uiText = {
     privacyTechP1: "托管和安全服务提供方，例如 Cloudflare，可能产生基础技术日志。",
     privacyTechP2: "浏览器访客标识用于访问统计和文章评分。提交评分时，MapKAI 会收到该标识、评分、文章路径与界面语言。",
     privacyServicesTitle: "AI 工具与收听统计",
-    privacyAiData: "PDC 会将问题和相关讨论上下文发送给 OpenAI，由 GPT-6.3 Astra 处理。此标签页保存随机凭证，用于查询最近一场会议的费用。Speaking Studio 会把语音和你提供的背景发送给 Gemini。生成回顾时，MapKAI 会把对话文字发送给 Gemini。",
+    privacyAiData: "PDC 会将问题、生效中的追问和讨论全文（含投票理由）发送给 OpenAI，由 GPT-6.3 Astra 处理。选择深度复核时还会发送会议总结。此标签页保存随机凭证，用于查询最近一场会议的费用。Speaking Studio 会把语音和你提供的背景发送给 Gemini。生成回顾时，MapKAI 会把对话文字发送给 Gemini。",
     privacyMusicData: "音乐会发送随机播放会话标识、歌曲编号和播放进度，用于计算播放、听完和切歌次数。歌曲投票和文章评价会计入共享统计。清除浏览器数据可移除本机记录。如需查询服务器上的记录，请联系 MapKAI。",
     privacyFutureTitle: "未来变化",
     privacyFutureP1: "如果 MapKAI 未来引入新功能、账户或新的数据实践，本页面应清楚更新。",
@@ -12078,7 +12118,7 @@ const pdcRecapSuggestedRound = 3;
 let pdcPlaybackTimer = null;
 let pdcWarmupTimer = null;
 let pdcGenerationRequest = null;
-const pdcGenerationTimeoutMs = 75000;
+const pdcGenerationTimeoutMs = 100000;
 let pdcFounderSummary = null;
 let pdcFounderStatus = { state: "idle", detail: "" };
 const pdcFounderAccessSessionKey = "mapkaiPdcFounderAccessValidated";
@@ -12096,9 +12136,9 @@ function createPdcBaseState(overrides = {}) {
     question: "",
     recap: null,
     founderPreview: false,
-    councilTier: "standard",
-    requestedTier: "standard",
-    effectiveTier: "standard",
+    councilTier: "advanced",
+    requestedTier: "advanced",
+    effectiveTier: "advanced",
     phaseModel: "",
     finalModel: "",
     founderOnlyFullFunction: false,
@@ -12185,9 +12225,9 @@ function resetPdcSessionState({ question = "", status = "ready", message = "" } 
     valid: true,
     accessSessionReady: false,
     founderPreview: false,
-    councilTier: "standard",
-    requestedTier: "standard",
-    effectiveTier: "standard",
+    councilTier: "advanced",
+    requestedTier: "advanced",
+    effectiveTier: "advanced",
     founderOnlyFullFunction: false,
     phaseModel: "",
     finalModel: "",
@@ -12904,7 +12944,7 @@ async function refreshPdcAstraBill() {
     const data = await response.json();
     if (!response.ok || data.ok !== true || !acceptPdcAstraBill(astra, data.billing)) throw new Error("BILL_UNAVAILABLE");
     if (pdcState.astra === astra && !astra.limited) {
-      for (const key of ["message", "phaseMessage", "finalRecapError"]) {
+      for (const key of ["message", "phaseMessage", "finalRecapError", "advancedAuditError"]) {
         if (pdcState[key] === t("astraBudgetLimit")) pdcState[key] = "";
       }
     }
@@ -12933,7 +12973,7 @@ function renderPdcAstraBill() {
   const usd = value => value.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 7 });
   const current = !astra.meetingId || astra.meetingId === bill.meetingId;
   const last = !astra.openingQuestion && bill.meetingId;
-  const busy = astra.loading || pdcState.status === "generating" || pdcState.phaseLoading || pdcState.finalRecapLoading;
+  const busy = astra.loading || pdcState.status === "generating" || pdcState.phaseLoading || pdcState.finalRecapLoading || pdcState.advancedAuditLoading;
   return `<section class="pdc-astra-bill" aria-label="${escapeHtml(t("astraTitle"))}">
     <div class="pdc-astra-head">
       <strong>${escapeHtml(t("astraTitle"))}</strong>
@@ -12982,7 +13022,11 @@ function renderPdcPilot() {
       ${pdcState.phaseMessage && !pdcState.phaseLoading && !pdcState.warmup ? `<section class="pdc-result" role="status"><p class="pdc-status">${escapeHtml(pdcState.phaseMessage)}</p></section>` : ""}
       ${renderPdcReintroducedPerspective()}
       ${(pdcState.discussionStopped || pdcState.demoFinalVisible) && !pdcState.warmup ? renderPdcRecap(pdcState.recap) : ""}
-      ${(pdcState.discussionStopped || pdcState.demoFinalVisible) && !pdcState.warmup ? `<section class="pdc-result"><button class="button primary" type="button" data-pdc-new-question>${escapeHtml(t("pdcNewQuestion"))}</button></section>` : ""}
+      ${pdcState.discussionStopped && !pdcState.demoMode ? renderPdcAdvancedAudit() : ""}
+      ${(pdcState.discussionStopped || pdcState.demoFinalVisible) && !pdcState.warmup ? `<section class="pdc-result pdc-finish-actions">
+        ${pdcState.demoMode ? "" : `<button type="button" class="button secondary" data-pdc-export>${escapeHtml(t("pdcExport"))}</button>`}
+        <button class="button primary" type="button" data-pdc-new-question ${pdcState.advancedAuditLoading ? "disabled" : ""}>${escapeHtml(t("pdcNewQuestion"))}</button>
+      </section>` : ""}
     `;
     return;
   }
@@ -12990,14 +13034,23 @@ function renderPdcPilot() {
     root.innerHTML = renderPdcPreparingShell(t("pdcPreparingFirstRound"));
     return;
   }
-  const remaining = 1200 - pdcState.question.length;
+  const remaining = 8000 - pdcState.question.length;
+  const questionContent = (pdcState.question.startsWith("\n") ? "\n" : "") + pdcState.question;
   root.innerHTML = pdcShellTemplate(`
+    <fieldset class="pdc-council-choice">
+      <legend>${escapeHtml(t("pdcChooseCouncil"))}</legend>
+      ${["personal", "company"].map(mode => `<label>
+        <input type="radio" name="pdc-council" value="${mode}" ${pdcState.selectedMode === mode ? "checked" : ""}>
+        <span><strong>${escapeHtml(t(mode === "company" ? "pdcCompany" : "pdcPersonal"))}</strong>
+        <small>${escapeHtml(t(mode === "company" ? "pdcCompanyHint" : "pdcPersonalHint"))}</small></span>
+      </label>`).join("")}
+    </fieldset>
     <label class="pdc-question-label">
       <span>${escapeHtml(t("pdcQuestionLabel"))}</span>
-      <textarea data-pdc-question maxlength="1200" rows="6" placeholder="${escapeHtml(t("pdcQuestionPlaceholder"))}">${escapeHtml(pdcState.question)}</textarea>
+      <textarea data-pdc-question rows="7" placeholder="${escapeHtml(t("pdcQuestionPlaceholder"))}">${escapeHtml(questionContent)}</textarea>
     </label>
     <p class="pdc-count">${escapeHtml(t("pdcCharactersRemaining", remaining))}</p>
-    <button class="button primary" type="button" data-pdc-start ${pdcState.astra?.loading || pdcState.astra?.limited ? "disabled" : ""}>${escapeHtml(t("pdcStartStandard"))}</button>
+    <button class="button primary" type="button" data-pdc-start ${pdcState.astra?.loading || pdcState.astra?.limited ? "disabled" : ""}>${escapeHtml(t("pdcStartAdvanced"))}</button>
     <button class="button secondary" type="button" data-pdc-watch-demo>${escapeHtml(t("pdcWatchDemo"))}</button>
     ${pdcState.message && !(pdcState.astra?.limited && pdcState.message === t("astraBudgetLimit")) ? `<p class="pdc-status" role="status">${escapeHtml(pdcState.message)}</p>` : ""}
   `);
@@ -13009,6 +13062,7 @@ function openPdcQuestionForm() {
     goToRoute("/toolbox/pdc/session");
   } else {
     resetPdcSessionState({ question: "", status: "ready", message: "" });
+    pdcState.selectedMode = "personal";
     pdcState.astra = createPdcAstraState();
     refresh = refreshPdcAstraBill();
   }
@@ -13133,7 +13187,7 @@ function renderPdcCouncilRoom(recap) {
   const fullDialogue = Array.isArray(currentRound.dialogue) ? currentRound.dialogue : [];
   const isWarmupPhase = currentRound.isWarmup === true;
   const visibleCount = playback ? Math.min(playback.visibleCount, fullDialogue.length) : fullDialogue.length;
-  const dialogue = fullDialogue.slice(0, visibleCount);
+  const dialogue = playback ? fullDialogue.slice(0, visibleCount) : fullDialogue;
   const activeSpeakerId = playback?.activeSpeakerId || "";
   const thinkingLine = playback?.thinkingSpeakerId ? fullDialogue.find((line) => line.speakerId === playback.thinkingSpeakerId) : null;
   const showPhaseAfterPlayback = !isWarmupPhase && (!playback || playback.summaryVisible || playback.complete);
@@ -13172,18 +13226,20 @@ function renderPdcCouncilRoom(recap) {
             </div>
           </div>
         </aside>
-        <section class="pdc-dialogue-panel" aria-label="Live Council Dialogue">
+        <section class="pdc-dialogue-panel" aria-label="${escapeHtml(t("pdcLiveDialogueLabel"))}">
           <div class="pdc-dialogue-panel-head">
             <div>
-              <p class="eyebrow">${escapeHtml(t("pdcCurrentRoundLabel"))}</p>
+              <p class="eyebrow">${escapeHtml(t(pdcState.demoMode ? "pdcDemoMode" : pdcState.selectedMode === "company" ? "pdcCompany" : "pdcPersonal"))}</p>
               <h2>${escapeHtml(t("pdcLiveDialogueLabel"))}</h2>
             </div>
           </div>
           <div class="pdc-table-topic">
             <span>${escapeHtml(t("pdcDecisionLabel"))}</span>
-            <p>${escapeHtml(room.decisionOnTable || pdcState.question || "Question")}</p>
+            <p>${escapeHtml(pdcState.question || room.decisionOnTable || "Question")}</p>
           </div>
-          <div class="pdc-round-status">
+          ${pdcState.demoMode || isWarmupPhase ? "" : renderPdcTranscriptNavigation(rounds)}
+          ${pdcState.demoMode || isWarmupPhase ? "" : rounds.map((phase, index) => index < roundIndex ? renderPdcPastPhase(phase, index) : "").join("")}
+          <div class="pdc-round-status" data-pdc-round="${roundIndex}">
             <strong>${escapeHtml(isWarmupPhase ? t("pdcCouncilThinking") : getPdcPhaseLabel(currentRound.roundNumber || 1, currentRound.phaseType || "A"))}</strong>
             <span>${escapeHtml(isWarmupPhase ? t("pdcCouncilThinking") : fullDialogue.length ? t("pdcStatementCount", fullDialogue.length) : t("pdcNoDialogue"))}</span>
           </div>
@@ -13192,11 +13248,37 @@ function renderPdcCouncilRoom(recap) {
           ${showPhaseAfterPlayback ? renderPdcRoundSummary(currentRound, facilitator) : ""}
           ${showPhaseAfterPlayback ? renderPdcVotingSnapshot(currentRound) : ""}
           ${showPhaseAfterPlayback ? renderPdcRoundOutcome(currentRound) : ""}
+          ${showPhaseAfterPlayback && !pdcState.demoMode ? `<div class="pdc-transcript-end" data-pdc-round="end">
+            <button type="button" class="button secondary" data-pdc-export>${escapeHtml(t("pdcExport"))}</button>
+          </div>` : ""}
           ${showPhaseAfterPlayback ? renderPdcPhaseGuidance(currentRound) : ""}
           ${pdcState.demoMode ? renderPdcDemoRoundControls({ hasDialogue: fullDialogue.length > 0, playbackActive: Boolean(playback?.isPlaying), currentIndex: roundIndex, total: rounds.length }) : (!isWarmupPhase ? renderPdcRoundControls({ hasDialogue: fullDialogue.length > 0, playbackActive: Boolean(playback?.isPlaying) }) : `<div class="pdc-round-controls"><span class="pdc-stopped-label">${escapeHtml(t("pdcPreparingPhase"))}</span><button class="button secondary" type="button" data-pdc-cancel-generation>${escapeHtml(t("pdcCancelGeneration"))}</button></div>`)}
         </section>
       </div>
     </section>`;
+}
+
+function renderPdcTranscriptNavigation(rounds) {
+  return `<nav class="pdc-round-nav" aria-label="${escapeHtml(t("pdcLiveDialogueLabel"))}">
+    ${rounds.map((phase, index) => `<button type="button" data-pdc-jump="${index}" aria-label="${escapeHtml(getPdcPhaseLabel(phase.roundNumber, phase.phaseType))}">
+      ${escapeHtml(String(phase.roundNumber) + phase.phaseType)}${phase.phaseType === "PK" ? ` · ${index + 1}` : ""}
+    </button>`).join("")}
+    <button type="button" data-pdc-jump="end">${escapeHtml(t("pdcJumpEnd"))} ↓</button>
+    <button type="button" data-pdc-export>${escapeHtml(t("pdcExport"))}</button>
+  </nav>`;
+}
+
+function renderPdcPastPhase(phase, index) {
+  return `<section class="pdc-past-phase" data-pdc-round="${index}">
+    <div class="pdc-round-status">
+      <strong>${escapeHtml(getPdcPhaseLabel(phase.roundNumber, phase.phaseType))}</strong>
+      <span>${escapeHtml(t("pdcStatementCount", phase.dialogue.length))}</span>
+    </div>
+    ${renderPdcDialogue(phase.dialogue, "", null, true, false, phase)}
+    ${renderPdcRoundSummary(phase)}
+    ${renderPdcVotingSnapshot(phase)}
+    ${renderPdcRoundOutcome(phase)}
+  </section>`;
 }
 
 function getPdcPhases(room) {
@@ -13258,22 +13340,23 @@ function normalizePdcPhase(phase, index, room) {
   const fallbackRoundNumber = Math.floor(index / 2) + 1;
   const fallbackPhaseType = index % 2 === 0 ? "A" : "B";
   const roundNumber = Number(phase.roundNumber) > 0 ? Number(phase.roundNumber) : fallbackRoundNumber;
-  const phaseType = String(phase.phaseType || fallbackPhaseType).toUpperCase() === "B" ? "B" : "A";
-  const label = phase.phaseLabel || phase.label || getPdcPhaseLabel(roundNumber, phaseType);
+  const type = String(phase.phaseType || fallbackPhaseType).toUpperCase();
+  const phaseType = ["A", "B", "PK"].includes(type) ? type : fallbackPhaseType;
+  const label = getPdcPhaseLabel(roundNumber, phaseType);
   const summary = phase.blueWhaleSummary || {};
   return [{
-    id: phase.id || `round-${roundNumber}${phaseType.toLowerCase()}`,
+    id: phaseType === "PK" ? `round-${roundNumber}-pk-${index}` : phase.id || `round-${roundNumber}${phaseType.toLowerCase()}`,
     label,
     phaseLabel: label,
     roundNumber,
     phaseType,
     previousSummary: phase.previousSummary || "",
-    provider: phase.provider || "",
+    provider: phase.provider || room?.dialogueProvider || "",
     userIntervention: phase.userIntervention || "",
     dialogue: Array.isArray(phase.dialogue) ? phase.dialogue : [],
     blueWhaleSummary: {
       title: "Blue Whale Summary",
-      text: summary.text || room.facilitator?.summary || "",
+      text: summary.text || (index === 0 ? room.facilitator?.summary : "") || "",
       convergenceLevel: summary.convergenceLevel || "low",
       shouldConsiderStopping: summary.shouldConsiderStopping === true,
       suggestedReasonToStop: summary.suggestedReasonToStop || "",
@@ -13311,6 +13394,14 @@ function getPdcRoleLabel(role) {
     "Relationships & Social Impact": "关系与社会影响",
     "Time, Energy & Sustainability": "时间、精力与可持续性",
     "Timing & Momentum": "时机与势头",
+    "Product Growth": "产品增长",
+    "UX / Experience": "用户体验",
+    "Technical / System": "技术与系统",
+    "Brand Narrative": "品牌叙事",
+    "Visual Design": "视觉设计",
+    "User Insight": "用户洞察",
+    Strategy: "企业战略",
+    "Execution / Operations": "执行与运营",
     Facilitator: "主持人",
   };
   return labels[role] || role || t("pdcCouncilMembers");
@@ -13341,7 +13432,7 @@ function renderPdcPlaybackStatus(round, playback, thinkingLine) {
 
 function renderPdcDialogue(dialogue, activeSpeakerId = "", thinkingLine = null, phaseComplete = true, isWarmupPhase = false, round = null) {
   const lines = Array.isArray(dialogue) ? dialogue : [];
-  const isBPhase = !isWarmupPhase && String(round?.phaseType || "").toUpperCase() === "B";
+  const isVotingPhase = !isWarmupPhase && ["B", "PK"].includes(round?.phaseType);
   return `
     <div class="pdc-dialogue-board" aria-label="Live Council Dialogue">
       <ol>
@@ -13349,7 +13440,7 @@ function renderPdcDialogue(dialogue, activeSpeakerId = "", thinkingLine = null, 
           <li class="${isWarmupPhase ? "is-warmup" : ""} ${line.speakerId === activeSpeakerId ? "is-current" : ""}">
             <span>${escapeHtml(line.speakerName || "Council Member")} ${line.role ? `<small>/ ${escapeHtml(getPdcRoleLabel(line.role))}</small>` : ""}</span>
             ${renderPdcRelationLabel(line)}
-            ${isBPhase ? renderPdcVotingLine(line) : `<p>${escapeHtml(line.text || "")}</p>`}
+            ${isVotingPhase ? renderPdcVotingLine(line, round.phaseType) : `<p>${escapeHtml(line.text || "")}</p>`}
           </li>`).join("")}
         ${thinkingLine ? `
           <li class="is-current is-thinking">
@@ -13362,8 +13453,8 @@ function renderPdcDialogue(dialogue, activeSpeakerId = "", thinkingLine = null, 
     </div>`;
 }
 
-function renderPdcVotingLine(line) {
-  const hasContributionVote = Boolean(line.contributionVote?.targetSpeakerName || line.contributionVote?.targetSpeakerId || line.contributionVote?.reason);
+function renderPdcVotingLine(line, phaseType = "B") {
+  const hasContributionVote = phaseType !== "PK" && Boolean(line.contributionVote?.targetSpeakerName || line.contributionVote?.targetSpeakerId || line.contributionVote?.reason);
   const hasConcernVote = Boolean(line.concernVote?.targetSpeakerName || line.concernVote?.targetSpeakerId || line.concernVote?.reason);
   const shouldShowVoteDetails = hasContributionVote || hasConcernVote;
   return `
@@ -13382,17 +13473,17 @@ function renderPdcVotingLine(line) {
 }
 
 function renderPdcRelationLabel(line) {
-  const stanceType = String(line.stanceType || "").toLowerCase();
-  const targetName = line.targetSpeakerName || "";
+  const stanceType = String(line.stanceType || line.statementType || "").toLowerCase();
+  const targetName = line.targetSpeakerName || line.targetSpeakerId || "";
   if (!targetName) return "";
   const labels = currentLanguage === "zh"
-    ? { support: "支持", challenge: "挑战", clarify: "澄清", build: "推进" }
-    : { support: "Supports", challenge: "Challenges", clarify: "Clarifies", build: "Builds on" };
-  return `<em class="pdc-relation-label">${escapeHtml(labels[stanceType] || labels.challenge)} ${escapeHtml(targetName)}</em>`;
+    ? { support: "支持", challenge: "质询", response: "回应", clarify: "澄清", build: "补充" }
+    : { support: "Supports", challenge: "Challenges", response: "Responds to", clarify: "Clarifies", build: "Builds on" };
+  return `<em class="pdc-relation-label">${escapeHtml(labels[stanceType] || labels.response)} ${escapeHtml(targetName)}</em>`;
 }
 
 function renderPdcRoundSummary(round, facilitator) {
-  const summary = round.blueWhaleSummary?.text || facilitator.summary || "";
+  const summary = round.blueWhaleSummary?.text || "";
   if (!summary) return "";
   const shouldSuggestStop = round.blueWhaleSummary?.shouldConsiderStopping === true || round.blueWhaleSummary?.convergenceLevel === "high";
   return `<aside class="pdc-round-summary">
@@ -13404,20 +13495,22 @@ function renderPdcRoundSummary(round, facilitator) {
 
 function renderPdcVotingSnapshot(round) {
   const summary = round.voteSummary;
-  if (!summary || round.phaseType !== "B") return "";
+  if (!summary || !["B", "PK"].includes(round.phaseType)) return "";
   const supported = summary.leadingContributor;
   const pressured = summary.mostPressuredPerspective;
+  const tied = Array.isArray(summary.runoffIds) && summary.runoffIds.length >= 2
+    ? summary.runoffIds.map(id => round.dialogue.find(line => line.speakerId === id)?.speakerName || id).join(" · ") : "";
   return `
     <section class="pdc-vote-snapshot">
       <h3>${escapeHtml(t("pdcVotingSnapshot"))}</h3>
-      <div>
+      ${round.phaseType === "PK" ? "" : `<div>
         <strong>${escapeHtml(t("pdcStrongestContribution"))}</strong>
         <p>${escapeHtml(supported?.speakerName || "-")}${supported?.count ? ` (${escapeHtml(t("pdcSupportCount", Number(supported.count)))})` : ""}</p>
         ${supported?.reasonSummary ? `<small>${escapeHtml(supported.reasonSummary)}</small>` : ""}
-      </div>
+      </div>`}
       <div>
         <strong>${escapeHtml(t("pdcMostChallenged"))}</strong>
-        <p>${escapeHtml(pressured?.speakerName || "-")}${pressured?.count ? ` (${escapeHtml(t("pdcConcernCount", Number(pressured.count)))})` : ""}</p>
+        <p>${escapeHtml(tied || pressured?.speakerName || "-")}${pressured?.count ? ` (${escapeHtml(t("pdcConcernCount", Number(pressured.count)))})` : ""}</p>
         ${pressured?.reasonSummary ? `<small>${escapeHtml(pressured.reasonSummary)}</small>` : ""}
       </div>
       <div>
@@ -13428,7 +13521,7 @@ function renderPdcVotingSnapshot(round) {
 }
 
 function renderPdcRoundOutcome(round) {
-  if (!round || round.phaseType !== "B") return "";
+  if (!round || !["B", "PK"].includes(round.phaseType)) return "";
   const summary = round.voteSummary || {};
   const pressureRows = getPdcRoundPressureRows(round);
   const promoted = summary.leadingContributor || summary.starContributor || summary.operatingModelLead || null;
@@ -13444,11 +13537,11 @@ function renderPdcRoundOutcome(round) {
           <strong>${escapeHtml(t("pdcChallengeFocus"))}</strong>
           ${pressureRows.length ? `<ul>${pressureRows.map((row) => `<li><span>${escapeHtml(row.name)}</span><small>${escapeHtml(t("pdcChallengeCount", Number(row.count)))}</small></li>`).join("")}</ul>` : `<p>${escapeHtml(t("pdcNoChallenges"))}</p>`}
         </div>
-        <div>
+        ${round.phaseType === "PK" ? "" : `<div>
           <strong>${escapeHtml(t("pdcStrongestContribution"))}</strong>
           <p>${escapeHtml(promoted?.speakerName || promoted?.targetSpeakerName || "-")}${promoted?.count ? ` · ${escapeHtml(t("pdcSupportCount", Number(promoted.count)))}` : ""}</p>
           ${promoted?.reasonSummary || promoted?.reason ? `<small>${escapeHtml(promoted.reasonSummary || promoted.reason)}</small>` : ""}
-        </div>
+        </div>`}
         <div>
           <strong>${escapeHtml(t("pdcObserverMoved"))}</strong>
           <p>${escapeHtml(observerMove?.archivedSpeakerName || "-")}</p>
@@ -13488,11 +13581,15 @@ function renderPdcRoundControls({ hasDialogue, playbackActive = false }) {
     return `<div class="pdc-round-controls"><span class="pdc-stopped-label">${escapeHtml(t("pdcRecapReady"))}</span></div>`;
   }
   const currentPhase = pdcState.pdcPhases[clampPdcIndex(pdcState.activeRoundIndex, pdcState.pdcPhases.length)] || null;
+  const next = getNextPdcPhaseSpec(currentPhase);
   const suggestSummary = currentPhase && Number(currentPhase.roundNumber) >= pdcRecapSuggestedRound && currentPhase.phaseType === "B";
+  const recapBytes = serializePdcContext({ final_recap: true }, { measureOnly: true });
+  const warning = recapBytes > 192 * 1024 ? "pdcContextTooLarge" : recapBytes >= 128 * 1024 ? "pdcContextWarning" : "";
   const disabled = pdcState.astra?.loading || pdcState.astra?.limited ? "disabled" : "";
-  return `${suggestSummary ? `<p class="trust-note">${escapeHtml(t("pdcSummarySuggestion"))}</p>` : ""}
+  return `${next.phaseType === "PK" ? `<p class="trust-note">${escapeHtml(t("pdcRunoff"))}</p>` : ""}
+    ${warning ? `<p role="status" class="trust-note">${escapeHtml(t(warning))}</p>` : suggestSummary ? `<p class="trust-note">${escapeHtml(t("pdcSummarySuggestion"))}</p>` : ""}
     <div class="pdc-round-controls">
-      <button class="button secondary" type="button" data-pdc-continue-phase ${disabled}>${escapeHtml(t("pdcContinue"))}</button>
+      <button class="button secondary" type="button" data-pdc-continue-phase ${disabled}>${escapeHtml(t("pdcContinue"))} · ${escapeHtml(next.phaseLabel)}</button>
       <button class="button primary" type="button" data-pdc-stop-summarize ${disabled}>${escapeHtml(t(pdcState.finalRecapError ? "pdcRetryRecap" : "pdcSummarize"))}</button>
     </div>`;
 }
@@ -13518,7 +13615,7 @@ function renderPdcPhaseGuidance() {
     // HTML drops a newline immediately after the opening textarea tag.
     const content = (text.startsWith("\n") ? "\n" : "") + text;
     return `<div>
-      <label><span>${escapeHtml(label)} · <span data-pdc-condition-count>${text.length}/500</span></span>
+      <label><span>${escapeHtml(label)} · <span data-pdc-condition-count>${text.length}/4000</span></span>
         <textarea ${attributes} rows="3" ${locked ? "readonly" : ""} placeholder="${escapeHtml(t("pdcGuidePlaceholder"))}">${escapeHtml(content)}</textarea>
       </label>
       ${id && !locked ? `<button class="button secondary" type="button" data-pdc-remove-condition="${escapeHtml(id)}" aria-label="${escapeHtml(t("pdcRemoveCondition") + " " + (index + 1))}">${escapeHtml(t("pdcRemoveCondition"))}</button>` : ""}
@@ -13540,8 +13637,8 @@ function updatePdcGuidance(input) {
     pdcState.pendingPhaseGuidance = input.value;
   }
   const count = input.closest("label").querySelector("[data-pdc-condition-count]");
-  count.textContent = `${input.value.length}/500`;
-  input.setAttribute("aria-invalid", String(input.value.length > 500));
+  count.textContent = `${input.value.length}/4000`;
+  input.setAttribute("aria-invalid", String(input.value.length > 4000));
 }
 
 function removePdcCondition(id) {
@@ -13558,7 +13655,7 @@ function preparePdcGuidance() {
   const text = pdcState.pendingPhaseGuidance;
   const conditions = pdcState.userInterventions.map(item => ({ ...item }));
   if (text.trim()) conditions.push({ id: `condition-${pdcState.guidanceSequence + 1}`, text });
-  const tooLong = text.length > 500 || conditions.some(item => item.text.length > 500);
+  const tooLong = text.length > 4000 || conditions.some(item => item.text.length > 4000);
   if (tooLong || conditions.some(item => !item.text.trim())) {
     pdcState.phaseMessage = t(tooLong ? "pdcConditionTooLong" : "pdcConditionEmpty");
     renderPdcPilot();
@@ -13574,24 +13671,38 @@ function acceptPdcGuidance(conditions) {
   pdcState.pendingPhaseGuidance = "";
 }
 
-function serializePdcContext(payload) {
-  const encoder = new TextEncoder();
-  const fits = body => encoder.encode(body).byteLength <= 64 * 1024;
-  let body = JSON.stringify(payload);
-  if (fits(body)) return body;
-  // Drop only optional context, never shorten a question or an active condition.
-  const phase = payload.latest_phase;
-  if (phase) payload.latest_phase = {
-    phaseLabel: phase.phaseLabel, roundNumber: phase.roundNumber, phaseType: phase.phaseType,
-    blueWhaleSummary: phase.blueWhaleSummary, rosterUpdate: phase.rosterUpdate,
-  };
-  delete payload.observer_roster_context;
-  if (payload.meeting_memory) payload.meeting_memory = {
-    compactSummary: payload.meeting_memory.compactSummary,
-    compactMemory: payload.meeting_memory.compactMemory,
-  };
-  body = JSON.stringify(payload);
-  if (!fits(body)) throw new Error(t("pdcContextTooLarge"));
+function serializePdcContext(payload, { measureOnly = false } = {}) {
+  // Send every turn once. A phase may also contain obsolete instructions and
+  // model diagnostics, so allow only the actual dialogue, votes and summary.
+  const phases = pdcState.pdcPhases;
+  const vote = value => value?.targetSpeakerId
+    ? { targetSpeakerId: value.targetSpeakerId, reason: value.reason || "" }
+    : undefined;
+  const discussion_history = phases.map(phase => ({
+    roundNumber: phase.roundNumber,
+    phaseType: phase.phaseType,
+    dialogue: phase.dialogue.map(line => ({
+      speakerId: line.speakerId,
+      text: line.text,
+      targetSpeakerId: line.targetSpeakerId || undefined,
+      contributionVote: phase.phaseType === "B" ? vote(line.contributionVote) : undefined,
+      concernVote: vote(line.concernVote),
+    })),
+    summary: phase.blueWhaleSummary?.text || "",
+  }));
+  const body = JSON.stringify({
+    ...payload,
+    mode_id: pdcState.selectedMode,
+    council_tier: "advanced",
+    user_question: pdcState.question,
+    active_roster_ids: pdcState.activeRosterIds,
+    observer_roster_ids: pdcState.observerRosterIds,
+    user_interventions: (payload.user_interventions || pdcState.userInterventions).map(({ id, text }) => ({ id, text })),
+    discussion_history,
+  });
+  const bytes = new TextEncoder().encode(body).byteLength;
+  if (measureOnly) return bytes;
+  if (bytes > 192 * 1024) throw new Error(t("pdcContextTooLarge"));
   return body;
 }
 
@@ -13775,8 +13886,8 @@ function createPdcWarmupPhase({ phaseLabel, roundNumber, phaseType, startedAt, p
 function createPdcWarmupRecap(phase, personas) {
   const roster = normalizePdcWarmupPersonas(personas);
   return {
-    modeId: "personal",
-    modeLabel: "Personal PDC",
+    modeId: pdcState.selectedMode,
+    modeLabel: t(pdcState.selectedMode === "company" ? "pdcCompany" : "pdcPersonal"),
     dialogueProvider: "pending",
     councilRoom: {
       isWarmupRoom: true,
@@ -13797,6 +13908,18 @@ function beginPdcPhasePlayback(phaseIndex) {
   if (!room) return;
   const phases = getPdcPhases(room);
   const phase = phases[clampPdcIndex(phaseIndex, phases.length)];
+  // Live responses arrive complete. Only the prepared demo plays turn by turn.
+  if (!pdcState.demoMode) {
+    pdcState.playback = null;
+    renderPdcPilot();
+    const sessionId = pdcState.pdcSessionId;
+    requestAnimationFrame(() => {
+      if (pdcState.pdcSessionId === sessionId && pdcState.activeRoundIndex === phaseIndex) {
+        document.querySelector(`[data-pdc-round="${phaseIndex}"]`)?.scrollIntoView({ block: "start" });
+      }
+    });
+    return;
+  }
   const dialogue = Array.isArray(phase?.dialogue) ? phase.dialogue : [];
   if (!phase || !dialogue.length) {
     pdcState.playback = null;
@@ -13970,6 +14093,7 @@ function isPdcPreparedResponse(result) {
 
 function getPdcRequestErrorMessage(data, fallback = t("pdcLiveUnavailable")) {
   const messages = {
+    ASTRA_CONTEXT_LIMIT: "pdcContextTooLarge",
     ASTRA_BUDGET_LIMIT: "astraBudgetLimit",
     ASTRA_DUPLICATE: "astraDuplicate",
     ASTRA_UNAVAILABLE: "astraUnavailable",
@@ -14009,7 +14133,7 @@ async function continuePdcPhase() {
   const sessionState = pdcState;
   const sessionId = pdcState.pdcSessionId;
   pdcState.phaseLoading = true;
-  pdcState.phaseMessage = "Preparing this phase...";
+  pdcState.phaseMessage = t("pdcPreparingPhase");
   const nextSpec = getNextPdcPhaseSpec(currentPhase);
   const activeWarmupPersonas = getPdcRosterPersonas(room, phases).filter((persona) => pdcState.activeRosterIds.includes(persona.id));
   beginPdcWarmup({ ...nextSpec, activePersonas: activeWarmupPersonas });
@@ -14032,7 +14156,7 @@ async function continuePdcPhase() {
     if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
     cancelPdcWarmup();
     pdcState.playback = null;
-    pdcState.phaseMessage = error.message || "The next PDC phase could not be generated. Please try again.";
+    pdcState.phaseMessage = error.message || t("pdcLiveUnavailable");
   } finally {
     if (isCurrentPdcGeneration(sessionState, sessionId)) {
       pdcState.phaseLoading = false;
@@ -14042,7 +14166,6 @@ async function continuePdcPhase() {
 }
 
 async function requestNextPdcPhase({ previousPhase, room, conditions }) {
-  const userIntervention = pdcState.pendingPhaseGuidance;
   const nextSpec = getNextPdcPhaseSpec(previousPhase);
   const headers = { "Content-Type": "application/json" };
   const { response, data } = await fetchPdcGeneration({
@@ -14050,36 +14173,18 @@ async function requestNextPdcPhase({ previousPhase, room, conditions }) {
     headers,
     body: serializePdcContext({
       continue_phase: true,
-      mode_id: "personal",
-      user_question: pdcState.question || room.decisionOnTable || "",
-      council_tier: "standard",
-      active_roster_ids: pdcState.activeRosterIds,
-      observer_roster_ids: pdcState.observerRosterIds,
-      observer_roster_context: (pdcState.observerRosterIds || []).map((speakerId) => {
-        const info = getPdcObserverArchiveInfo(speakerId) || {};
-        return {
-          speakerId,
-          archivedStance: info.archivedStance || info.archivedPerspective || "",
-          archivedReason: info.reason || "",
-          lastContribution: info.lastContribution || "",
-          archivedAtPhaseLabel: info.archivedAtPhaseLabel || "",
-          archivedAtRoundNumber: info.archivedAtRoundNumber || 0,
-        };
-      }),
       round_number: nextSpec.roundNumber,
       phase_type: nextSpec.phaseType,
       phase_label: nextSpec.phaseLabel,
-      previous_summary: previousPhase?.blueWhaleSummary?.text || "",
-      meeting_memory: buildPdcCompactPhaseMemory(previousPhase),
       user_interventions: conditions,
     }),
   });
   if (!response.ok || data.ok !== true || !data.phase) throw new Error(getPdcRequestErrorMessage(data));
   if (isPdcPreparedResponse(data) || isPdcPreparedResponse(data.phase)) throw new Error(t("pdcLiveUnavailable"));
   pdcState.recap.dialogueProvider = data.provider || pdcState.recap.dialogueProvider;
-  pdcState.councilTier = data.effectiveTier || data.councilTier || pdcState.councilTier || "standard";
-  pdcState.requestedTier = data.requestedTier || pdcState.requestedTier || "standard";
-  pdcState.effectiveTier = data.effectiveTier || pdcState.councilTier || "standard";
+  pdcState.councilTier = data.effectiveTier || data.councilTier || pdcState.councilTier || "advanced";
+  pdcState.requestedTier = data.requestedTier || pdcState.requestedTier || "advanced";
+  pdcState.effectiveTier = data.effectiveTier || pdcState.councilTier || "advanced";
   pdcState.phaseModel = data.phaseModel || pdcState.phaseModel || "";
   pdcState.finalModel = data.finalModel || pdcState.finalModel || "";
   pdcState.founderOnlyFullFunction = data.founderOnlyFullFunction === true || pdcState.founderOnlyFullFunction === true;
@@ -14108,59 +14213,10 @@ async function requestNextPdcPhase({ previousPhase, room, conditions }) {
       previousSessionCleared: pdcState.previousSessionCleared === true,
     } : null,
   };
-  const phase = normalizePdcPhase({ ...data.phase, provider: data.provider, userIntervention, contentDiagnostics: data.contentDiagnostics || null }, pdcState.pdcPhases.length, room);
+  const phase = normalizePdcPhase({ ...data.phase, provider: data.provider, contentDiagnostics: data.contentDiagnostics || null }, pdcState.pdcPhases.length, room);
   appendPdcMemberHistoryFromPhase(phase, pdcState.pdcPhases.length);
   applyPdcRosterUpdate(phase);
   return phase;
-}
-
-function buildPdcCompactPhaseMemory(previousPhase) {
-  const base = previousPhase?.meetingMemory && typeof previousPhase.meetingMemory === "object" ? previousPhase.meetingMemory : {};
-  const summary = previousPhase?.blueWhaleSummary || {};
-  return {
-    compactSummary: normalizePdcDisplayText(base.compactSummary || summary.text || "").slice(0, 500),
-    activeTensions: normalizePdcMemoryList(base.activeTensions),
-    strongestViews: normalizePdcMemoryList(base.strongestViews),
-    openQuestions: normalizePdcMemoryList(base.openQuestions),
-    convergenceSignals: normalizePdcMemoryList(base.convergenceSignals),
-    compactMemory: {
-      mainTension: normalizePdcDisplayText(base.compactMemory?.mainTension || base.mainTension || summary.strongestDisagreement || "").slice(0, 200),
-      strongestDisagreement: normalizePdcDisplayText(base.compactMemory?.strongestDisagreement || summary.strongestDisagreement || "").slice(0, 200),
-      whatChangedThisPhase: normalizePdcDisplayText(base.compactMemory?.whatChangedThisPhase || summary.influenceShift || "").slice(0, 200),
-      whatNextPhaseShouldExamine: normalizePdcDisplayText(base.compactMemory?.whatNextPhaseShouldExamine || summary.nextFocus || "").slice(0, 200),
-    },
-    memberStateSummaries: buildPdcMemberStateSummaries(),
-    archivedObserverSummaries: getPdcFrozenObserverSummaries(),
-  };
-}
-
-function normalizePdcMemoryList(value) {
-  return Array.isArray(value) ? value.map((item) => normalizePdcDisplayText(item).slice(0, 160)).filter(Boolean).slice(0, 6) : [];
-}
-
-function buildPdcMemberStateSummaries() {
-  const observerIds = new Set((pdcState.observerRosterIds || []).filter(Boolean));
-  const activeIds = new Set((pdcState.activeRosterIds || []).filter((id) => id && !observerIds.has(id)));
-  return Array.from(activeIds).map((speakerId) => {
-    const history = getPdcMemberHistory(speakerId);
-    const latest = history[history.length - 1] || {};
-    const previous = history.length > 1 ? history[history.length - 2] : null;
-    return {
-      speakerId,
-      currentStance: normalizePdcDisplayText(latest.stance || latest.text || "").slice(0, 120),
-      latestStatementSummary: summarizePdcHistoryText(latest.text || latest.stance || ""),
-      latestTargetSummary: latest.targetSpeakerId
-        ? normalizePdcDisplayText(`${latest.statementType || "targeted"} ${latest.targetSpeakerName || latest.targetSpeakerId}`).slice(0, 120)
-        : "",
-      unresolvedTension: summarizePdcHistoryText(latest.stanceShift || latest.historyNote || previous?.text || ""),
-    };
-  }).filter((item) => item.currentStance || item.latestStatementSummary || item.latestTargetSummary || item.unresolvedTension);
-}
-
-function summarizePdcHistoryText(value) {
-  const text = normalizePdcDisplayText(value);
-  if (!text) return "";
-  return text.length > 140 ? `${text.slice(0, 137)}...` : text;
 }
 
 function applyPdcRosterUpdate(phase) {
@@ -14176,7 +14232,7 @@ function freezePdcArchivedObserver(speakerId, phase) {
   if (!speakerId) return null;
   pdcState.archivedObservers ||= {};
   if (pdcState.archivedObservers[speakerId]) return pdcState.archivedObservers[speakerId];
-  const line = (Array.isArray(phase?.dialogue) ? phase.dialogue : []).find((item) => item.speakerId === speakerId) || {};
+  const line = (Array.isArray(phase?.dialogue) ? phase.dialogue : []).findLast((item) => item.speakerId === speakerId) || {};
   const update = phase?.rosterUpdate || {};
   const frozen = {
     speakerId,
@@ -14193,10 +14249,11 @@ function freezePdcArchivedObserver(speakerId, phase) {
 }
 
 function getNextPdcPhaseSpec(previousPhase) {
-  const previousRoundNumber = Number(previousPhase?.roundNumber) || 1;
-  const previousPhaseType = String(previousPhase?.phaseType || "A").toUpperCase() === "B" ? "B" : "A";
-  const phaseType = previousPhaseType === "A" ? "B" : "A";
-  const roundNumber = previousPhaseType === "A" ? previousRoundNumber : previousRoundNumber + 1;
+  const previousRound = Number(previousPhase?.roundNumber) || 1;
+  const previousType = String(previousPhase?.phaseType || "A").toUpperCase();
+  const tied = Array.isArray(previousPhase?.voteSummary?.runoffIds) && previousPhase.voteSummary.runoffIds.length >= 2;
+  const phaseType = previousType === "A" ? "B" : tied ? "PK" : "A";
+  const roundNumber = phaseType === "A" ? previousRound + 1 : previousRound;
   return { roundNumber, phaseType, phaseLabel: getPdcPhaseLabel(roundNumber, phaseType) };
 }
 
@@ -14214,13 +14271,14 @@ async function stopAndSummarizePdc() {
     const result = await requestPdcFinalRecap(conditions);
     if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
     if (!result.recap || isPdcPreparedResponse(result)) throw new Error(t("pdcLiveUnavailable"));
-    pdcState.councilTier = result.effectiveTier || result.councilTier || pdcState.councilTier || "standard";
-    pdcState.requestedTier = result.requestedTier || pdcState.requestedTier || "standard";
-    pdcState.effectiveTier = result.effectiveTier || pdcState.councilTier || "standard";
+    pdcState.councilTier = result.effectiveTier || result.councilTier || pdcState.councilTier || "advanced";
+    pdcState.requestedTier = result.requestedTier || pdcState.requestedTier || "advanced";
+    pdcState.effectiveTier = result.effectiveTier || pdcState.councilTier || "advanced";
     pdcState.phaseModel = result.phaseModel || pdcState.phaseModel || "";
     pdcState.finalModel = result.finalModel || result.modelName || pdcState.finalModel || "";
     pdcState.founderOnlyFullFunction = result.founderOnlyFullFunction === true || pdcState.founderOnlyFullFunction === true;
     pdcState.recap.recap = normalizePdcRecapSectionsForDisplay(result.recap || pdcState.recap.recap);
+    pdcState.recap.blueWhaleFinalNote = typeof result.blueWhaleFinalNote === "string" ? result.blueWhaleFinalNote : "";
     pdcState.recap.finalRecapProvider = result.actualProvider || result.provider || "";
     pdcState.recap.finalRecapModelName = result.modelName || result.finalModel || pdcState.finalModel || "";
     pdcState.recap.finalRecapStrict = result.strict === true;
@@ -14238,7 +14296,7 @@ async function stopAndSummarizePdc() {
     pdcState.discussionStopped = true;
   } catch (error) {
     if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
-    pdcState.finalRecapError = error.message || "Final recap request failed. Please retry.";
+    pdcState.finalRecapError = error.message || t("pdcLiveUnavailable");
     pdcState.providerDiagnostics = {
       phase: pdcState.providerDiagnostics?.phase || pdcState.providerDiagnostics,
       final: { generationFailed: true, providerErrorShort: pdcState.finalRecapError, fallbackUsed: false },
@@ -14256,40 +14314,55 @@ async function stopAndSummarizePdc() {
 }
 
 async function requestPdcFinalRecap(conditions) {
-  const room = pdcState.recap?.councilRoom || {};
-  const phases = getPdcPhases(room);
-  const latestPhase = phases[clampPdcIndex(pdcState.activeRoundIndex, phases.length)] || phases[phases.length - 1] || null;
-  const headers = { "Content-Type": "application/json" };
   const { response, data } = await fetchPdcGeneration({
     method: "POST",
-    headers,
-    body: serializePdcContext({
-      final_recap: true,
-      mode_id: "personal",
-      user_question: pdcState.question || room.decisionOnTable || "",
-      council_tier: "standard",
-      latest_phase: latestPhase && { ...latestPhase, userIntervention: undefined },
-      meeting_memory: latestPhase?.meetingMemory || null,
-      vote_summary: latestPhase?.voteSummary || null,
-      active_roster_ids: pdcState.activeRosterIds.length ? pdcState.activeRosterIds : getPdcRosterPersonas(room, phases).map((persona) => persona.id),
-      observer_roster_ids: pdcState.observerRosterIds || [],
-      observer_roster_context: (pdcState.observerRosterIds || []).map((speakerId) => {
-        const info = getPdcObserverArchiveInfo(speakerId) || {};
-        return {
-          speakerId,
-          archivedStance: info.archivedStance || info.archivedPerspective || "",
-          archivedReason: info?.reason || "",
-          lastContribution: info?.lastContribution || "",
-          archivedAtPhaseLabel: info.archivedAtPhaseLabel || "",
-          archivedAtRoundNumber: info.archivedAtRoundNumber || 0,
-        };
-      }),
-      final_reintroduced_perspective: pdcState.finalReintroducedPerspective,
-      user_interventions: conditions,
-    }),
+    headers: { "Content-Type": "application/json" },
+    body: serializePdcContext({ final_recap: true, user_interventions: conditions }),
   });
   if (!response.ok || data.ok !== true) throw new Error(getPdcRequestErrorMessage(data));
   return data;
+}
+
+async function requestPdcAdvancedAudit() {
+  const sessionState = pdcState;
+  const sessionId = pdcState.pdcSessionId;
+  const astra = pdcState.astra;
+  if (!astra?.billing || astra.loading || astra.limited || pdcState.demoMode || !pdcState.discussionStopped
+      || !pdcState.recap?.recap || pdcState.advancedAudit || pdcState.advancedAuditLoading || pdcGenerationRequest) return;
+  pdcState.advancedAuditLoading = true;
+  pdcState.advancedAuditManualTrigger = true;
+  pdcState.advancedAuditError = "";
+  renderPdcPilot();
+  try {
+    const { response, data } = await fetchPdcGeneration({
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: serializePdcContext({
+        advanced_final_audit: true,
+        final_recap_data: normalizePdcRecapSectionsForDisplay(pdcState.recap.recap),
+        final_reintroduced_perspective: pdcState.finalReintroducedPerspective || undefined,
+        blue_whale_final_note: pdcState.recap.blueWhaleFinalNote || undefined,
+      }),
+    });
+    if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
+    if (!response.ok || data.ok !== true) throw new Error(getPdcRequestErrorMessage(data));
+    const audit = data.audit;
+    if (!["verdict", "strongestObjection"].every(key => typeof audit?.[key] === "string" && audit[key].trim())
+        || !["assumptions", "missingEvidence", "reversalConditions", "nextActions"].every(key =>
+          Array.isArray(audit[key]) && audit[key].every(value => typeof value === "string"))) {
+      throw new Error(t("pdcUnreadableResponse"));
+    }
+    pdcState.advancedAudit = audit;
+    pdcState.advancedAuditCompletedSessionId = sessionId;
+  } catch (error) {
+    if (isCurrentPdcGeneration(sessionState, sessionId)) pdcState.advancedAuditError = error.message || t("pdcLiveUnavailable");
+  } finally {
+    if (isCurrentPdcGeneration(sessionState, sessionId)) {
+      pdcState.advancedAuditLoading = false;
+      renderPdcPilot();
+      document.querySelector(".pdc-advanced-audit")?.scrollIntoView({ block: "start" });
+    }
+  }
 }
 
 function createNextPdcPlaceholderPhase({ previousPhase, room, userIntervention = "" }) {
@@ -14488,7 +14561,7 @@ function renderPdcPerspectiveTrail(history) {
   }
   const groups = [];
   entries.forEach((entry) => {
-    const key = `${entry.roundLabel || ""}|${entry.phaseLabel || ""}`;
+    const key = entry.phaseId || `${entry.roundLabel || ""}|${entry.phaseLabel || ""}`;
     let group = groups.find((item) => item.key === key);
     if (!group) {
       group = { key, roundLabel: entry.roundLabel, phaseLabel: entry.phaseLabel, entries: [] };
@@ -14516,7 +14589,7 @@ function renderPdcPerspectiveTrailEntry(entry) {
   const shouldShowNote = shouldShowPdcTrailField(entry.historyNote, entry.text) && !isGenericPdcTrailNote(entry.historyNote);
   const meta = [
     entry.statementType ? formatPdcStatementType(entry.statementType) : "",
-    entry.targetSpeakerName ? `Targets ${entry.targetSpeakerName}` : "",
+    entry.targetSpeakerName ? `→ ${entry.targetSpeakerName}` : "",
   ].filter(Boolean).join(" · ");
   const voteBits = [
     entry.contributionVoteGiven ? `${t("pdcContributionVote")}: ${entry.contributionVoteGiven}` : "",
@@ -14545,7 +14618,7 @@ function shouldShowPdcTrailField(value, statementText) {
   if (field.includes(statement) || statement.includes(field)) return false;
   const shorter = Math.min(field.length, statement.length);
   const longer = Math.max(field.length, statement.length);
-  if (shorter >= 24 && shorter / longer > 0.82) {
+  if (shorter >= 24 && longer <= 1200 && shorter / longer > 0.82) {
     const sharedLength = longestSharedSubstringLength(field, statement);
     if (sharedLength / shorter > 0.82) return false;
   }
@@ -14582,6 +14655,10 @@ function longestSharedSubstringLength(a, b) {
 }
 
 function formatPdcStatementType(value) {
+  if (currentLanguage === "zh") {
+    const label = { position: "立论", update: "更新立场", challenge: "质询", response: "回应", clarify: "澄清", build: "补充", support: "支持", voting_record: "投票记录" }[value];
+    if (label) return label;
+  }
   const text = String(value || "").replace(/[_-]+/g, " ").trim();
   return text ? text.charAt(0).toUpperCase() + text.slice(1) : "";
 }
@@ -14638,18 +14715,18 @@ function isPdcPlaceholderLine(line) {
 function createPdcHistoryItem({ phase, line, phaseIndex, lineIndex }) {
   const targetName = line.targetSpeakerName || findPdcPersonaById(line.targetSpeakerId)?.englishName || findPdcPersonaById(line.targetSpeakerId)?.name || "";
   const phaseId = phase.id || `${phase.roundNumber || phaseIndex + 1}-${phase.phaseType || ""}-${normalizePdcDisplayText(phase.phaseLabel || phase.label || "")}`;
-  const isBPhase = String(phase.phaseType || "").toUpperCase() === "B";
+  const isBPhase = ["B", "PK"].includes(phase.phaseType);
   const contributionVoteGiven = line.contributionVote?.targetSpeakerName || line.contributionVote?.targetSpeakerId || "";
   const concernVoteGiven = line.concernVote?.targetSpeakerName || line.concernVote?.targetSpeakerId || "";
   return {
     phaseId,
-    historyKey: `${phaseId}:${line.speakerId}`,
+    historyKey: `${phaseId}:${line.speakerId}:${lineIndex}`,
     speakerId: line.speakerId,
     speakerName: line.speakerName || "",
     role: line.role || "",
     roundLabel: phase.label || phase.phaseLabel || "",
     phaseLabel: phase.phaseLabel || phase.label || "",
-    statementType: isBPhase ? "voting_record" : line.statementType || line.stanceType || "",
+    statementType: line.statementType || line.stanceType || (isBPhase ? "voting_record" : ""),
     text: line.text || line.stanceSummary || "",
     targetSpeakerId: line.targetSpeakerId || "",
     targetSpeakerName: targetName,
@@ -14842,9 +14919,9 @@ function getPersonaInitials(persona) {
   return source.slice(0, 2).toUpperCase();
 }
 
-function renderPdcRecap(recap) {
+function getPdcRecapSections(recap) {
   const recapSections = normalizePdcRecapSectionsForDisplay(recap.recap || recap.sections || {});
-  const sections = [
+  return [
     [t("pdcDecisionFrame"), recapSections.decisionFrame, "frame"],
     [t("pdcCoreTension"), recapSections.coreTension, "tension"],
     [t("pdcHighlights"), recapSections.councilHighlights, "highlights"],
@@ -14854,7 +14931,12 @@ function renderPdcRecap(recap) {
     [t("pdcNextActions"), recapSections.nextActions, "actions"],
     [t("pdcWhatNotToDo"), recapSections.whatNotToDo, "warning"],
     [t("pdcReflectionNote"), recapSections.reflectionNote, "note"],
+    ...(recap.blueWhaleFinalNote ? [[t("pdcFinalNote"), recap.blueWhaleFinalNote, "judgment"]] : []),
   ];
+}
+
+function renderPdcRecap(recap) {
+  const sections = getPdcRecapSections(recap);
   return `
     <section class="pdc-result pdc-decision-memo">
       <div class="pdc-memo-head">
@@ -14877,31 +14959,72 @@ function renderPdcRecap(recap) {
     </section>`;
 }
 
-function renderPdcRecapNotice(recap) {
-  const provider = recap.finalRecapProvider || "";
-  const notice = recap.placeholderNotice || "";
-  if (provider === "openai" && !recap.finalRecapFallbackUsed) {
-    return `<p class="pdc-placeholder-notice">Generated Council Recap</p>`;
-  }
-  if (recap.finalRecapFallbackUsed && notice) return `<p class="pdc-placeholder-notice">${escapeHtml(notice)}</p>`;
-  if (recap.isPlaceholder) return `<p class="pdc-placeholder-notice">Development placeholder output — live PDC API is not connected yet.</p>`;
-  return "";
+function getPdcAuditSections(audit) {
+  return [
+    [t("pdcAuditVerdict"), audit.verdict],
+    [t("pdcAuditObjection"), audit.strongestObjection],
+    [t("pdcAuditAssumptions"), audit.assumptions],
+    [t("pdcAuditEvidence"), audit.missingEvidence],
+    [t("pdcAuditReversal"), audit.reversalConditions],
+    [t("pdcNextActions"), audit.nextActions],
+  ];
 }
 
-function renderPdcAdaptiveFinalPackage(adaptivePackage) {
-  const sections = Array.isArray(adaptivePackage?.sections) ? adaptivePackage.sections : [];
-  if (!sections.length) return `<p>${escapeHtml(adaptivePackage?.title || "-")}</p>`;
-  return `
-    ${adaptivePackage.title ? `<p><strong>${escapeHtml(adaptivePackage.title)}</strong></p>` : ""}
-    <div class="pdc-adaptive-package-sections">
-      ${sections.map((section) => `
-        <section>
-          <h4>${escapeHtml(section.heading || "Decision section")}</h4>
-          ${section.content ? `<p>${escapeHtml(normalizePdcDisplayText(section.content))}</p>` : ""}
-          ${renderPdcAuditList(section.bullets)}
-        </section>
-      `).join("")}
-    </div>`;
+function renderPdcAdvancedAudit() {
+  const { advancedAudit: audit, advancedAuditLoading: loading, advancedAuditError: error, astra } = pdcState;
+  const disabled = !astra?.billing || astra.loading || astra.limited;
+  return `<section class="pdc-result pdc-advanced-audit" aria-live="polite">
+    <div class="pdc-audit-head"><div>
+      <h2>${escapeHtml(t("pdcAudit"))}</h2>
+      ${audit ? "" : `<p>${escapeHtml(t(loading ? "pdcAuditBusy" : "pdcAuditCost"))}</p>`}
+    </div></div>
+    ${audit ? `<div class="pdc-advanced-audit-grid">
+      ${getPdcAuditSections(audit).map(([title, value], index) => `
+        <article class="${index === 0 ? "pdc-audit-highlight" : index === 1 ? "pdc-audit-judgment" : ""}">
+          <h3>${escapeHtml(title)}</h3>
+          ${Array.isArray(value) ? renderPdcAuditList(value) : `<p>${escapeHtml(value)}</p>`}
+        </article>`).join("")}
+    </div>` : loading
+      ? `<button type="button" class="button secondary" data-pdc-cancel-generation>${escapeHtml(t("pdcCancelGeneration"))}</button>`
+      : `<button type="button" class="button pdc-audit-button" data-pdc-audit ${disabled ? "disabled" : ""}>${escapeHtml(t(error ? "pdcAuditRetry" : "pdcAudit"))}</button>`}
+    ${error ? `<p class="pdc-status" role="status">${escapeHtml(error)}</p>` : ""}
+  </section>`;
+}
+
+function buildPdcTranscript() {
+  const output = ["MapKAI PDC · GPT-6.3 Astra", t(pdcState.selectedMode === "company" ? "pdcCompany" : "pdcPersonal"), pdcState.question];
+  pdcState.userInterventions.forEach(({ text }, i) => output.push(t("pdcActiveCondition", i + 1), text));
+  for (const phase of pdcState.pdcPhases) {
+    output.push(getPdcPhaseLabel(phase.roundNumber, phase.phaseType));
+    for (const line of phase.dialogue) {
+      const target = line.targetSpeakerName || line.targetSpeakerId;
+      output.push([line.speakerName || line.speakerId, line.role, target && `→ ${target}`].filter(Boolean).join(" · "), line.text);
+      for (const [vote, label] of [[line.contributionVote, "pdcContributionVote"], [line.concernVote, "pdcConcernVote"]]) {
+        if (!vote || (phase.phaseType === "PK" && label === "pdcContributionVote")) continue;
+        output.push([t(label), vote.targetSpeakerName || vote.targetSpeakerId, vote.reason].filter(Boolean).join(" · "));
+      }
+    }
+    if (phase.blueWhaleSummary?.text) output.push(t("pdcRoundSummaryTitle"), phase.blueWhaleSummary.text);
+    if (phase.rosterUpdate?.reason) output.push(t("pdcWhaleInterpretation"), phase.rosterUpdate.reason);
+  }
+  const returned = pdcState.finalReintroducedPerspective;
+  if (returned) output.push(t("pdcReintroduced"), returned.speakerName, returned.reasonForReintroduction, returned.finalReflection);
+  const append = sections => sections.forEach(([heading, value]) => output.push(heading, ...(Array.isArray(value) ? value : [value])));
+  if (pdcState.discussionStopped) append(getPdcRecapSections(pdcState.recap));
+  if (pdcState.advancedAudit) append(getPdcAuditSections(pdcState.advancedAudit));
+  return output.filter(Boolean).join("\n\n");
+}
+
+function downloadPdcTranscript() {
+  if (pdcState.demoMode || !pdcState.pdcPhases.length) return;
+  const url = URL.createObjectURL(new Blob([buildPdcTranscript()], { type: "text/plain;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `MapKAI-PDC-${new Date().toISOString().slice(0, 10)}.txt`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
 }
 
 function renderPdcAuditList(items) {
@@ -14911,8 +15034,8 @@ function renderPdcAuditList(items) {
 
 function normalizePdcRecapSectionsForDisplay(sections) {
   const source = sections && typeof sections === "object" ? sections : {};
-  const clean = (value) => cleanPdcFinalRecapText(normalizePdcDisplayText(value));
-  const cleanList = (value) => normalizePdcDisplayList(value).map(cleanPdcFinalRecapText).filter(Boolean);
+  const clean = normalizePdcDisplayText;
+  const cleanList = normalizePdcDisplayList;
   return {
     decisionFrame: clean(source.decisionFrame),
     coreTension: clean(source.coreTension),
@@ -14933,7 +15056,7 @@ function normalizePdcDisplayList(value) {
 }
 
 function normalizePdcDisplayText(value) {
-  if (typeof value === "string" || typeof value === "number" || typeof value === "boolean") return String(value).replace(/\s+/g, " ").trim();
+  if (typeof value === "string" || typeof value === "number" || typeof value === "boolean") return String(value);
   if (Array.isArray(value)) return value.map((item) => normalizePdcDisplayText(item)).filter(Boolean).join(" ");
   if (value && typeof value === "object") {
     const keys = ["speaker", "speakerName", "name", "title", "role", "action", "warning", "summary", "text", "reason", "why", "detail", "details", "recommendation", "note"];
@@ -14947,33 +15070,6 @@ function normalizePdcDisplayText(value) {
     }
   }
   return "";
-}
-
-function cleanPdcFinalRecapText(value) {
-  let text = String(value || "").replace(/\s+/g, " ").trim();
-  if (!text) return "";
-  const replacements = [
-    [/Rex Velocity\s*\/\s*Rex Velocity|Rex Velocity|Rex Velocity/g, "Rex Velocity"],
-    [/Vera Flow\s*\/\s*Vera Flow|Vera Flow|Vera Flow/g, "Vera Flow"],
-    [/Max Build\s*\/\s*Max Build|Max Build|Max Build/g, "Max Build"],
-    [/Nina Ember\s*\/\s*Nina Ember|Nina Ember|Nina Ember/g, "Nina Ember"],
-    [/Wang Zhibai\s*\/\s*(Wang Zhibai|姜飞力)|姜飞力|Wang Zhibai|Wang Zhibai/g, "Wang Zhibai"],
-    [/Owen Insight\s*\/\s*Owen Insight|Owen Insight|Owen Insight/g, "Owen Insight"],
-    [/Adrian North\s*\/\s*Adrian North|Adrian North|Adrian North/g, "Adrian North"],
-    [/Mira Ethos\s*\/\s*Mira Ethos|Mira Ethos|Mira Ethos/g, "Mira Ethos"],
-    [/Orion Zhuge\s*\/\s*诸葛观辰|诸葛观辰|Orion Zhuge/g, "Orion Zhuge / 诸葛观辰"],
-    [/Blue Whale\s*\/\s*蓝鲸|蓝鲸|Blue Whale/g, "Blue Whale / 蓝鲸"],
-    [/牛顿/g, "Blue Whale / 蓝鲸"],
-  ];
-  replacements.forEach(([pattern, replacement]) => {
-    text = text.replace(pattern, replacement);
-  });
-  const phases = Array.isArray(pdcState.pdcPhases) ? pdcState.pdcPhases : [];
-  const hasVotes = phases.some((phase) => phase.voteSummary);
-  const hasObservers = Array.isArray(pdcState.observerRosterIds) && pdcState.observerRosterIds.length > 0;
-  if (hasVotes && /no formal vote|no vote|没有正式投票|未进行投票/i.test(text)) return "";
-  if (hasObservers && /no observers|no observer|没有观察者|无观察者/i.test(text)) return "";
-  return text;
 }
 
 function renderPdcReintroducedPerspective() {
@@ -15029,7 +15125,7 @@ function getPdcLifecycleDiagnostics(phaseDiagnostics = null) {
     observerHistoryUpdateBlockedCount: phaseDiagnostics?.observerHistoryUpdateBlockedCount || 0,
     observerCurrentStanceUpdateBlockedCount: phaseDiagnostics?.observerCurrentStanceUpdateBlockedCount || 0,
     archivedObserverSummaryCharLength: JSON.stringify(frozenSummaries).length,
-    activeMemberSummaryCount: buildPdcMemberStateSummaries().length,
+    activeMemberSummaryCount: pdcState.activeRosterIds.filter(id => getPdcMemberHistory(id).length).length,
     observerFullTrailIncludedInPrompt: false,
     maxNormalRound: pdcRecapSuggestedRound,
     currentRoundNumber: Number(currentPhase?.roundNumber || 0),
@@ -15103,15 +15199,16 @@ async function startPdcExperience() {
   if (!pdcState.valid || pdcState.status === "generating" || pdcState.phaseLoading || pdcState.finalRecapLoading || isPdcPlaybackActive()) return;
   const astra = pdcState.astra;
   if (!isPdcAstraRoute() || pdcState.demoMode || !astra?.billing || astra.loading || astra.limited) return;
-  const question = document.querySelector("[data-pdc-question]")?.value.trim() || "";
-  const nextQuestion = question.slice(0, 1200);
-  if (nextQuestion.length < 8) {
-    pdcState.message = t("pdcQuestionRequired");
+  const nextQuestion = document.querySelector("[data-pdc-question]")?.value || "";
+  if (nextQuestion.trim().length < 8 || nextQuestion.length > 8000) {
+    pdcState.question = nextQuestion;
+    pdcState.message = t(nextQuestion.length > 8000 ? "pdcQuestionTooLong" : "pdcQuestionRequired");
     renderPdcPilot();
     return;
   }
   // Retrying the same opening keeps any charges from the previous attempt.
-  if (astra.openingQuestion !== nextQuestion) {
+  if (astra.openingQuestion !== nextQuestion || astra.openingMode !== pdcState.selectedMode) {
+    astra.openingMode = pdcState.selectedMode;
     astra.meetingId = crypto.randomUUID();
     astra.receiptId = crypto.randomUUID();
     browserSessionStorage.setItem("mapkaiPdcAstraReceipt", JSON.stringify({ meetingId: astra.meetingId, receiptId: astra.receiptId }));
@@ -15127,9 +15224,9 @@ async function startPdcExperience() {
       method: "POST",
       headers,
       body: JSON.stringify({
-        mode_id: "personal",
+        mode_id: pdcState.selectedMode,
         user_question: pdcState.question,
-        council_tier: "standard",
+        council_tier: "advanced",
       }),
     });
     if (!response.ok || data.ok !== true) throw new Error(getPdcRequestErrorMessage(data));
@@ -15137,9 +15234,9 @@ async function startPdcExperience() {
     if (!isCurrentPdcGeneration(sessionState, sessionId)) return;
     const warmupDiagnostics = finishPdcWarmup();
     pdcState.recap = data.recap;
-    pdcState.councilTier = data.effectiveTier || data.councilTier || data.recap?.councilTier || pdcState.councilTier || "standard";
-    pdcState.requestedTier = data.requestedTier || data.recap?.requestedTier || pdcState.requestedTier || "standard";
-    pdcState.effectiveTier = data.effectiveTier || data.recap?.effectiveTier || pdcState.councilTier || "standard";
+    pdcState.councilTier = data.effectiveTier || data.councilTier || data.recap?.councilTier || pdcState.councilTier || "advanced";
+    pdcState.requestedTier = data.requestedTier || data.recap?.requestedTier || pdcState.requestedTier || "advanced";
+    pdcState.effectiveTier = data.effectiveTier || data.recap?.effectiveTier || pdcState.councilTier || "advanced";
     pdcState.phaseModel = data.phaseModel || data.recap?.phaseModel || "";
     pdcState.finalModel = data.finalModel || data.recap?.finalModel || "";
     pdcState.founderOnlyFullFunction = data.founderOnlyFullFunction === true || data.recap?.founderOnlyFullFunction === true;
@@ -15188,7 +15285,7 @@ async function startPdcExperience() {
     cancelPdcWarmup();
     pdcState.playback = null;
     pdcState.status = "ready";
-    pdcState.message = error.message || "The PDC experience could not be generated. Please try again later.";
+    pdcState.message = error.message || t("pdcLiveUnavailable");
     renderPdcPilot();
   }
 }
@@ -27976,7 +28073,7 @@ function drawKnowledgeMap() {
     return;
   }
   if (spatialAtlasImport) return;
-  spatialAtlasImport = import("/map3d.js?v=0.1.485").then(({ createSpatialAtlas }) => {
+  spatialAtlasImport = import("/map3d.js?v=0.1.486").then(({ createSpatialAtlas }) => {
     spatialAtlasInstance = createSpatialAtlas(document.getElementById("spatialAtlas"), {
       state: spatialAtlasState(),
       onOpen(code) { mapOpenSubject(code); },
@@ -28089,6 +28186,20 @@ document.addEventListener("click", (event) => {
   const removeCondition = event.target.closest("[data-pdc-remove-condition]");
   if (removeCondition) {
     removePdcCondition(removeCondition.dataset.pdcRemoveCondition);
+    return;
+  }
+  const jump = event.target.closest("[data-pdc-jump]");
+  if (jump) {
+    const target = jump.dataset.pdcJump;
+    if (/^(?:end|\d+)$/.test(target)) document.querySelector(`[data-pdc-round="${target}"]`)?.scrollIntoView({ block: "start" });
+    return;
+  }
+  if (event.target.closest("[data-pdc-export]")) {
+    downloadPdcTranscript();
+    return;
+  }
+  if (event.target.closest("[data-pdc-audit]")) {
+    requestPdcAdvancedAudit();
     return;
   }
   if (event.target.closest("[data-pdc-astra-refresh]")) {
@@ -28259,10 +28370,14 @@ document.addEventListener("input", (event) => {
   if (event.target.matches("[data-pdc-phase-guidance], [data-pdc-condition]")) {
     updatePdcGuidance(event.target);
   }
+  if (event.target.matches("[name='pdc-council']") && !pdcState.recap && pdcState.status === "ready") {
+    pdcState.selectedMode = event.target.value === "company" ? "company" : "personal";
+  }
   if (event.target.matches("[data-pdc-question]")) {
-    pdcState.question = event.target.value.slice(0, 1200);
+    pdcState.question = event.target.value;
+    event.target.setAttribute("aria-invalid", String(pdcState.question.length > 8000));
     const count = document.querySelector(".pdc-count");
-    if (count) count.textContent = t("pdcCharactersRemaining", 1200 - pdcState.question.length);
+    if (count) count.textContent = t("pdcCharactersRemaining", 8000 - pdcState.question.length);
   }
   if (event.target.matches("[name='pdc-final-observer']")) {
     pdcState.finalRoundPreviewSelection = event.target.value || "";

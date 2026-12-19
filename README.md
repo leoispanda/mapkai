@@ -44,6 +44,10 @@ Keep these values in production secrets. See [Founder sign-in and preview isolat
 
 ### Public Astra PDC
 
+The advanced council is the default. Astra simulates nine personal or company perspectives. Members present positions in A, then challenge and defend specific arguments before casting contribution and concern votes in B. A tie for the most concern votes can trigger a debate and revote (PK) when more than three members remain. The visitor chooses each next phase, the recap and a separate optional decision review. Each of these steps uses the shared budget.
+
+Continuations, recaps and reviews include the full prior dialogue, vote reasons, phase summaries and active conditions. The page keeps the transcript in memory and offers a local TXT export. Questions allow 8,000 characters and each follow-up allows 4,000. The client warns as the session approaches the 192 KiB request limit. Oversized requests fail explicitly, preserving the transcript for export.
+
 Anyone can open [PDC with GPT-6.3 Astra](https://www.mapkai.com/toolbox/pdc/session) without an account. All live meetings use `/api/pdc/astra` and the server-side `openai_free_credit_key` secret. The former `/api/pdc/start` endpoint returns HTTP 410. If Astra is unavailable, the meeting stops without switching models or credentials. The prepared demo makes no model calls. The browser keeps a random receipt key and meeting ID in tab storage to restore the most recent receipt. Requests without these identifiers receive only site-wide totals.
 
 All Astra meetings share $10 per UTC day. D1 reserves a conservative estimate before each model call, including repairs. If there is too little left to cover the next request, generation stops and the page displays the daily limit notice. Reported tokens and [standard pricing](https://developers.openai.com/api/docs/models/gpt-6.3-astra) determine the estimated charge. A missing receipt holds its reservation against the original day. The allowance resets at 00:00 UTC without deleting records. Meeting totals include calls made across midnight. The daily budget is independent of OpenAI account credits.

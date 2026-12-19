@@ -12,6 +12,14 @@ const functions = [
   'isPdcPreparedResponse', 'startPdcExperience', 'continuePdcPhase', 'requestNextPdcPhase',
   'preparePdcGuidance', 'acceptPdcGuidance', 'serializePdcContext', 'getPdcPhases', 'isPdcPlaybackActive',
   'getPdcPhaseLabel', 'getNextPdcPhaseSpec', 'clampPdcIndex', 'requestPdcFinalRecap', 'stopAndSummarizePdc',
+  'requestPdcAdvancedAudit', 'getPdcAuditSections', 'renderPdcAdvancedAudit', 'renderPdcAuditList',
+  'normalizePdcDisplayText', 'normalizePdcDisplayList', 'normalizePdcRecapSectionsForDisplay', 'getPdcRecapSections',
+  'normalizePdcPhase', 'createPdcMeetingMemory', 'renderPdcRecap', 'renderPdcCouncilRoom', 'getPdcContentLabel',
+  'getGenericPdcProvenanceLabel', 'getPdcPlaybackForRound', 'renderPdcTranscriptNavigation', 'renderPdcPastPhase',
+  'getPersonaInitials', 'renderPdcPlaybackStatus', 'renderPdcDialogue', 'renderPdcRelationLabel', 'renderPdcVotingLine',
+  'renderPdcRoundSummary', 'renderPdcVotingSnapshot', 'renderPdcRoundOutcome', 'getPdcRoundPressureRows',
+  'renderPdcPhaseGuidance', 'renderPdcRoundControls', 'renderPdcDemoRoundControls', 'getPdcRoleLabel', 'buildPdcTranscript',
+  'beginPdcPhasePlayback', 'getPdcVisibleRecap',
 ].map(name => source.match(new RegExp('^(?:async )?function ' + name + '\\([\\s\\S]*?^\\}', 'm'))[0]);
 const uiText = source.match(/^const uiText = \{[\s\S]*?^\};/m)[0];
 const question = 'Should the reading club try one event?';
@@ -33,7 +41,7 @@ function client(search = '?lang=zh', sessionStorage) {
   const root = { innerHTML: '', replaceChildren() { this.innerHTML = ''; } };
   const ctx = vm.createContext({
     sessionStorage, crypto, AbortController, AbortSignal, TextEncoder, URLSearchParams, currentLanguage: 'zh',
-    pdcGenerationRequest: null, pdcGenerationTimeoutMs: 75000, setTimeout(fn) { ctx.timeOut = fn; }, clearTimeout() {},
+    pdcGenerationRequest: null, pdcGenerationTimeoutMs: 100000, pdcRecapSuggestedRound: 3, setTimeout(fn) { ctx.timeOut = fn; }, clearTimeout() {},
     requestAnimationFrame() {}, window: {
       location: { pathname: '/toolbox/pdc/session', search },
       history: { replaceState(_state, _title, url) { ctx.cleaned = url; } },
@@ -41,12 +49,10 @@ function client(search = '?lang=zh', sessionStorage) {
     goToRoute(path) { ctx.window.location.pathname = path; ctx.navigation = ctx.initPdcPilotPage(); },
     loadPdcDemoScript() {}, activePdcDemoScript: { topic: { en: 'Prepared example' } },
     createPdcDemoRecap: () => ({ councilRoom: { rounds: [], personas: [] } }), ensurePdcRosterState() {},
-    document: { querySelector: key => key === '[data-pdc-root]' ? root : key === '[data-pdc-question]' ? { value: question } : null },
+    document: { querySelector: key => key === '[data-pdc-root]' ? root : key === '[data-pdc-question]' ? { value: ctx.question || question } : null },
     clearPdcWarmupTimer() {}, clearPdcPlaybackTimer() {}, beginPdcWarmup() {}, cancelPdcWarmup() {}, finishPdcWarmup() {},
-    beginPdcPhasePlayback() { ctx.renderPdcPilot(); }, renderPdcCouncilRoom: () => 'Council',
-    renderPdcReintroducedPerspective: () => '', renderPdcRecap: () => '<section>Final memo</section>',
-    getPdcRosterPersonas: () => [], normalizePdcPhase: phase => phase, buildPdcCompactPhaseMemory: () => ({}),
-    normalizePdcRecapSectionsForDisplay: x => x, normalizePdcReintroducedForDisplay: () => null,
+    appendPdcMemberHistoryFromPhases() {}, renderPdcReintroducedPerspective: () => '',
+    getPdcRosterPersonas: () => [], normalizePdcReintroducedForDisplay: () => null,
     appendPdcMemberHistoryFromPhase() {}, applyPdcRosterUpdate() {},
     respond: () => reply({ billing: receipt() }),
     async fetch(url, options) {
@@ -110,9 +116,10 @@ test('all Astra stages use stable receipt and meeting IDs, separate request IDs 
     assert.equal(call.headers['Content-Type'], 'application/json');
     assert.equal(call.method, 'POST');
     assert.equal(JSON.parse(call.body).user_question, question);
+    assert.equal(JSON.parse(call.body).council_tier, 'advanced');
     assert.doesNotMatch(call.body, /billing|meetingUsd|budgetUsd/);
   }
-  for (const text of ['本场费用', '$0.3056784', '$1.01', '$8.99', '$10.00', 'Final memo', '全站今日已用', '全站今日剩余', 'UTC 00:00', '全站所有人每天共享']) {
+  for (const text of ['本场费用', '$0.3056784', '$1.01', '$8.99', '$10.00', 'Pilot', '全站今日已用', '全站今日剩余', 'UTC 00:00', '全站所有人每天共享']) {
     assert.ok(root.innerHTML.includes(text), text);
   }
   ctx.currentLanguage = 'en';
@@ -279,4 +286,151 @@ test('today’s limit blocks paid actions until a successful budget refresh', as
     await ctx.startPdcExperience();
     assert.equal(calls.at(-1).method, 'POST');
   }
+});
+
+test('business mode keeps all statements, paragraphs, targets and votes through repeated PK rounds, summary and review', async () => {
+  const { ctx, root, calls } = client();
+  await ctx.initPdcPilotPage();
+  assert.match(root.innerHTML, /value="personal" checked/);
+  assert.match(root.innerHTML, /value="company"/);
+  ctx.pdcState.selectedMode = 'company';
+  ctx.question = '甲'.repeat(8001);
+  await ctx.startPdcExperience();
+  assert.equal(calls.length, 1);
+  assert.ok(root.innerHTML.includes(ctx.question));
+  assert.match(root.innerHTML, /8,000/);
+  ctx.question = '甲'.repeat(8000);
+  const statement = 'A <script>1</script>\n\n' + '第一段\n第二段\n\n'.repeat(120);
+  const first = { speakerId: 'aa', text: statement };
+  const phases = [{ roundNumber: 1, phaseType: 'A', dialogue: [first], summary: '开场\n\n评述' }];
+  ctx.respond = call => reply({
+    billing: receipt(id(call)), recap: { actualProvider: 'openai', councilRoom: {
+      rounds: [{ ...phases[0], blueWhaleSummary: { text: phases[0].summary } }],
+    } },
+  });
+  await ctx.startPdcExperience();
+  assert.match(root.innerHTML, /A &lt;script&gt;1&lt;\/script&gt;\n\n第一段\n第二段/);
+  assert.doesNotMatch(root.innerHTML, /<script>/);
+  ctx.pdcState.activeRosterIds = ['aa', 'bb', 'cc', 'dd'];
+  ctx.pdcState.pendingPhaseGuidance = 'old condition';
+  const contributionVote = { targetSpeakerId: 'cc', reason: 'Reason\n\nfor support' };
+  const concernVote = { targetSpeakerId: 'aa', reason: 'Complete concern' };
+  const tie = { runoffIds: ['aa', 'bb'] };
+  for (const [phaseType, text, voteSummary] of [['B', 'Rebuttal', tie], ['PK', 'Defense 1', tie], ['PK', 'Defense 2', {}], ['A', 'Reply', null]]) {
+    const roundNumber = phaseType === 'A' ? 2 : 1;
+    const line = { speakerId: 'bb', targetSpeakerId: 'aa', text };
+    if (phaseType !== 'A') line.concernVote = concernVote;
+    if (phaseType === 'B') line.contributionVote = contributionVote;
+    const phase = { phaseType, roundNumber, dialogue: [line], summary: 'Summary of ' + text };
+    ctx.respond = call => reply({ billing: receipt(id(call)), provider: 'openai', phase: {
+      ...phase, voteSummary, blueWhaleSummary: { text: phase.summary }, contentDiagnostics: { tag: 'internal' },
+    } });
+    await ctx.continuePdcPhase();
+    const body = JSON.parse(calls.at(-1).body);
+    assert.equal(body.phase_type, phaseType);
+    assert.equal(body.round_number, roundNumber);
+    assert.deepEqual(body.discussion_history, phases);
+    phases.push(phase);
+    if (voteSummary === tie) assert.match(root.innerHTML, /平票对质与复投/);
+    if (phaseType === 'PK') {
+      const current = root.innerHTML.split('data-pdc-round="' + (phases.length - 1) + '"').at(-1);
+      assert.match(current, /Complete concern/);
+      assert.doesNotMatch(current, /贡献票|Reason for support/);
+    }
+    ctx.pdcState.userInterventions = [{ id: 'keep', text: 'keep me' }];
+  }
+  assert.notEqual(ctx.pdcState.pdcPhases[2].id, ctx.pdcState.pdcPhases[3].id);
+  for (const text of ['Rebuttal', 'Defense 1', 'Defense 2', 'Reply', '开场\n\n评述', 'Reason\n\nfor support']) {
+    assert.ok(root.innerHTML.includes(text), text);
+  }
+  const recap = {
+    decisionFrame: 'Frame', coreTension: 'Tension', councilHighlights: ['Good'], debateSnapshot: 'Debate',
+    condensedReview: 'Review', finalRecommendation: 'First\n\nSecond', nextActions: ['Do'], whatNotToDo: ['Avoid'], reflectionNote: 'Check',
+  };
+  ctx.respond = call => reply({ recap: { ...recap, privateData: 'internal' }, blueWhaleFinalNote: 'Closing note', billing: receipt(id(call)) });
+  await ctx.stopAndSummarizePdc();
+  assert.match(root.innerHTML, /额外计费/);
+  assert.equal(calls.length, 7);
+  let deliver;
+  ctx.respond = call => new Promise(resolve => { deliver = () => resolve(reply({
+    audit: { verdict: '<safe>', strongestObjection: 'No support', assumptions: ['Test'], missingEvidence: ['Unknown'],
+      reversalConditions: ['Counterexample'], nextActions: ['Verify'] }, billing: receipt(id(call), { meetingUsd: 0.63 }),
+  })); });
+  const pending = ctx.requestPdcAdvancedAudit();
+  await ctx.requestPdcAdvancedAudit();
+  assert.equal(calls.length, 8);
+  deliver();
+  await pending;
+  await ctx.requestPdcAdvancedAudit();
+  assert.equal(calls.length, 8);
+  for (const call of calls.slice(1)) {
+    const payload = JSON.parse(call.body);
+    assert.equal(payload.mode_id, 'company');
+    assert.equal(payload.user_question, ctx.question);
+    assert.equal(payload.council_tier, 'advanced');
+    assert.doesNotMatch(call.body, /meeting_memory|latest_phase|previous_summary|internal/);
+    if (payload.final_recap || payload.advanced_final_audit) {
+      assert.deepEqual(payload.discussion_history, phases);
+      assert.deepEqual(payload.user_interventions, [{ id: 'keep', text: 'keep me' }]);
+      assert.doesNotMatch(call.body, /old condition/);
+    }
+  }
+  const review = JSON.parse(calls.at(-1).body);
+  assert.equal(review.advanced_final_audit, true);
+  assert.deepEqual(review.final_recap_data, recap);
+  assert.equal(review.blue_whale_final_note, 'Closing note');
+  assert.match(root.innerHTML, /&lt;safe&gt;/);
+  assert.match(root.innerHTML, /\$0.63/);
+  assert.doesNotMatch(root.innerHTML, /data-pdc-audit/);
+  const full = ctx.buildPdcTranscript();
+  for (const text of [ctx.question, statement, 'Defense 1', 'Defense 2', 'First\n\nSecond', '<safe>', 'Verify', 'Closing note']) assert.ok(full.includes(text));
+  assert.doesNotMatch(full, /old condition|internal/);
+  ctx.currentLanguage = 'en';
+  ctx.renderPdcPilot();
+  assert.match(root.innerHTML, /Runoff debate &amp; revote/);
+  assert.match(root.innerHTML, /Deep review/);
+});
+
+test('long meetings warn before the recap stops fitting, retaining every turn for export', async () => {
+  const { ctx, root, calls } = client();
+  await ctx.initPdcPilotPage();
+  ctx.respond = opening;
+  await ctx.startPdcExperience();
+  const line = ctx.pdcState.pdcPhases[0].dialogue[0];
+  line.text = '中'.repeat(45000);
+  ctx.renderPdcPilot();
+  assert.match(root.innerHTML, /建议现在总结/);
+  assert.ok(JSON.parse(ctx.serializePdcContext({ final_recap: true })).discussion_history[0].dialogue[0].text === line.text);
+  line.text += '文'.repeat(22000) + '最后一句';
+  await ctx.stopAndSummarizePdc();
+  assert.equal(calls.length, 2);
+  assert.match(root.innerHTML, /192 KiB/);
+  assert.ok(ctx.buildPdcTranscript().includes(line.text));
+});
+
+test('manual review blocks early, exhausted and demo calls and allows a billed failure to retry', async () => {
+  const { ctx, root, calls } = client();
+  await ctx.initPdcPilotPage();
+  ctx.respond = opening;
+  await ctx.startPdcExperience();
+  await ctx.requestPdcAdvancedAudit();
+  assert.equal(calls.length, 2);
+  ctx.respond = call => reply({ recap: { decisionFrame: 'Original recap' }, billing: receipt(id(call)) });
+  await ctx.stopAndSummarizePdc();
+  ctx.respond = call => reply({ code: 'ASTRA_CONTEXT_LIMIT', billing: receipt(id(call), { meetingUsd: 0.59 }) }, 413);
+  await ctx.requestPdcAdvancedAudit();
+  assert.match(root.innerHTML, /192 KiB/);
+  assert.match(root.innerHTML, /重试深度复核/);
+  assert.match(root.innerHTML, /\$0.59/);
+  ctx.respond = call => reply({ code: 'ASTRA_BUDGET_LIMIT', billing: receipt(id(call), { limitReached: true }) }, 402);
+  await ctx.requestPdcAdvancedAudit();
+  await ctx.requestPdcAdvancedAudit();
+  assert.equal(calls.length, 5);
+  assert.match(root.innerHTML, /Original recap/);
+  assert.match(root.innerHTML, /data-pdc-audit disabled/);
+  assert.match(root.innerHTML, /今天已经到了限额了/);
+  await ctx.startPdcDemoMode();
+  await ctx.requestPdcAdvancedAudit();
+  assert.equal(calls.length, 5);
+  assert.doesNotMatch(root.innerHTML, /data-pdc-audit/);
 });
