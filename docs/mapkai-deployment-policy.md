@@ -2,7 +2,7 @@
 
 The active Git repository is `/Users/leoyang/Documents/mapkai`, remote `git@github.com:leoispanda/mapkai.git`, production branch `main`. The archived iCloud path and `atlas-redesign` are compatibility links to this project.
 
-Cloudflare serves the checked-in `public/` snapshot and compiles `functions/`. Its current build command is `exit 0`, with output directory `public`. Restore or generate all dependent public files before pushing a website change. Keep root editable files and public mirrors synchronized. `npm run build` now builds Finance, Speaking Studio, Toolbox and the common UI; the framework story inputs are under `content/framework-stories/` and do not depend on private review directories.
+Cloudflare serves the checked-in `public/` snapshot and compiles `functions/`. Its build command is `node scripts/check-release-files.mjs --deploy`, with output directory `public`. Restore or generate all dependent public files before pushing a website change. Keep root editable files and public mirrors synchronized. `npm run build` now builds Finance, Speaking Studio, Toolbox and the common UI; the framework story inputs are under `content/framework-stories/` and do not depend on private review directories.
 
 The UI build copies the 3D map sources to `public/` and verifies them after the version update. Run `node scripts/check-map-mirrors.mjs`, `node scripts/build-field-fable-assets.mjs --check` and `node scripts/build-question-banks.mjs --check` to check the map, story and question assets without rebuilding them.
 
@@ -35,3 +35,13 @@ The two Founder sign-in forms on www.mapkai.com start a five-minute check. Only 
 The Access team issuer (HTTPS URL without trailing slash), application audience and verified email must match the three production secrets described in the README. A change to these settings or to the Founder code invalidates existing sessions on deployment. Sign out on all devices from Music Studio or Video Review to revoke MapKAI sessions immediately. Cloudflare Access has its own identity session.
 
 Verify that public pages load anonymously, both retired email routes return 410, and a signed-out request for the Founder confirmation page goes to Access. Test complete logins with synthetic identities using `node --test scripts/founder-*.test.mjs scripts/phase1-api-guards.test.mjs`. An actual owner must complete enrollment on their own device. Avoid rolling back to a build that accepts legacy Founder cookies.
+
+## Public repository and release checks
+
+This repository is public. Anyone can read a pushed commit, including files excluded from Pages builds. Keep new review drafts, local backups, provider credentials and private operational records outside Git. Existing tracked files stay tracked even if a later ignore rule matches their name.
+
+Enable the repository hooks in a fresh checkout with `git config core.hooksPath .githooks`. The pre-commit hook checks the index. The pre-push hook checks the outgoing snapshots, including intermediate commits, and rejects destructive updates to main. GitHub also disallows forced updates and deletion of the default branch. The existing direct fast-forward workflow is supported.
+
+The hooks reject new files in `review/` and `mapkai-video-factory/packs/`, even if force-added. Existing tracked records may be edited. The local `npm run deploy` first uses `--local` to verify that the checkout includes the current GitHub main commit. A stale checkout must be brought up to date before deploying.
+
+The Pages build and the local deployment command check for prohibited files before upload. Run `node scripts/check-release-files.mjs --deploy` from the release checkout to reproduce the check. The checks look for sensitive paths and selected credential formats. They cannot establish that arbitrary text, recordings or images are safe to publish. Inspect the staged file list and review any personal or unpublished material before pushing. If a secret has already been published, revoke it at the provider before cleaning up copies.

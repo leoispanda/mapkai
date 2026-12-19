@@ -1,8 +1,16 @@
 #!/bin/sh
 set -eu
 
+node scripts/check-release-files.mjs --staged
 node scripts/check-map-csp.mjs
 node scripts/check-map-mirrors.mjs --staged
 node scripts/build-field-fable-assets.mjs --check
 node scripts/build-question-banks.mjs --check
-node scripts/update-asset-version.js --stage
+# Changes to file checks alone leave all public assets byte-for-byte intact.
+if ! git diff --cached --quiet -- . \
+  ':(exclude).githooks/**' ':(exclude).gitignore' ':(exclude)docs/mapkai-deployment-policy.md' \
+  ':(exclude)scripts/check-release-files.mjs' ':(exclude)scripts/check-release-files.test.mjs' \
+  ':(exclude)scripts/release-hooks.test.mjs' ':(exclude)package.json'; then
+  node scripts/update-asset-version.js --stage
+  node scripts/check-release-files.mjs --staged
+fi
