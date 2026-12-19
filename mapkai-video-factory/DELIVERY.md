@@ -30,6 +30,10 @@ The local current delivery catalog is `runtime/delivery/review-catalog.json`.
 
 Run `npm run video:delivery:upload -- --execute --bucket mapkai-video-review --wrangler-path <absolute-path-to-wrangler.js>` using the existing authenticated Cloudflare CLI. No Google password, browser cookie or API token is saved in factory code.
 
+Pass the Wrangler package entry directly. Both upload commands use [review-transfer.mjs](../tools/r2-reconciliation/review-transfer.mjs) to reserve every GET and PUT in the shared budget. A PUT earns a completion receipt only after a full size and SHA-256 readback. A lost receipt leaves the storage reservation intact. Never re-upload to repair a receipt.
+
+New batch scripts should call `createReviewTransfer({ bucket, wranglerPath })` inside the existing batch scope. Retain the job lock, frozen keys, phase checks, previous pointer hash and attempt journal. Use `get(key, file)` and `putVerified(key, file, { sha256, contentType })` in place of manual charges and shell calls. The latter already includes the verification GET. Do not copy a precharging wrapper from a historical delivery.
+
 Video keys include generation attempt and SHA-256. Existing remote objects are read and compared; conflicting bytes stop the channel. A new upload is read back in full and SHA-256 verified before its immutable upload receipt is recorded. Source documents and receipt are uploaded with that same attempt. Errors stop execution; an explicit resume safely reuses verified objects.
 
 The catalog is published to the **private bucket** only after its listed objects are available. Catalog history snapshots are immutable; the current catalog pointer is mutable. No video bytes are stored in the static Pages build or Git.

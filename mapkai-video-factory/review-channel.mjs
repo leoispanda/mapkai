@@ -1,10 +1,11 @@
-import { createHash, randomUUID } from 'node:crypto';
-import { createReadStream, constants } from 'node:fs';
+import { randomUUID } from 'node:crypto';
+import { constants } from 'node:fs';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { spawn } from 'node:child_process';
+import { createReviewTransfer, isMissingR2Object, sha256File } from '../tools/r2-reconciliation/review-transfer.mjs';
+export { isMissingR2Object, sha256File };
 import { CANONICAL_MAJOR_FIELD_IDS, isCanonicalMajorField } from '../functions/api/factory/_major-fields.js';
 import { PUBLIC_PREVIEW_FIELD_IDS, isPublicPreviewField } from '../functions/api/factory/_preview-fields.js';
 
@@ -30,11 +31,6 @@ function local(relative, root = ROOT) {
   const resolved = path.resolve(root, relative);
   if (!resolved.startsWith(`${path.resolve(root)}${path.sep}`)) throw new Error('Path escapes workspace');
   return resolved;
-}
-export async function sha256File(file) {
-  const hash = createHash('sha256');
-  for await (const chunk of createReadStream(file)) hash.update(chunk);
-  return hash.digest('hex');
 }
 const readJson = async file => JSON.parse(await fs.readFile(file, 'utf8'));
 async function optionalJson(file) {
@@ -237,19 +233,6 @@ export function buildPublicPreviewCatalog(catalog) {
   return { schemaVersion: 'mapkai-public-preview-catalog.v1', visibility: 'PUBLIC_PREVIEW', items };
 }
 
-function wranglerRun(wranglerPath, args) {
-  return new Promise((resolve, reject) => {
-    const child = spawn(process.execPath, [wranglerPath, ...args], { cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'] });
-    let output = '';
-    child.stdout.on('data', chunk => { output += chunk; });
-    child.stderr.on('data', chunk => { output += chunk; });
-    child.on('error', reject);
-    child.on('close', code => code === 0 ? resolve(output) : reject(Object.assign(new Error(output), { exitCode: code })));
-  });
-}
-export function isMissingR2Object(error) {
-  return /NoSuchKey|The specified key does not exist\./i.test(String(error?.message || ''));
-}
 export function mergeReviewCatalog(previous, incoming) {
   const items = new Map();
   for (const catalog of [previous, incoming]) {
@@ -265,38 +248,49 @@ export function mergeReviewCatalog(previous, incoming) {
   return { schemaVersion: 'mapkai-private-video-catalog.v1', visibility: 'FOUNDER_ONLY', items: [...items.values()].sort((a, b) => a.fieldId.localeCompare(b.fieldId)) };
 }
 
-export async function uploadCatalog(catalog, { bucket, wranglerPath }) {
-  if (!/^[a-z0-9-]+$/.test(bucket) || !wranglerPath) throw new Error('Explicit bucket and Wrangler path required');
+async function withTransfer(options, execute) {
+  const transfer = await createReviewTransfer(options);
   const temporary = await fs.mkdtemp(path.join(os.tmpdir(), 'mapkai-media-verify-'));
-  const run = args => wranglerRun(wranglerPath, args);
-  const uploadVerified = async (file, key, contentType) => {
-    const hash = await sha256File(file);
-    const checkPath = path.join(temporary, `${randomUUID()}.bin`);
-    let exists = false;
-    try { await run(['r2', 'object', 'get', `${bucket}/${key}`, '--remote', '--file', checkPath]); exists = true; }
+  const read = async (key, file) => {
+    try { return await transfer.get(key, file); }
     catch (error) {
       if (!isMissingR2Object(error)) throw error;
+      return null;
     }
-    if (exists && await sha256File(checkPath) !== hash) throw new Error(`Remote object differs; refusing overwrite: ${key}`);
-    if (!exists) {
-      await run(['r2', 'object', 'put', `${bucket}/${key}`, '--remote', '--file', file, '--content-type', contentType, '--cache-control', 'private, no-store']);
-      await run(['r2', 'object', 'get', `${bucket}/${key}`, '--remote', '--file', checkPath]);
-      if (await sha256File(checkPath) !== hash) throw new Error(`Remote verification failed: ${key}`);
-    }
-    await fs.unlink(checkPath);
-    return { key, sha256: hash, verifiedAt: new Date().toISOString(), reused: exists };
   };
+  const uploadVerified = async (file, key, contentType, expected) => {
+    const sha256 = await sha256File(file);
+    if (expected && sha256 !== expected) throw new Error('Local media changed before upload');
+    const checkPath = path.join(temporary, randomUUID());
+    const existing = await read(key, checkPath);
+    if (existing) {
+      if (existing.sha256 !== sha256) throw new Error('Remote object differs; refusing overwrite');
+      await fs.unlink(checkPath);
+    } else {
+      await transfer.putVerified(key, file, { sha256, contentType });
+    }
+    return { key, sha256, verifiedAt: new Date().toISOString(), reused: !!existing };
+  };
+  try { return await execute({ temporary, read, uploadVerified, transfer }); }
+  finally { await fs.rm(temporary, { recursive: true, force: true }); }
+}
+
+export async function uploadCatalog(catalog, options) {
+  return withTransfer(options, context => uploadPrivate(catalog, options.bucket, context));
+}
+
+async function uploadPrivate(catalog, bucket, { temporary, read, uploadVerified, transfer }) {
   // A failed transfer stops this run. Retrying explicitly reuses content-addressed, verified objects.
   for (const item of catalog.items) {
     const dir = path.dirname(local(item.rawVideoPath));
     const receipt = await readJson(path.join(dir, 'raw_video_delivery_receipt.json'));
-    if (await sha256File(local(item.rawVideoPath)) !== item.sha256 || receipt.generationAttemptId !== item.id) throw new Error('Local media changed after intake');
-    const video = await uploadVerified(local(item.rawVideoPath), item.objectKey, 'video/mp4');
+    if (!HASH.test(item.sha256) || receipt.generationAttemptId !== item.id) throw new Error('Local media changed after intake');
+    const video = await uploadVerified(local(item.rawVideoPath), item.objectKey, 'video/mp4', item.sha256);
     const audit = await uploadVerified(path.join(dir, 'raw_video_delivery_receipt.json'), item.auditKey, 'application/json');
     for (const source of item.sourceKeys) {
       const file = path.join(dir, source.name);
-      if (await sha256File(file) !== source.sha256) throw new Error('Submission source changed before upload');
-      await uploadVerified(file, source.key, 'text/markdown; charset=utf-8');
+      if (!HASH.test(source.sha256)) throw new Error('Submission source changed before upload');
+      await uploadVerified(file, source.key, 'text/markdown; charset=utf-8', source.sha256);
     }
     const uploaded = { schemaVersion: 'mapkai-private-upload-receipt.v1', bucket, generationAttemptId: item.id,
       video, audit, visibility: 'PRIVATE', status: 'UPLOADED_FOR_HUMAN_REVIEW', publicationStatus: 'NOT_PUBLISHED' };
@@ -307,54 +301,35 @@ export async function uploadCatalog(catalog, { bucket, wranglerPath }) {
     console.log(`${item.fieldId} ${item.fieldName}: verified private upload (${video.reused ? 'reused' : 'new'}), not published`);
   }
   const previousCatalogPath = path.join(temporary, 'previous-catalog.json');
-  let previousCatalog = null;
-  try {
-    await run(['r2', 'object', 'get', `${bucket}/${CATALOG_KEY}`, '--remote', '--file', previousCatalogPath]);
-    previousCatalog = await readJson(previousCatalogPath);
-  } catch (error) { if (!isMissingR2Object(error)) throw error; }
+  const previous = await read(CATALOG_KEY, previousCatalogPath);
+  const previousCatalog = previous ? await readJson(previousCatalogPath) : null;
   const publicCatalog = mergeReviewCatalog(previousCatalog, catalog);
   const catalogPath = path.join(temporary, 'catalog.json');
   await immutableJson(catalogPath, publicCatalog);
   const catalogHash = await sha256File(catalogPath);
   await uploadVerified(catalogPath, `catalog/history/${catalogHash}.json`, 'application/json');
-  // Deliberately mutable pointer; immutable catalog snapshots and per-attempt receipts remain preserved.
-  await run(['r2', 'object', 'put', `${bucket}/${CATALOG_KEY}`, '--remote', '--file', catalogPath, '--content-type', 'application/json', '--cache-control', 'private, no-store']);
-  const catalogCheckPath = path.join(temporary, 'catalog-check.json');
-  await run(['r2', 'object', 'get', `${bucket}/${CATALOG_KEY}`, '--remote', '--file', catalogCheckPath]);
-  if (await sha256File(catalogCheckPath) !== catalogHash) throw new Error('Current remote catalog verification failed');
+  // Recheck the mutable pointer after writing history. A concurrent change
+  // requires a fresh merge. Identical retries do not consume another PUT.
+  if (previous?.sha256 !== catalogHash) {
+    const latest = await read(CATALOG_KEY, path.join(temporary, 'latest.json'));
+    if (latest?.sha256 !== catalogHash) {
+      if (latest?.sha256 !== previous?.sha256) throw new Error('Remote catalog changed; merge again');
+      await transfer.putVerified(CATALOG_KEY, catalogPath, { sha256: catalogHash, contentType: 'application/json' });
+    }
+  }
   await atomicJson(local(`${DELIVERY}/last-upload.json`), { bucket, catalogHash, itemCount: publicCatalog.items.length, uploadedAt: new Date().toISOString(), status: 'UPLOADED_FOR_HUMAN_REVIEW', published: 0 });
-  await fs.unlink(catalogPath);
-  await fs.unlink(catalogCheckPath);
-  await fs.unlink(previousCatalogPath).catch(error => { if (error.code !== 'ENOENT') throw error; });
-  await fs.rmdir(temporary);
   return { count: catalog.items.length, published: 0, reviewUrl: 'https://www.mapkai.com/factory-review.html' };
 }
 
-export async function uploadPublicPreviewCatalog(catalog, { bucket, wranglerPath }) {
-  if (!/^[a-z0-9-]+$/.test(bucket) || !wranglerPath) throw new Error('Public catalog upload needs explicit bucket and Wrangler path');
+export async function uploadPublicPreviewCatalog(catalog, options) {
   const publicCatalog = buildPublicPreviewCatalog(catalog);
-  const temporary = await fs.mkdtemp(path.join(os.tmpdir(), 'mapkai-public-preview-'));
-  const catalogPath = path.join(temporary, 'public-preview-catalog.json');
-  await fs.writeFile(catalogPath, `${JSON.stringify(publicCatalog, null, 2)}\n`, { flag: 'wx' });
-  const hash = await sha256File(catalogPath);
-  const remotePath = path.join(temporary, 'remote-public-preview-catalog.json');
-  const run = args => wranglerRun(wranglerPath, args);
-  let exists = false;
-  try {
-    await run(['r2', 'object', 'get', `${bucket}/${PUBLIC_CATALOG_KEY}`, '--remote', '--file', remotePath]);
-    exists = true;
-  } catch (error) {
-    if (!isMissingR2Object(error)) throw error;
-  }
-  if (exists) {
-    if (await sha256File(remotePath) !== hash) throw new Error('Remote public preview catalog differs; refusing overwrite');
-  } else {
-    await run(['r2', 'object', 'put', `${bucket}/${PUBLIC_CATALOG_KEY}`, '--remote', '--file', catalogPath, '--content-type', 'application/json', '--cache-control', 'private, no-store']);
-    await run(['r2', 'object', 'get', `${bucket}/${PUBLIC_CATALOG_KEY}`, '--remote', '--file', remotePath]);
-    if (await sha256File(remotePath) !== hash) throw new Error('Remote public preview catalog verification failed');
-  }
-  await fs.rm(temporary, { recursive: true, force: true });
-  return { key: PUBLIC_CATALOG_KEY, sha256: hash, itemCount: publicCatalog.items.length, status: 'PRIVATE_ALLOWLIST_UPLOADED', publicMediaDomain: 'DISABLED' };
+  return withTransfer(options, async ({ temporary, uploadVerified }) => {
+    const file = path.join(temporary, 'public-preview-catalog.json');
+    await immutableJson(file, publicCatalog);
+    const { sha256 } = await uploadVerified(file, PUBLIC_CATALOG_KEY, 'application/json');
+    return { key: PUBLIC_CATALOG_KEY, sha256, itemCount: publicCatalog.items.length,
+      status: 'PRIVATE_ALLOWLIST_UPLOADED', publicMediaDomain: 'DISABLED' };
+  });
 }
 
 async function main() {

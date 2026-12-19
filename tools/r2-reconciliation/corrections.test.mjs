@@ -8,6 +8,7 @@ import {
 import { BUCKETS } from './inventory.mjs';
 import { SCHEMA, bootstrap, commitStatements } from './ledger.mjs';
 import { reconcile } from './worker.mjs';
+import { createReleaseLedger } from './release-ledger.mjs';
 
 const MiB = 1024 ** 2;
 const GiB = 1024 * MiB;
@@ -51,6 +52,31 @@ function fixture(t) {
   for (const { sql: statement, params } of commitStatements(row)) sql.prepare(statement).run(...params);
   return { env, guard, latest, inventory, scan: n => reconcile(env, at(n)) };
 }
+
+test('batch receipts reconcile overwrites and conflicts exactly once while an uncertain PUT stays reserved', async t => {
+  const { env, guard, inventory, scan } = fixture(t);
+  const db = createReleaseLedger(async (sql, params) => [
+    await env.CLOUDFLARE_COST_DB.prepare(sql).bind(...params).all(),
+  ]);
+  const before = guard();
+  const batch = wrapR2Bucket({
+    async put(key, bytes) {
+      if (key === 'unknown') throw new Error('transfer interrupted');
+      return key === 'conflict' ? null : { size: bytes.byteLength };
+    },
+  }, { CLOUDFLARE_COST_DB: db }, { now: () => start + 1 });
+  await batch.put('catalog', new Uint8Array(100));
+  inventory.MAPKAI_REVIEW_MEDIA.bytes += 10;
+  await batch.put('conflict', new Uint8Array(40), { onlyIf: { etagDoesNotMatch: '*' } });
+  await assert.rejects(batch.put('unknown', new Uint8Array(25)), /interrupted/);
+  assert.equal(guard().storage_bytes_reserved, initial + 165);
+  assert.equal((await scan(1)).releasedBytes, 0);
+  assert.equal((await scan(2)).releasedBytes, 130);
+  assert.equal((await scan(3)).releasedBytes, 0);
+  assert.equal(guard().storage_bytes_reserved, initial + 10 + 25);
+  assert.equal(guard().upload_bytes_used, before.upload_bytes_used + 165);
+  assert.equal(guard().class_a_used, before.class_a_used + 3 + 3 * 6);
+});
 
 test('one complete scan restores the full buffer even when objects alone fit the reservation', async t => {
   const { guard, latest, inventory, scan } = fixture(t);

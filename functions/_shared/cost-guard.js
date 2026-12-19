@@ -34,7 +34,7 @@ export const R2_OUTCOMES_SCHEMA_SQL = `CREATE TABLE IF NOT EXISTS r2_put_outcome
   PRIMARY KEY (cycle_start, upload_end)
 )`;
 
-const putOutcomeSQL = `INSERT INTO r2_put_outcomes (cycle_start, upload_end, bytes, outcome)
+export const R2_PUT_OUTCOME_SQL = `INSERT INTO r2_put_outcomes (cycle_start, upload_end, bytes, outcome)
   VALUES (?, ?, ?, ?) ON CONFLICT(cycle_start, upload_end) DO NOTHING RETURNING 1 AS recorded`;
 
 // One statement makes checking and reserving indivisible across Workers.
@@ -196,7 +196,7 @@ async function recordPutOutcome(env, reservation, bytes, conditional, result) {
       && result.success !== false && result.ok !== false && result.size === bytes) outcome = 'stored';
     else return;
 
-    const write = resolveCostDatabase(env).prepare(putOutcomeSQL)
+    const write = resolveCostDatabase(env).prepare(R2_PUT_OUTCOME_SQL)
       .bind(reservation.cycle_start, reservation.upload_bytes_used, bytes, outcome).first();
     // Never hold a completed PUT indefinitely for optional bookkeeping.
     await Promise.race([write, new Promise(resolve => { timer = setTimeout(resolve, 1000); })]);

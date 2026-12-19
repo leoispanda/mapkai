@@ -71,7 +71,10 @@ test('guard-only commits preserve the release version and website edits still tr
   git('add', 'tools/r2-reconciliation/worker.mjs');
   mkdirSync(join(cwd, 'functions/_shared'), { recursive: true });
   mkdirSync(join(cwd, 'tools/cloudflare-cost-guard/shared'), { recursive: true });
+  mkdirSync(join(cwd, 'mapkai-video-factory'));
+  mkdirSync(join(cwd, 'docs'));
   for (const file of ['functions/_shared/cost-guard.js', 'tools/cloudflare-cost-guard/shared/cost-guard.mjs',
+    'mapkai-video-factory/review-channel.mjs', 'mapkai-video-factory/DELIVERY.md', 'docs/mapkai-music-videos.md',
     'scripts/music-api.test.mjs']) {
     write(file);
     git('add', file);

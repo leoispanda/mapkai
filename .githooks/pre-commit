@@ -11,6 +11,8 @@ if ! git diff --cached --quiet -- . \
   ':(exclude).githooks/**' ':(exclude).gitignore' ':(exclude)docs/mapkai-deployment-policy.md' \
   ':(exclude)scripts/check-release-files.mjs' ':(exclude)scripts/check-release-files.test.mjs' \
   ':(exclude)tools/r2-reconciliation/**' ':(exclude)tools/cloudflare-cost-guard/README.md' \
+  ':(exclude)mapkai-video-factory/review-channel.mjs' ':(exclude)mapkai-video-factory/DELIVERY.md' \
+  ':(exclude)docs/mapkai-music-videos.md' \
   ':(exclude)tools/cloudflare-cost-guard/shared/cost-guard.mjs' \
   ':(exclude)functions/_shared/cost-guard.js' ':(exclude)scripts/music-api.test.mjs' \
   ':(exclude)scripts/release-hooks.test.mjs' ':(exclude)package.json'; then
