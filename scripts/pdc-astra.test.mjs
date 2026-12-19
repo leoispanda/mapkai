@@ -66,7 +66,7 @@ async function fixture(t, ...replies) {
   t.after(() => db.sqlite.close());
   const env = {
     MAPKAI_DB: db,
-    openai_free_credit_key: 'synthetic-new-' + crypto.randomUUID(),
+    openai_free_credit_key: 'sk-' + 'synthetic-new-' + crypto.randomUUID(),
     OPENAI_API_KEY: 'synthetic-legacy', GEMINI_API_KEY: 'synthetic-gemini',
     PDC_OPENAI_PHASE_MODEL: 'ignore-legacy-phase', PDC_OPENAI_FINAL_MODEL: 'ignore-legacy-final',
   };
@@ -76,7 +76,7 @@ async function fixture(t, ...replies) {
   t.mock.method(console, 'warn', (...args) => logs.push(args));
   t.mock.method(console, 'error', (...args) => logs.push(args));
   t.mock.method(globalThis, 'fetch', async (url, init) => {
-    calls.push({ url: String(url), headers: new Headers(init.headers), body: JSON.parse(init.body), redirect: init.redirect });
+    calls.push({ url: String(url), headers: new Headers(init.headers), body: init.body ? JSON.parse(init.body) : null, redirect: init.redirect });
     const reply = replies.shift();
     return typeof reply === 'function' ? reply() : reply;
   });
@@ -403,6 +403,28 @@ test('upstream rejections give visitors only a fixed category, never provider de
     assert.doesNotMatch(JSON.stringify(data), /do not expose|sensitive/);
   }
   assert.equal(calls.length, cases.length);
+});
+
+test('a malformed production credential stops before reservation and does not fall back', async t => {
+  const { env, send, calls } = await fixture(t);
+  env.openai_free_credit_key = 'invalid test configuration';
+  const { data } = await send();
+  assert.equal(data.code, 'ASTRA_AUTH');
+  assert.equal(data.billing.remainingUsd, 10);
+  assert.equal(calls.length, 0);
+});
+
+test('an unclassified rejection checks model access without sending a second question or disclosing the error', async t => {
+  const { send, calls } = await fixture(t, Response.json({ error: 'gateway test detail' }, { status: 400 }),
+    Response.json({ id: model }));
+  const { data } = await send();
+  assert.deepEqual(data.issue, { kind: 'transport', status: 400, traced: false, modelStatus: 200 });
+  assert.equal(data.billing.remainingUsd, 10);
+  assert.doesNotMatch(JSON.stringify(data), /test detail/);
+  assert.equal(calls.length, 2);
+  assert.equal(calls[1].url, 'https://api.openai.com/v1/models/' + model);
+  assert.equal(calls[1].body, null);
+  assert.equal(calls[1].redirect, 'manual');
 });
 
 test('escaped credentials in generated JSON are never returned even in a valid phase', async t => {

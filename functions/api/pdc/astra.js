@@ -16,10 +16,16 @@ const quotaCodes = new Set(['credit_balance_exhausted', 'insufficient_quota', 'b
   'api_key_spend_limit_exceeded', 'project_spend_limit_exceeded', 'organization_spend_limit_exceeded']);
 // An upstream 400 must remain a JSON rejection. Pages can replace 502
 // responses with an HTML gateway page and discard the meeting receipt.
-function invalidRequest(error) {
-  const reason = String(error?.message || '').toLowerCase();
+async function invalidRequest(response, payload, key) {
+  const { error } = payload;
+  const reason = [typeof error === 'string' ? error : error?.message, error?.code, error?.type,
+    payload.message, payload.detail].filter(v => typeof v === 'string').join(' ').toLowerCase();
   const param = String(error?.param || '');
-  if (/verif(y|ied|ication)|organization must be/.test(reason)) return astraError('ASTRA_ACCESS');
+  if (/api[ _-]?key|authentication|bearer token|invalid credential/.test(reason)) return astraError('ASTRA_AUTH');
+  if (/verif(y|ied|ication)|organization must be|country|region|territory|access.denied|permission/.test(reason)) {
+    return astraError('ASTRA_ACCESS');
+  }
+  if (/quota|insufficient.credit|billing.hard.limit|balance.exhausted/.test(reason)) return astraError('ASTRA_QUOTA', 429);
   if (error?.code === 'invalid_json_schema' || /^text\.format/.test(param) || /json.schema|schema for/.test(reason)) {
     return astraError('ASTRA_FORMAT', 422);
   }
@@ -30,7 +36,32 @@ function invalidRequest(error) {
   const kind = ['unsupported_parameter', 'unsupported_value', 'invalid_value', 'invalid_type',
     'missing_required_parameter', 'context_length_exceeded', 'invalid_api_key',
     'account_deactivated', 'billing_not_active', 'invalid_request_error'].find(name => name === error?.code || name === error?.type);
-  return Object.assign(astraError('ASTRA_REQUEST', 422), { issue: { field, kind } });
+  const issue = { field, kind };
+  if (!field && !kind) {
+    // Distinguish gateway failures and unavailable models from invalid input
+    // without resubmitting the user's prompt or starting a second generation.
+    issue.status = response.status;
+    issue.traced = response.headers.has('x-request-id');
+    const categories = {
+      policy: /safety|policy|moderation|guardrail|prohibited|blocked|violat/,
+      transport: /gateway|proxy|route|connect|origin|upstream|cloudflare|domain|network/,
+      encoding: /json|decode|malformed|parse|encoding|invalid.body|unicode/,
+      project: /account|organization|project|subscription|disabled|token|payment/,
+      size: /length|size|large|limit|maximum/,
+    };
+    issue.kind = Object.keys(categories).find(name => categories[name].test(reason)) || 'unclassified';
+    try {
+      const meta = await fetch('https://api.openai.com/v1/models/' + astraModel, {
+        headers: { Authorization: 'Bearer ' + key, Accept: 'application/json' },
+        redirect: 'manual', signal: AbortSignal.timeout(4000),
+      });
+      await meta.body?.cancel();
+      issue.modelStatus = meta.status;
+      if (meta.status === 401) return astraError('ASTRA_AUTH');
+      if (meta.status === 404) return astraError('ASTRA_MODEL');
+    } catch { issue.modelStatus = 0; }
+  }
+  return Object.assign(astraError('ASTRA_REQUEST', 422), { issue });
 }
 const reject = (code, status, billing, issue) => json({
   ok: false, code, error: code, billing, issue,
@@ -52,12 +83,14 @@ export async function onRequest({ request, env = {}, waitUntil }) {
     || (post && !uuid.test(requestId))) {
     return reject('INVALID_REQUEST_ID', 400);
   }
-  const key = String(env.openai_free_credit_key || '').trim();
+  const key = String(env.openai_free_credit_key || '').trim()
+    .replace(/^(['"])(.+)\1$/, '$2').replace(/^Bearer\s+/i, '').trim();
   let ledger;
   try {
     ledger = await astraLedger(env.MAPKAI_DB, meetingId, requestId, receiptId);
     if (!post) return json({ ok: true, model: astraModel, billing: await ledger.summary() }, 200, privateHeaders);
     if (!key) throw astraError('ASTRA_UNAVAILABLE');
+    if (/\s/.test(key) || !key.startsWith('sk-')) throw astraError('ASTRA_AUTH');
     const deadline = Date.now() + 60000;
     // The Gemini route never receives this capability. No fallback or automatic
     // switch to another credential when accounting or a response fails.
@@ -114,7 +147,7 @@ async function generate(options, { env, request, key, ledger, deadline }) {
         // Workers only supports manual or follow. Never forward the bearer
         // credential to a redirect target.
         method: 'POST', redirect: 'manual', body, signal: controller.signal,
-        headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
+        headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json', Accept: 'application/json' },
       });
       if (response.status >= 300 && response.status < 400) throw astraError('ASTRA_USAGE_PENDING');
       payload = await readProviderJson(response, controller.signal);
@@ -136,7 +169,7 @@ async function generate(options, { env, request, key, ledger, deadline }) {
       if (response.status === 401 || payload.error?.code === 'invalid_api_key') throw astraError('ASTRA_AUTH');
       if (response.status === 404 || payload.error?.code === 'model_not_found') throw astraError('ASTRA_MODEL');
       if (response.status === 403) throw astraError('ASTRA_ACCESS');
-      if ([400, 413, 422].includes(response.status)) throw invalidRequest(payload.error);
+      if ([400, 413, 422].includes(response.status)) throw await invalidRequest(response, payload, key);
       throw astraError('ASTRA_UNAVAILABLE');
     }
     const parts = Array.isArray(payload.output) ? payload.output.flatMap(row => row?.content || []) : [];
