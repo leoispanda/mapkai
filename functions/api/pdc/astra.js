@@ -90,9 +90,12 @@ async function generate(options, { env, request, key, ledger, deadline }) {
     let response, payload;
     try {
       response = await fetch('https://api.openai.com/v1/responses', {
-        method: 'POST', redirect: 'error', body, signal: controller.signal,
+        // Workers only supports manual or follow. Never forward the bearer
+        // credential to a redirect target.
+        method: 'POST', redirect: 'manual', body, signal: controller.signal,
         headers: { Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
       });
+      if (response.status >= 300 && response.status < 400) throw astraError('ASTRA_USAGE_PENDING');
       payload = await readProviderJson(response, controller.signal);
       // Bill even incomplete, refused or malformed model output before parsing.
       // Only a definitive rejection can release a reservation without usage.

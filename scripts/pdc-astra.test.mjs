@@ -76,7 +76,7 @@ async function fixture(t, ...replies) {
   t.mock.method(console, 'warn', (...args) => logs.push(args));
   t.mock.method(console, 'error', (...args) => logs.push(args));
   t.mock.method(globalThis, 'fetch', async (url, init) => {
-    calls.push({ url: String(url), headers: new Headers(init.headers), body: JSON.parse(init.body) });
+    calls.push({ url: String(url), headers: new Headers(init.headers), body: JSON.parse(init.body), redirect: init.redirect });
     const reply = replies.shift();
     return typeof reply === 'function' ? reply() : reply;
   });
@@ -226,8 +226,9 @@ test('Astra bills the opening, vote and recap once each, with separate meeting a
   expectAmounts(await balance(secondId), secondId, 1, 4);
   expectAmounts(await balance(), '', 0, 4);
   assert.equal(calls.length, 4);
-  for (const [i, { url, headers, body }] of calls.entries()) {
+  for (const [i, { url, headers, body, redirect }] of calls.entries()) {
     assert.equal(url, 'https://api.openai.com/v1/responses');
+    assert.equal(redirect, 'manual');
     assert.equal(headers.get('Authorization'), 'Bearer ' + env.openai_free_credit_key);
     assert.equal(body.model, model);
     assert.equal(body.store, false);
@@ -351,6 +352,16 @@ test('a transport failure retains the hold and replaying its ID cannot issue ano
     assert.equal(other.meetingHeldUsd, 0);
   }
   assert.equal(calls.length, 1);
+});
+
+test('Workers uses manual redirect handling and never follows a redirect with credentials', async t => {
+  const { send, calls } = await fixture(t, Response.redirect('https://foreign.invalid/', 307));
+  const { status, data } = await send();
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].redirect, 'manual');
+  assert.equal(status, 503);
+  assert.equal(data.code, 'ASTRA_USAGE_PENDING');
+  assert.ok(data.billing.heldUsd > 0);
 });
 
 test('a missing usage receipt keeps the reservation out of the spendable balance', async t => {
