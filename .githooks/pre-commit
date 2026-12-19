@@ -6,11 +6,13 @@ node scripts/check-map-csp.mjs
 node scripts/check-map-mirrors.mjs --staged
 node scripts/build-field-fable-assets.mjs --check
 node scripts/build-question-banks.mjs --check
-# Release checks and the independent R2 cron leave public assets intact.
+# Release checks and backend R2 accounting leave public assets intact.
 if ! git diff --cached --quiet -- . \
   ':(exclude).githooks/**' ':(exclude).gitignore' ':(exclude)docs/mapkai-deployment-policy.md' \
   ':(exclude)scripts/check-release-files.mjs' ':(exclude)scripts/check-release-files.test.mjs' \
   ':(exclude)tools/r2-reconciliation/**' ':(exclude)tools/cloudflare-cost-guard/README.md' \
+  ':(exclude)tools/cloudflare-cost-guard/shared/cost-guard.mjs' \
+  ':(exclude)functions/_shared/cost-guard.js' ':(exclude)scripts/music-api.test.mjs' \
   ':(exclude)scripts/release-hooks.test.mjs' ':(exclude)package.json'; then
   node scripts/update-asset-version.js --stage
   node scripts/check-release-files.mjs --staged

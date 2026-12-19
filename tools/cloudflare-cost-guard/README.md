@@ -20,7 +20,9 @@ The cycle starts on day 7 UTC, matching the observed R2 subscription billing
 cycle. Reservations are atomic and precede each operation. Failed operations
 and overwrites are counted conservatively. Deleting a file never credits the
 request itself. The [scheduled audit](../r2-reconciliation/README.md) can
-release a confirmed net drop in stored bytes. Class A, Class B and upload
+release a confirmed drop or a completed reservation that produced no net
+growth. A complete inventory can also raise the reservation up to its cap.
+Class A, Class B and upload
 usage remain charged. Storage reservations persist across monthly resets. Missing,
 unavailable or exhausted protection returns 503 or 429 before accessing R2.
 The provider's free allowance period and billing rounding can differ; these

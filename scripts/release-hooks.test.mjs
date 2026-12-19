@@ -69,6 +69,13 @@ test('guard-only commits preserve the release version and website edits still tr
   mkdirSync(join(cwd, 'tools/r2-reconciliation'), { recursive: true });
   write('tools/r2-reconciliation/worker.mjs');
   git('add', 'tools/r2-reconciliation/worker.mjs');
+  mkdirSync(join(cwd, 'functions/_shared'), { recursive: true });
+  mkdirSync(join(cwd, 'tools/cloudflare-cost-guard/shared'), { recursive: true });
+  for (const file of ['functions/_shared/cost-guard.js', 'tools/cloudflare-cost-guard/shared/cost-guard.mjs',
+    'scripts/music-api.test.mjs']) {
+    write(file);
+    git('add', file);
+  }
   hook('pre-commit', 0);
   assert.equal(existsSync(join(cwd, 'bumped')), false);
   write('public/index.html', 'updated');

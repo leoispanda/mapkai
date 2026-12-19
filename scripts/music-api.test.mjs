@@ -10,7 +10,7 @@ import { issueFounderTestCookie } from './fixtures/founder-session.mjs';
 import { AUDIO_TYPES, MAX_LYRICS_CHARS, MAX_LYRICS_TIMING_CUES, MAX_LYRICS_TIMING_SECONDS, MAX_MUSIC_UPLOAD_BYTES,
   MAX_TRACK_METADATA_BYTES, TRACK_SCHEMA, audioKey, metadataKey, normalizeLyrics, normalizeLyricsTiming, publicTrack,
   readTrack, safeTrack } from '../functions/api/music/_shared.js';
-import { COST_GUARD_KEY, COST_GUARD_LIMITS } from '../functions/_shared/cost-guard.js';
+import { COST_GUARD_KEY, COST_GUARD_LIMITS, R2_OUTCOMES_SCHEMA_SQL } from '../functions/_shared/cost-guard.js';
 import { auditedTempoEstimate } from '../functions/api/music/_tempo-estimates.js';
 
 const id = '11111111-1111-4111-8111-111111111111';
@@ -25,8 +25,14 @@ function fixture({ reservationLimit = Infinity, costMissing = false, failPublica
   const objects = new Map();
   let reserved = 0;
   let uploadedBytes = 0;
+  const outcomes = sqliteBinding();
+  outcomes.sqlite.exec(R2_OUTCOMES_SCHEMA_SQL);
+  after(() => outcomes.sqlite.close());
   const costDatabase = {
-    prepare() { return { bind(...values) { return { async first() {
+    prepare(sql) { return { bind(...values) { return { async first() {
+      if (sql.startsWith('INSERT INTO r2_put_outcomes (cycle_start, upload_end, bytes, outcome)')) {
+        return outcomes.prepare(sql).bind(...values).first();
+      }
       reserved++;
       if (reserved > reservationLimit) return null;
       uploadedBytes += values[4];
@@ -84,7 +90,7 @@ function fixture({ reservationLimit = Infinity, costMissing = false, failPublica
     objects.set(key, { key, bytes: data, etag: createHash('md5').update(data).digest('hex') });
     return track;
   };
-  return { env, calls, objects, install, reservations: () => reserved, uploadBytes: () => uploadedBytes };
+  return { env, calls, objects, install, outcomes, reservations: () => reserved, uploadBytes: () => uploadedBytes };
 }
 
 async function uploadRequest(env, { owner = true, origin = 'https://www.mapkai.com', file = mp3File(), title = 'First song', description = '', language = 'en', lyrics } = {}) {
@@ -145,7 +151,7 @@ test('public and forged-cookie uploads never touch R2 or the cost ledger', async
 });
 
 test('successful song uploads durably save audio then its individual public metadata', async () => {
-  const { env, calls, objects, reservations, uploadBytes } = fixture();
+  const { env, calls, objects, outcomes, reservations, uploadBytes } = fixture();
   const response = await tracks({ request: await uploadRequest(env, { title: '夜航', description: 'Created with ElevenLabs' }), env });
   assert.equal(response.status, 201);
   const { track } = await response.json();
@@ -165,6 +171,7 @@ test('successful song uploads durably save audio then its individual public meta
   assert.deepEqual(calls[0].options.onlyIf, { etagDoesNotMatch: '*' });
   assert.deepEqual(calls[1].options.onlyIf, { etagDoesNotMatch: '*' });
   assert.equal(reservations(), 2);
+  assert.equal(outcomes.sqlite.prepare("SELECT COUNT(*) AS n FROM r2_put_outcomes WHERE outcome = 'stored'").get().n, 2);
   assert.equal(uploadBytes(), [...objects.values()].reduce((sum, object) => sum + object.bytes.length, 0));
   const listed = await tracks({ request: new Request('https://www.mapkai.com/api/music/tracks'), env });
   assert.deepEqual((await listed.json()).tracks, [track]);

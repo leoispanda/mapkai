@@ -2,9 +2,35 @@ import {
   COST_GUARD_KEY, COST_GUARD_LIMITS as limits, billingCycleStart, resolveCostDatabase,
 } from '../cloudflare-cost-guard/shared/cost-guard.mjs';
 import { scanInventory, MAX_PAGES } from './inventory.mjs';
-import { due, plan, commitStatements } from './ledger.mjs';
+import { due, plan, commitStatements, summarize } from './ledger.mjs';
 
 const listCeiling = limits.classA - 1000;
+
+// Each non-empty PUT has a unique end position within its billing cycle.
+// Only receipts visible BEFORE the scan, after the last settled position,
+// can fund a reduction. Late receipts from a closed interval cannot be reused.
+async function interval(db, previous, ledger) {
+  const anchor = previous.status === 'observing'
+    ? await db.prepare(`SELECT * FROM r2_reconciliation
+        WHERE status IN ('bootstrap','settled') AND seq < ? ORDER BY seq DESC LIMIT 1`)
+      .bind(previous.seq).first()
+    : previous;
+  if (!anchor || anchor.basis_bytes !== previous.basis_bytes || anchor.cycle_start > ledger.cycle_start) {
+    throw new Error('Invalid settlement anchor');
+  }
+  const start = anchor.cycle_start === ledger.cycle_start ? anchor.upload_bytes : 0;
+  const end = ledger.upload_bytes_used;
+  if (!Number.isSafeInteger(start) || start < 0 || start > end) throw new Error('Invalid interval');
+  if (start === end) return { anchor, confirmed: 0 };
+  const result = await db.prepare(`SELECT COALESCE(SUM(bytes), 0) AS confirmed,
+      COALESCE(MAX(prior_end > upload_end - bytes), 0) AS overlap
+    FROM (SELECT bytes, upload_end, LAG(upload_end, 1, ?) OVER (ORDER BY upload_end) AS prior_end
+      FROM r2_put_outcomes WHERE cycle_start = ? AND upload_end > ? AND upload_end <= ?)`)
+    .bind(start, ledger.cycle_start, start, end).first();
+  if (!result || result.overlap !== 0 || !Number.isSafeInteger(result.confirmed) ||
+      result.confirmed < 0 || result.confirmed > end - start) throw new Error('Invalid receipts');
+  return { anchor, confirmed: result.confirmed };
+}
 
 // Charge every attempted LIST, including failed pages. Maintenance may never
 // initialize a missing ledger, roll a billing cycle or spend the last 1000 calls.
@@ -24,10 +50,11 @@ export async function reconcile(env, nowMs = Date.now()) {
   if (!ledger || ledger.cycle_start !== billingCycleStart(nowMs)) return { status: 'inactive' };
   if (ledger.class_a_used + MAX_PAGES > listCeiling) return { status: 'near_limit' };
 
+  const { anchor, confirmed } = await interval(db, previous, ledger);
   const inventory = await scanInventory(env, () => db.prepare(chargeList).bind(
     nowMs, COST_GUARD_KEY, ledger.cycle_start, ledger.storage_bytes_reserved, ledger.upload_bytes_used, listCeiling,
   ).first());
-  const row = plan({ previous, ledger, inventory, nowMs });
+  const row = plan({ previous, ledger, inventory, nowMs, confirmed, anchor });
   if (!row) return { status: 'too_soon' };
   const results = await db.batch(commitStatements(row).map(({ sql, params }) => db.prepare(sql).bind(...params)));
   if (results.some(r => !r.success)) throw new Error('Audit failed');
@@ -35,13 +62,26 @@ export async function reconcile(env, nowMs = Date.now()) {
   if (results.length === 2 && results[1].results[0]?.storage_bytes_reserved !== row.after_bytes) {
     throw new Error('Unexpected audit result');
   }
-  return { status: row.status, seq: row.seq, releasedBytes: row.before_bytes - row.after_bytes };
+  const { total } = summarize(inventory);
+  const floor = Math.max(limits.initialStorageBytes, total + row.buffer_bytes);
+  return {
+    status: row.status, seq: row.seq, confirmedBytes: confirmed,
+    releasedBytes: Math.max(0, row.before_bytes - row.after_bytes),
+    addedBytes: Math.max(0, row.after_bytes - row.before_bytes),
+    outstandingBytes: Math.max(0, row.after_bytes - floor),
+    uncoveredBytes: Math.max(0, total + row.buffer_bytes + row.protected_bytes - row.after_bytes),
+  };
 }
 
 export default {
   async scheduled(_controller, env) {
     try {
-      console.log({ event: 'r2_reconciliation', ...await reconcile(env) });
+      const report = { event: 'r2_reconciliation', ...await reconcile(env) };
+      if (report.uncoveredBytes || (report.status === 'settled' && report.outstandingBytes)) {
+        console.warn(report);
+      } else {
+        console.log(report);
+      }
     } catch {
       // Only aggregate outcomes belong in telemetry. Never echo provider errors.
       throw new Error('R2 reconciliation could not complete');

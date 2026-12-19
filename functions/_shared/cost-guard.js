@@ -22,6 +22,21 @@ export const COST_GUARD_SCHEMA_SQL = `CREATE TABLE IF NOT EXISTS cloudflare_cost
   updated_at INTEGER NOT NULL
 )`;
 
+// A positive PUT advances the cycle's upload counter to a unique endpoint.
+// Identify its outcome by this endpoint alone, without bucket or object names.
+export const R2_OUTCOMES_SCHEMA_SQL = `CREATE TABLE IF NOT EXISTS r2_put_outcomes (
+  cycle_start TEXT NOT NULL CHECK (cycle_start GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-07'
+    AND substr(cycle_start, 6, 2) BETWEEN '01' AND '12'),
+  upload_end INTEGER NOT NULL CHECK (typeof(upload_end) = 'integer'
+    AND upload_end BETWEEN 1 AND ${COST_GUARD_LIMITS.uploadBytes}),
+  bytes INTEGER NOT NULL CHECK (typeof(bytes) = 'integer' AND bytes BETWEEN 1 AND upload_end),
+  outcome TEXT NOT NULL CHECK (outcome IN ('stored', 'rejected')),
+  PRIMARY KEY (cycle_start, upload_end)
+)`;
+
+const putOutcomeSQL = `INSERT INTO r2_put_outcomes (cycle_start, upload_end, bytes, outcome)
+  VALUES (?, ?, ?, ?) ON CONFLICT(cycle_start, upload_end) DO NOTHING RETURNING 1 AS recorded`;
+
 // One statement makes checking and reserving indivisible across Workers.
 // Counters reset only when a later billing period starts. The persistent storage
 // reservation survives resets, failed uploads, overwrites, and deletions.
@@ -172,15 +187,43 @@ function knownPutValue(value) {
   throw unsupported();
 }
 
+async function recordPutOutcome(env, reservation, bytes, conditional, result) {
+  let timer;
+  try {
+    let outcome;
+    if (result === null && conditional) outcome = 'rejected';
+    else if (result && typeof result === 'object' && !Array.isArray(result)
+      && result.success !== false && result.ok !== false && result.size === bytes) outcome = 'stored';
+    else return;
+
+    const write = resolveCostDatabase(env).prepare(putOutcomeSQL)
+      .bind(reservation.cycle_start, reservation.upload_bytes_used, bytes, outcome).first();
+    // Never hold a completed PUT indefinitely for optional bookkeeping.
+    await Promise.race([write, new Promise(resolve => { timer = setTimeout(resolve, 1000); })]);
+  } catch {
+    // A missing receipt leaves the full reservation in place.
+  } finally {
+    if (timer !== undefined) clearTimeout(timer);
+  }
+}
+
 export function wrapR2Bucket(bucket, env, { now = Date.now } = {}) {
   if (!bucket || typeof now !== 'function') throw unavailable();
   const invoke = async (operation, args, bytes = 0) => {
     if (typeof bucket[operation] !== 'function') throw unavailable();
     let timestamp;
     try { timestamp = now(); } catch { throw unavailable(); }
-    await reserveR2Usage(env, operation, { bytes, now: timestamp });
-    // An attempted R2 operation is never refunded, including a failed call.
-    return bucket[operation](...args);
+    const reservation = await reserveR2Usage(env, operation, { bytes, now: timestamp });
+    if (operation !== 'put' || bytes === 0) return bucket[operation](...args);
+
+    let conditional = false;
+    try {
+      const onlyIf = args[2]?.onlyIf;
+      conditional = onlyIf !== null && typeof onlyIf === 'object' && !Array.isArray(onlyIf);
+    } catch { /* Leave uncertain preconditions unconfirmed. */ }
+    const result = await bucket.put(...args);
+    await recordPutOutcome(env, reservation, bytes, conditional, result);
+    return result;
   };
   return Object.freeze({
     get: (...args) => invoke('get', args),

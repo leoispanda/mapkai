@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { sqliteBinding } from '../../scripts/fixtures/d1-sqlite.mjs';
 import {
-  billingCycleStart, COST_GUARD_KEY, COST_GUARD_LIMITS, COST_GUARD_SCHEMA_SQL,
+  billingCycleStart, COST_GUARD_KEY, COST_GUARD_LIMITS, COST_GUARD_SCHEMA_SQL, R2_OUTCOMES_SCHEMA_SQL,
+  COST_GUARD_RESERVATION_SQL, wrapR2Bucket,
 } from '../cloudflare-cost-guard/shared/cost-guard.mjs';
 import { BUCKETS } from './inventory.mjs';
 import { SCHEMA, bootstrap, commitStatements } from './ledger.mjs';
@@ -18,8 +19,13 @@ const second = start + 12 * hour;
 function fixture(t, { baseline = true, classA = 100 } = {}) {
   const db = sqliteBinding();
   const sql = db.sqlite;
+  const prepare = db.prepare;
+  db.prepare = query => query === COST_GUARD_RESERVATION_SQL
+    ? { bind: (...args) => prepare(query).bind(Object.fromEntries(args.map((v, i) => ['?' + (i + 1), v]))) }
+    : prepare(query);
   t.after(() => sql.close());
   sql.exec(COST_GUARD_SCHEMA_SQL);
+  sql.exec(R2_OUTCOMES_SCHEMA_SQL);
   sql.exec(SCHEMA);
   sql.prepare('INSERT INTO cloudflare_cost_guard VALUES (?, ?, ?, ?, ?, ?, ?)')
     .run(COST_GUARD_KEY, billingCycleStart(start), classA, 1000, 256 * MiB, 7 * 1024 * MiB, start - hour);
@@ -59,6 +65,74 @@ async function blocked(env, at = second) {
 test('the Worker exposes only a scheduled handler', () => {
   assert.deepEqual(Object.keys(worker), ['scheduled']);
   assert.equal(typeof worker.scheduled, 'function');
+});
+
+for (const [label, change, credit] of [
+  ['new object', 2048, 0],
+  ['equal size overwrite', 0, 2048],
+  ['larger replacement', 512, 1536],
+  ['smaller replacement', -512, 2560],
+  ['deletion together with a PUT', -4096, 6144],
+  ['failed condition', 0, 2048],
+]) {
+  test(label + ' consumes the proof exactly once, leaving ambiguous writes charged', async t => {
+    const { env, guard, inventory, snapshots } = fixture(t);
+    inventory.MAPKAI_REVIEW_MEDIA.bytes += decline + change;
+    inventory.MAPKAI_REVIEW_MEDIA.count++;
+    const original = guard();
+    const bucket = wrapR2Bucket({ async put(key) {
+      if (key === 'timeout') throw new Error('unknown');
+      return label === 'failed condition' ? null : { size: 2048 };
+    } }, env, { now: () => start + 1 });
+    await bucket.put('object', new Uint8Array(2048), { onlyIf: { etagDoesNotMatch: '*' } });
+    await assert.rejects(bucket.put('timeout', new Uint8Array(123)));
+    const before = guard();
+    assert.equal(before.storage_bytes_reserved, original.storage_bytes_reserved + 2171);
+    assert.equal((await reconcile(env, first)).releasedBytes, 0);
+    assert.equal((await reconcile(env, second)).releasedBytes, credit);
+    assert.equal(snapshots().at(-1).confirmed_bytes, 2048);
+    assert.equal((await reconcile(env, second + 6 * hour)).releasedBytes, 0);
+    assert.equal(guard().storage_bytes_reserved, before.storage_bytes_reserved - credit);
+    assert.equal(guard().upload_bytes_used, before.upload_bytes_used);
+    assert.equal(guard().class_a_used, before.class_a_used + 18);
+  });
+}
+
+test('a late receipt during confirmation requires another matching full scan', async t => {
+  const { env, guard, inventory, sql } = fixture(t);
+  inventory.MAPKAI_REVIEW_MEDIA.bytes += decline;
+  const before = guard();
+  sql.exec('UPDATE cloudflare_cost_guard SET upload_bytes_used=upload_bytes_used+25, storage_bytes_reserved=storage_bytes_reserved+25');
+  await reconcile(env, first);
+  sql.prepare("INSERT INTO r2_put_outcomes VALUES (?, ?, 25, 'stored')")
+    .run(before.cycle_start, before.upload_bytes_used + 25);
+  assert.equal((await reconcile(env, second)).releasedBytes, 0);
+  assert.equal((await reconcile(env, second + 6 * hour)).releasedBytes, 25);
+  assert.equal(guard().storage_bytes_reserved, before.storage_bytes_reserved);
+});
+
+test('a late successful overwrite releases only its own provisional hold', async t => {
+  const { env, guard, inventory, sql } = fixture(t);
+  inventory.MAPKAI_REVIEW_MEDIA.bytes += decline + 10;
+  const before = guard();
+  sql.exec('UPDATE cloudflare_cost_guard SET upload_bytes_used=upload_bytes_used+25, storage_bytes_reserved=storage_bytes_reserved+25');
+  assert.equal((await reconcile(env, first)).addedBytes, 10);
+  sql.prepare("INSERT INTO r2_put_outcomes VALUES (?, ?, 25, 'stored')")
+    .run(before.cycle_start, before.upload_bytes_used + 25);
+  assert.equal((await reconcile(env, second)).releasedBytes, 0);
+  assert.equal((await reconcile(env, second + 6 * hour)).releasedBytes, 25);
+  assert.equal(guard().storage_bytes_reserved, before.storage_bytes_reserved + 10);
+});
+
+test('overlapping receipt intervals cannot produce credit', async t => {
+  const { env, guard, sql, snapshots } = fixture(t);
+  const before = guard();
+  sql.exec('UPDATE cloudflare_cost_guard SET upload_bytes_used=upload_bytes_used+50, storage_bytes_reserved=storage_bytes_reserved+50');
+  for (const n of [20, 25]) sql.prepare("INSERT INTO r2_put_outcomes VALUES (?, ?, 20, 'stored')")
+    .run(before.cycle_start, before.upload_bytes_used + n);
+  await assert.rejects(reconcile(env, first));
+  assert.equal(guard().storage_bytes_reserved, before.storage_bytes_reserved + 50);
+  assert.equal(snapshots().length, 1);
 });
 
 test('two independent stable scans release a net decline once, preserving all usage counters', async t => {
