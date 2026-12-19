@@ -10,12 +10,30 @@ const uuid = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{1
 const failures = {
   ASTRA_BUDGET_LIMIT: 402, ASTRA_DUPLICATE: 409, ASTRA_QUOTA: 429,
   ASTRA_USAGE_PENDING: 503, ASTRA_UNAVAILABLE: 503,
-  ASTRA_AUTH: 503, ASTRA_ACCESS: 503, ASTRA_MODEL: 503, ASTRA_FORMAT: 502, ASTRA_REQUEST: 502,
+  ASTRA_AUTH: 503, ASTRA_ACCESS: 503, ASTRA_MODEL: 503, ASTRA_FORMAT: 422, ASTRA_REQUEST: 422,
 };
 const quotaCodes = new Set(['credit_balance_exhausted', 'insufficient_quota', 'billing_hard_limit_reached',
   'api_key_spend_limit_exceeded', 'project_spend_limit_exceeded', 'organization_spend_limit_exceeded']);
-const reject = (code, status, billing) => json({
-  ok: false, code, error: code, billing,
+// An upstream 400 must remain a JSON rejection. Pages can replace 502
+// responses with an HTML gateway page and discard the meeting receipt.
+function invalidRequest(error) {
+  const reason = String(error?.message || '').toLowerCase();
+  const param = String(error?.param || '');
+  if (/verif(y|ied|ication)|organization must be/.test(reason)) return astraError('ASTRA_ACCESS');
+  if (error?.code === 'invalid_json_schema' || /^text\.format/.test(param) || /json.schema|schema for/.test(reason)) {
+    return astraError('ASTRA_FORMAT', 422);
+  }
+  const fields = ['service_tier', 'reasoning', 'max_output_tokens', 'store', 'safety_identifier',
+    'instructions', 'authorization', 'model', 'input', 'text'];
+  const field = fields.find(name => param === name || param.startsWith(name + '.'))
+    || fields.find(name => reason.includes(name));
+  const kind = ['unsupported_parameter', 'unsupported_value', 'invalid_value', 'invalid_type',
+    'missing_required_parameter', 'context_length_exceeded', 'invalid_api_key',
+    'account_deactivated', 'billing_not_active', 'invalid_request_error'].find(name => name === error?.code || name === error?.type);
+  return Object.assign(astraError('ASTRA_REQUEST', 422), { issue: { field, kind } });
+}
+const reject = (code, status, billing, issue) => json({
+  ok: false, code, error: code, billing, issue,
   message: code === 'ASTRA_BUDGET_LIMIT' ? '今天已经到了限额了' : undefined,
 }, status, privateHeaders);
 
@@ -58,7 +76,8 @@ export async function onRequest({ request, env = {}, waitUntil }) {
     return json({ ...data, billing: await ledger.summary() }, response.status, privateHeaders);
   } catch (error) {
     const code = Object.hasOwn(failures, error?.code) ? error.code : 'ASTRA_UNAVAILABLE';
-    return reject(code, failures[code], await ledger?.summary().catch(() => undefined));
+    return reject(code, failures[code], await ledger?.summary().catch(() => undefined),
+      code === 'ASTRA_REQUEST' ? error.issue : undefined);
   }
 }
 
@@ -117,10 +136,7 @@ async function generate(options, { env, request, key, ledger, deadline }) {
       if (response.status === 401 || payload.error?.code === 'invalid_api_key') throw astraError('ASTRA_AUTH');
       if (response.status === 404 || payload.error?.code === 'model_not_found') throw astraError('ASTRA_MODEL');
       if (response.status === 403) throw astraError('ASTRA_ACCESS');
-      if (payload.error?.code === 'invalid_json_schema' || /^text\.format/.test(payload.error?.param || '')) {
-        throw astraError('ASTRA_FORMAT', 502);
-      }
-      if ([400, 413, 422].includes(response.status)) throw astraError('ASTRA_REQUEST', 502);
+      if ([400, 413, 422].includes(response.status)) throw invalidRequest(payload.error);
       throw astraError('ASTRA_UNAVAILABLE');
     }
     const parts = Array.isArray(payload.output) ? payload.output.flatMap(row => row?.content || []) : [];

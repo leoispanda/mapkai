@@ -395,8 +395,10 @@ test('upstream rejections give visitors only a fixed category, never provider de
   const { send, calls } = await fixture(t, ...cases.map(([status, code]) =>
     Response.json({ error: { code, message: 'do not expose', param: 'sensitive' } }, { status })));
   for (const [, , expected] of cases) {
-    const { data } = await send();
+    const { data, status } = await send();
     assert.equal(data.code, expected);
+    if (expected === 'ASTRA_FORMAT' || expected === 'ASTRA_REQUEST') assert.equal(status, 422);
+    if (expected === 'ASTRA_REQUEST') assert.deepEqual(data.issue, { kind: 'unsupported_parameter' });
     assert.equal(data.billing.remainingUsd, 10);
     assert.doesNotMatch(JSON.stringify(data), /do not expose|sensitive/);
   }
