@@ -13,13 +13,15 @@ implemented with conservative usage allowances before accessing paid R2:
 | R2 Class A operations (PUT/LIST) | 100,000 per cycle |
 | R2 Class B operations (GET/HEAD) | 8,000,000 per cycle |
 | New uploaded bytes | 4 GiB per cycle |
-| Lifetime conservative storage reservation | 9.5 GiB |
+| Persistent conservative storage reservation | 9.5 GiB |
 | Initial reservation from the five-bucket audit | 3 GiB (actual audit: 2.74 GB) |
 
 The cycle starts on day 7 UTC, matching the observed R2 subscription billing
 cycle. Reservations are atomic and precede each operation. Failed operations
-and overwrites are counted conservatively; deleting files does not replenish
-the allowance. Storage reservations persist across monthly resets. Missing,
+and overwrites are counted conservatively. Deleting a file never credits the
+request itself. The [scheduled audit](../r2-reconciliation/README.md) can
+release a confirmed net drop in stored bytes. Class A, Class B and upload
+usage remain charged. Storage reservations persist across monthly resets. Missing,
 unavailable or exhausted protection returns 503 or 429 before accessing R2.
 The provider's free allowance period and billing rounding can differ; these
 limits are usage safeguards, not a guarantee of a €10 invoice.

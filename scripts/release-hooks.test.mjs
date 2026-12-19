@@ -66,6 +66,9 @@ test('guard-only commits preserve the release version and website edits still tr
   write('scripts/update-asset-version.js', "require('node:fs').writeFileSync('bumped', '1')");
   write('.gitignore', 'node_modules/');
   git('add', '.gitignore');
+  mkdirSync(join(cwd, 'tools/r2-reconciliation'), { recursive: true });
+  write('tools/r2-reconciliation/worker.mjs');
+  git('add', 'tools/r2-reconciliation/worker.mjs');
   hook('pre-commit', 0);
   assert.equal(existsSync(join(cwd, 'bumped')), false);
   write('public/index.html', 'updated');
