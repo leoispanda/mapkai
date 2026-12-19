@@ -195,6 +195,36 @@ test('preview growth covering a production decline cannot lower the reservation'
   assert.equal(guard().storage_bytes_reserved, initial + 16 * MiB);
 });
 
+test('a legacy batch adding a large file and replacing a small one does not double-reserve the batch', async t => {
+  const { env, guard, latest, scan } = fixture(t);
+  const received = 512 * MiB;
+  const overwritten = 1024;
+  await reserveR2Usage(env, 'put', { bytes: received, now: start + 1 });
+  const billed = guard().storage_bytes_reserved;
+  for (const [name, bucket] of Object.entries(env)) {
+    if (!name.endsWith('_MEDIA')) continue;
+    const list = bucket.list;
+    bucket.list = async () => {
+      const { objects } = await list();
+      const old = objects.map(o => ({ ...o, uploaded: new Date(start - 1) }));
+      if (name === 'MAPKAI_REVIEW_MEDIA') {
+        old[0].size -= overwritten;
+        old.push({ size: received, storageClass: 'Standard', uploaded: new Date(start + 1) });
+      }
+      return { objects: old, truncated: false };
+    };
+  }
+  const first = await scan(1);
+  assert.equal(first.addedBytes, 0);
+  assert.equal(first.releasedBytes, 0);
+  const second = await scan(2);
+  assert.equal(second.confirmedBytes, 0);
+  assert.equal(second.releasedBytes, 0);
+  assert.equal(second.outstandingBytes, overwritten);
+  assert.equal(guard().storage_bytes_reserved, billed);
+  assert.doesNotMatch(latest().inventory, /recent|uploaded/);
+});
+
 test('an upload racing the last LIST wins over a stale upward correction and its receipt', async t => {
   const { env, guard, inventory, latest, scan } = fixture(t);
   inventory.TURNPO_MEDIA.bytes += 512 * MiB;

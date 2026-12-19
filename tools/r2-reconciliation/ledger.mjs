@@ -82,7 +82,7 @@ export function bootstrap({ ledger, inventory, nowMs, releasedBytes }) {
     basis_bytes: managed, buffer_bytes: after - total };
 }
 
-export function plan({ previous, ledger, inventory, nowMs, confirmed = 0, anchor = previous }) {
+export function plan({ previous, ledger, inventory, nowMs, confirmed = 0, anchor = previous, listed = 0 }) {
   const { total, managed, row } = observation(ledger, inventory, nowMs);
   check(valid(previous.seq) && previous.seq > 0 && valid(previous.observed_at));
   check(valid(previous.buffer_bytes) && previous.buffer_bytes <= limits.storageBytes && valid(previous.basis_bytes));
@@ -115,7 +115,9 @@ export function plan({ previous, ledger, inventory, nowMs, confirmed = 0, anchor
   const growth = managed - previous.basis_bytes - confirmed;
   // Partial growth does not establish that the remaining PUTs finished.
   // In particular a separate bucket can grow while another writer is paused.
-  const partial = growth > 0 && growth < uncertain;
+  const gross = row.upload_bytes - start;
+  const replacement = valid(listed) && listed <= gross && listed > managed - previous.basis_bytes;
+  const partial = growth > 0 && growth < uncertain && !replacement;
   // An unmetered increase must not leave space open for additional PUTs.
   // Above-cap ledger values also disable reads, so record the actual amount
   // in inventory and stop exactly at the existing guard ceiling.

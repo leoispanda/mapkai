@@ -13,7 +13,7 @@ const incomplete = () => { throw new Error('Incomplete R2 inventory'); };
 
 // Reserve one list operation at a time. No object names, bodies or metadata
 // are retained between pages. Cursors are scoped to a single bucket.
-export async function scanInventory(env, beforeList) {
+export async function scanInventory(env, beforeList, window = null) {
   try {
     if (typeof beforeList !== 'function') incomplete();
     for (const binding of bindings) {
@@ -29,6 +29,7 @@ export async function scanInventory(env, beforeList) {
       let cursor;
       let count = 0;
       let bytes = 0;
+      let recent = 0;
       for (;;) {
         if (++pages > MAX_PAGES) incomplete();
         const allowed = await beforeList();
@@ -44,6 +45,11 @@ export async function scanInventory(env, beforeList) {
           const size = object.size;
           if (!Number.isSafeInteger(size) || size < 0 || object.storageClass !== 'Standard') incomplete();
           bytes += size;
+          if (window && recent !== null && binding !== 'MAPKAI_PREVIEW_MEDIA') {
+            const at = object.uploaded?.getTime?.();
+            if (!Number.isSafeInteger(at) || at < 0 || at > window.until) recent = null;
+            else if (at > window.since) recent += size;
+          }
         }
         count += objects.length;
         if (!truncated) {
@@ -57,6 +63,7 @@ export async function scanInventory(env, beforeList) {
       totalBytes += bytes;
       if (!Number.isSafeInteger(totalBytes)) incomplete();
       totals[binding] = { count, bytes };
+      if (window && binding !== 'MAPKAI_PREVIEW_MEDIA') totals[binding].recent = recent;
     }
     return totals;
   } catch {

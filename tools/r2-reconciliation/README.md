@@ -27,6 +27,10 @@ bucket bindings. Deploy it independently of Pages and the media gateway.
   replacement, deletion alongside uploads and rejected conditional PUTs.
   Advancing the settled position prevents reuse. Other clients and older CLI
   adapters without receipts still benefit from verified net reductions.
+  For mixed legacy batches, LIST timestamps allow the Worker to compare
+  surviving new bytes with net growth. Evidence of replacement can prevent
+  an additional provisional hold. It never authorizes a credit by itself.
+  Timestamps are discarded after the check.
   Late outcomes from a closed interval and past cycles cannot fund a credit.
 - A shortfall raises the reservation on the first complete scan, up to 9.5 GiB.
   Previously unconfirmed holds and partial growth receive conservative

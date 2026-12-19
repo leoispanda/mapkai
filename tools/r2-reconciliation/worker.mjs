@@ -51,10 +51,20 @@ export async function reconcile(env, nowMs = Date.now()) {
   if (ledger.class_a_used + MAX_PAGES > listCeiling) return { status: 'near_limit' };
 
   const { anchor, confirmed } = await interval(db, previous, ledger);
+  const delta = ledger.upload_bytes_used - anchor.upload_bytes;
+  const window = anchor.cycle_start === ledger.cycle_start && delta > confirmed
+    ? { since: anchor.observed_at, until: nowMs } : null;
   const inventory = await scanInventory(env, () => db.prepare(chargeList).bind(
     nowMs, COST_GUARD_KEY, ledger.cycle_start, ledger.storage_bytes_reserved, ledger.upload_bytes_used, listCeiling,
-  ).first());
-  const row = plan({ previous, ledger, inventory, nowMs, confirmed, anchor });
+  ).first(), window);
+  // Legacy tools can upload a large file and replace a small catalog in
+  // one run. Compare gross bytes, not just net growth, before adding a
+  // second hold. Timestamps never count as receipts or increase credit.
+  const recent = Object.entries(inventory).filter(([k]) => k !== 'MAPKAI_PREVIEW_MEDIA')
+    .map(([, item]) => item.recent);
+  const listed = window && recent.every(Number.isSafeInteger)
+    ? recent.reduce((a, b) => a + b, 0) : 0;
+  const row = plan({ previous, ledger, inventory, nowMs, confirmed, anchor, listed });
   if (!row) return { status: 'too_soon' };
   const results = await db.batch(commitStatements(row).map(({ sql, params }) => db.prepare(sql).bind(...params)));
   if (results.some(r => !r.success)) throw new Error('Audit failed');
