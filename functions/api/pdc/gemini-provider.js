@@ -15,6 +15,7 @@ export function pdcProviderError(code, status) {
 }
 
 export function safePdcProviderError(error) {
+  if (/^ASTRA_(BUDGET_LIMIT|DUPLICATE|UNAVAILABLE|QUOTA|USAGE_PENDING)$/.test(error?.code || '')) return error;
   if (/^MODEL_(NOT_CONFIGURED|TIMEOUT|RATE_LIMITED|UNAVAILABLE|INVALID_RESPONSE|BLOCKED)$/.test(error?.code || '')) return error;
   const message = String(error?.message || '');
   if (/timeout|abort/i.test(message)) return pdcProviderError('MODEL_TIMEOUT', 504);
@@ -112,7 +113,7 @@ async function callGeminiJson({ env = {}, model, instructions, prompt, schemaNam
   }
 }
 
-async function readProviderJson(response, signal) {
+export async function readProviderJson(response, signal) {
   if (Number(response.headers.get('Content-Length')) > maxResponseBytes) {
     await response.body?.cancel().catch(() => {});
     throw pdcProviderError('MODEL_INVALID_RESPONSE', 502);
@@ -145,7 +146,7 @@ async function readProviderJson(response, signal) {
   }
 }
 
-function matchesSchema(value, schema) {
+export function matchesSchema(value, schema) {
   const type = value === null ? 'null' : Array.isArray(value) ? 'array' : typeof value;
   const allowedTypes = Array.isArray(schema.type) ? schema.type : [schema.type];
   if (schema.type && !allowedTypes.includes(type)) return false;

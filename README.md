@@ -42,6 +42,12 @@ MAPKAI_FOUNDER_ACCESS_EMAIL=verified_owner_email
 
 Keep these values in production secrets. See [Founder sign-in and preview isolation](docs/mapkai-deployment-policy.md#founder-sign-in-and-preview-isolation) before changing an Access application.
 
+### Founder PDC trial
+
+Sign in at `/factory-review` on www.mapkai.com and use the Astra link in the private library. The server verifies the Founder session for both generation and billing. The trial uses the production `openai_free_credit_key` secret with GPT-6.3 Astra. Public PDC remains on Gemini.
+
+All Astra meetings share a $10 budget in `MAPKAI_DB`. Before each model call, including repairs, the server reserves a conservative estimate. It then uses reported tokens and [standard pricing](https://developers.openai.com/api/docs/models/gpt-6.3-astra) to estimate the charge. If the next call cannot fit, generation stops. A missing usage receipt leaves the reservation in place for reconciliation against OpenAI usage. The trial balance is independent of account credits. Do not clear the ledger during a deployment.
+
 The EMBA Club application form can still send notifications through Resend after a successful save. Configure `RESEND_API_KEY` and `EMAIL_FROM` for those notifications. An optional `ADMIN_EMAIL` receives a copy.
 
 Build settings in Cloudflare Pages:

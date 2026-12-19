@@ -7,6 +7,13 @@ import { generatePdcCouncilRecap, generatePdcDialogue, generatePdcFinalRecap, ha
 const MAX_REQUEST_BYTES = 64 * 1024;
 
 export async function onRequest({ request, env = {} }) {
+  // Public callers cannot choose a model, even with a Founder cookie.
+  return runCouncilRequest(request, {
+    ...env, PDC_DIALOGUE_PROVIDER: "gemini", reserveGeminiCall: () => admitAiRequest(env, "pdc", request),
+  });
+}
+
+export async function runCouncilRequest(request, providerEnv) {
   if (request.method !== "POST") return json({ ok: false, error: "METHOD_NOT_ALLOWED", message: "Use POST for PDC requests." }, 405, { Allow: "POST" });
   if (!isSameOrigin(request)) return json({ ok: false, error: "INVALID_ORIGIN", message: "Start the discussion from MapKAI." }, 403);
   let body;
@@ -33,8 +40,6 @@ export async function onRequest({ request, env = {} }) {
   const guidance = readPdcGuidance(body);
   if (guidance.error) return json({ ok: false, code: guidance.error, ...guidance }, 400);
 
-  // Public PDC has one Gemini council. Legacy pass, founder and tier fields cannot select another service.
-  const providerEnv = { ...env, PDC_DIALOGUE_PROVIDER: "gemini", reserveGeminiCall: () => admitAiRequest(env, "pdc", request) };
   const phase = body.final_recap === true ? "final" : body.continue_phase === true ? "continue" : "start";
   try {
     requirePdcProvider(providerEnv);
@@ -45,7 +50,7 @@ export async function onRequest({ request, env = {} }) {
     if (phase === "start") {
       const sessionRoster = resolveSessionRoster({ modeId, sessionRoster: null });
       const recap = await generatePdcCouncilRecap({ modeId, sessionRoster, userQuestion, isPlaceholder: false, includeContentDiagnostics: false, env: providerEnv, tierInfo });
-      requireGeneratedResult(recap);
+      requireGeneratedResult(recap, provider);
       return json({ ok: true, ...metadata, recap });
     }
     const activeRoster = resolveRosterByIds(modeId, body.active_roster_ids);
@@ -59,7 +64,7 @@ export async function onRequest({ request, env = {} }) {
         userInterventions: guidance.texts,
         provider, env: providerEnv, tierInfo,
       });
-      requireGeneratedResult(result);
+      requireGeneratedResult(result, provider);
       return json({ ok: true, ...metadata, ...result });
     }
     const suppliedRound = Number(body.round_number);
@@ -70,7 +75,7 @@ export async function onRequest({ request, env = {} }) {
       previousSummary: cleanText(body.previous_summary, 1200), meetingMemory: sanitizeMeetingMemory(body.meeting_memory),
       userIntervention: guidance.texts.join("\n"), env: providerEnv, tierInfo,
     });
-    requireGeneratedResult(result);
+    requireGeneratedResult(result, provider);
     const nextPhase = Array.isArray(result.rounds) && result.rounds.length ? result.rounds[0] : null;
     if (!nextPhase) throw Object.assign(new Error("No PDC phase returned."), { code: "MODEL_INVALID_RESPONSE", status: 502 });
     return json({
@@ -80,6 +85,7 @@ export async function onRequest({ request, env = {} }) {
       modelName: result.modelName || modelInfo.phaseModel, schemaName: result.schemaName || "", strict: result.strict === true,
     });
   } catch (error) {
+    if (providerEnv.astraGenerate && typeof error?.code === "string" && error.code.startsWith("ASTRA_")) throw error;
     return generationErrorResponse(error, phase);
   }
 }
@@ -133,9 +139,9 @@ function requirePdcProvider(env) {
   throw Object.assign(new Error("PDC provider is not configured."), { code: "MODEL_NOT_CONFIGURED", status: 503 });
 }
 
-function requireGeneratedResult(result) {
+function requireGeneratedResult(result, expectedProvider) {
   const actualProvider = result?.actualProvider || result?.dialogueProvider || result?.provider;
-  if (!result || result.ok === false || result.fallbackUsed === true || actualProvider !== "gemini") {
+  if (!result || result.ok === false || result.fallbackUsed === true || actualProvider !== expectedProvider) {
     throw Object.assign(new Error("PDC generation did not return live output."), { code: "MODEL_INVALID_RESPONSE", status: 502 });
   }
 }

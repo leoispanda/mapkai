@@ -1,0 +1,345 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { sqliteBinding } from './fixtures/d1-sqlite.mjs';
+import { issueFounderTestCookie } from './fixtures/founder-session.mjs';
+import { onRequest as astra } from '../functions/api/pdc/astra.js';
+import { astraLedger } from '../functions/api/pdc/astra-billing.js';
+import { onRequest as publicPdc } from '../functions/api/pdc/start.js';
+import { resolveSessionRoster } from '../functions/api/pdc/pdc-service.js';
+
+const origin = 'https://www.mapkai.com';
+const model = 'gpt-6.3-astra';
+const question = 'Should two volunteers host a pilot reading group or meet every Saturday?';
+const condition = 'Each volunteer has only three hours per week.';
+const roster = resolveSessionRoster({ modeId: 'personal' });
+const phase = {
+  visibleStatements: roster.map(({ id }, i) => ({
+    speakerId: id, statementType: 'response', targetSpeakerId: roster[(i + 1) % roster.length].id,
+    text: `Test the plan with ${i + 1} readers before committing to weekly meetings.`,
+  })),
+  blueWhaleSummary: { text: 'Start with one pilot.', whatChanged: 'Scope', coreTension: 'Time', strongestSignal: 'Staffing', nextRoundFocus: 'Demand' },
+  meetingMemoryPatch: {
+    decisionFrame: 'Pilot', coreTension: 'Time', strongestArguments: [], risksToWatch: [],
+    opportunitiesToKeep: [], emotionalSignals: [], openQuestions: [], nextRoundFocus: 'Demand',
+  },
+  memberHistoryPatch: roster.map(({ id }) => ({
+    speakerId: id, roundLabel: '1', phaseLabel: 'A', stance: 'Try a pilot', stanceShift: 'Low cost',
+    historyNote: 'Overtime risk', visibleStatementId: null, challengedSpeakerId: null,
+    challengedBySpeakerIds: [], contributionVoteGiven: null, concernVoteGiven: null,
+  })),
+};
+const vote = { ...phase, memberHistoryPatch: phase.memberHistoryPatch.map((row, i) => ({
+  ...row, phaseLabel: 'B', contributionVoteGiven: roster[(i + 1) % roster.length].id,
+  concernVoteGiven: roster[(i + 2) % roster.length].id,
+})) };
+const final = {
+  finalReintroducedPerspective: { speakerId: '', speakerName: '', speakerChineseName: '', role: '', reasonForReintroduction: '', finalReflection: '' },
+  recap: {
+    decisionFrame: 'Pilot', coreTension: 'Time', councilHighlights: [], debateSnapshot: 'Costs',
+    condensedReview: 'Review hours', finalRecommendation: 'Run one pilot', nextActions: ['Check availability'],
+    whatNotToDo: [], reflectionNote: 'Allow for delays',
+  },
+  blueWhaleFinalNote: 'Check the time budget.',
+};
+
+// 1,500 normal + 500 cached + 400 short writes + 100 long writes + 2,000 output.
+// The 150 reasoning tokens are already part of the 2,000 output tokens.
+const usage = {
+  input_tokens: 2500, output_tokens: 2000, total_tokens: 4500,
+  input_tokens_details: {
+    cached_tokens: 500, cache_write_tokens: 500,
+    cache_write_tokens_details: { ttl_30m_tokens: 400, ttl_12h_tokens: 100 },
+  },
+  output_tokens_details: { reasoning_tokens: 150 },
+};
+const perCall = 0.0982;
+function response(data, extra = {}) {
+  return Response.json({
+    id: 'resp_' + crypto.randomUUID(), object: 'response', status: 'completed', model, usage,
+    output: [{ type: 'reasoning', summary: [] }, { type: 'message', role: 'assistant',
+      content: [{ type: 'output_text', annotations: [], text: JSON.stringify(data) }] }],
+    ...extra,
+  });
+}
+
+async function fixture(t, ...replies) {
+  const db = sqliteBinding();
+  t.after(() => db.sqlite.close());
+  const env = {
+    MAPKAI_DB: db, MAPKAI_FOUNDER_ACCESS_CODE: 'synthetic-owner',
+    openai_free_credit_key: 'synthetic-new-' + crypto.randomUUID(),
+    OPENAI_API_KEY: 'synthetic-legacy', GEMINI_API_KEY: 'synthetic-gemini',
+    PDC_OPENAI_PHASE_MODEL: 'ignore-legacy-phase', PDC_OPENAI_FINAL_MODEL: 'ignore-legacy-final',
+  };
+  const cookie = (await issueFounderTestCookie(env, origin)).split(';')[0];
+  assert.ok(cookie);
+  const meeting = crypto.randomUUID();
+  const calls = [], logs = [];
+  t.mock.method(console, 'warn', (...args) => logs.push(args));
+  t.mock.method(console, 'error', (...args) => logs.push(args));
+  t.mock.method(globalThis, 'fetch', async (url, init) => {
+    calls.push({ url: String(url), headers: new Headers(init.headers), body: JSON.parse(init.body) });
+    const reply = replies.shift();
+    return typeof reply === 'function' ? reply() : reply;
+  });
+  async function send({ method = 'POST', headers = {}, body = {}, handler = astra, host = origin } = {}) {
+    const get = method === 'GET';
+    // Same-origin browser GETs do not always include an Origin header.
+    const defaults = get ? {} : {
+      Origin: host,
+      'Content-Type': 'application/json', 'X-PDC-Meeting-ID': meeting, 'X-PDC-Request-ID': crypto.randomUUID(),
+    };
+    const request = new Request(host + (handler === astra ? '/api/pdc/astra' : '/api/pdc/start'), {
+      method, headers: { 'Sec-Fetch-Site': 'same-origin', Cookie: cookie, 'X-MapKAI-Founder': 'true', ...defaults, ...headers },
+      body: get ? undefined : JSON.stringify({ user_question: question, ...body }),
+    });
+    const result = await handler({ request, env });
+    assert.match(result.headers.get('Cache-Control') || '', /no-store/);
+    const data = await result.json();
+    for (const secret of [env.OPENAI_API_KEY, env.GEMINI_API_KEY, env.openai_free_credit_key, cookie].filter(Boolean)) {
+      assert.ok(!JSON.stringify([data, logs, calls.map(c => c.body)]).includes(secret));
+    }
+    return { status: result.status, data };
+  }
+  async function balance(id) {
+    const { status, data } = await send({ method: 'GET', headers: id ? { 'X-PDC-Meeting-ID': id } : {} });
+    assert.equal(status, 200);
+    return data.billing;
+  }
+  return { env, meeting, calls, send, balance };
+}
+
+function expectAmounts(billing, meetingId, calls, total = calls) {
+  assert.equal(billing.meetingId, meetingId);
+  assert.equal(billing.calls, calls);
+  assert.equal(billing.budgetUsd, 10);
+  assert.equal(billing.heldUsd, 0);
+  assert.equal(billing.meetingHeldUsd, 0);
+  assert.equal(billing.inputTokens, calls * usage.input_tokens);
+  assert.equal(billing.outputTokens, calls * usage.output_tokens);
+  assert.equal(billing.cachedTokens, calls * usage.input_tokens_details.cached_tokens);
+  for (const [field, expected] of Object.entries({
+    meetingUsd: perCall * calls, spentUsd: perCall * total, remainingUsd: 10 - perCall * total,
+  })) {
+    assert.equal(typeof billing[field], 'number');
+    assert.ok(Math.abs(billing[field] - expected) < 1e-8, `${field}: ${billing[field]} vs ${expected}`);
+  }
+}
+
+test('Astra generation and receipts require an active same-origin Founder session and header', async t => {
+  const { env, send, calls } = await fixture(t);
+  for (const method of ['GET', 'POST']) {
+    for (const headers of [
+      { Cookie: '' }, { 'X-MapKAI-Founder': 'false' }, { Origin: 'https://foreign.invalid' },
+      { 'Sec-Fetch-Site': 'cross-site' },
+    ]) {
+      const { status, data } = await send({ method, headers });
+      assert.equal(status, 403);
+      assert.equal(data.billing, undefined);
+    }
+  }
+  env.MAPKAI_DB.sqlite.exec('DELETE FROM founder_sessions');
+  assert.equal((await send()).status, 403);
+  assert.equal(calls.length, 0);
+});
+
+test('a preview deployment rejects even credentials issued specifically for that origin', async t => {
+  const { env, send, calls } = await fixture(t);
+  const host = 'https://preview.mapkai.pages.dev';
+  const Cookie = (await issueFounderTestCookie(env, host)).split(';')[0];
+  assert.ok(Cookie);
+  for (const method of ['GET', 'POST']) {
+    const result = await send({ method, host, headers: { Cookie } });
+    assert.equal(result.status, 403);
+    assert.equal(result.data.billing, undefined);
+  }
+  assert.equal(calls.length, 0);
+});
+
+test('the 64 KiB body limit applies to UTF-8 bytes before any model reservation', async t => {
+  const { send, calls, balance } = await fixture(t);
+  const result = await send({ body: { previous_summary: '中'.repeat(22000) } });
+  assert.equal(result.status, 413);
+  assert.equal(result.data.code, 'BODY_TOO_LARGE');
+  assert.equal(calls.length, 0);
+  assert.equal((await balance()).remainingUsd, 10);
+});
+
+test('Astra requires UUIDs and cannot use a legacy key when the dedicated key is unavailable', async t => {
+  const { env, send, calls } = await fixture(t);
+  for (const name of ['X-PDC-Meeting-ID', 'X-PDC-Request-ID']) {
+    for (const value of ['', 'not-a-uuid']) assert.equal((await send({ headers: { [name]: value } })).status, 400);
+  }
+  delete env.openai_free_credit_key;
+  assert.equal((await send()).status, 503);
+  assert.equal(calls.length, 0);
+});
+
+test('public PDC stays on Gemini even with a Founder cookie, dedicated key and model overrides', async t => {
+  const gemini = Response.json({ candidates: [{ finishReason: 'STOP', content: { parts: [{ text: JSON.stringify(phase) }] } }] });
+  const { calls, env, send, balance } = await fixture(t, gemini);
+  const { status, data } = await send({ handler: publicPdc, body: { provider: 'openai', model, founder_preview: true } });
+  assert.equal(status, 200);
+  assert.equal(data.recap.actualProvider, 'gemini');
+  assert.equal(data.billing, undefined);
+  assert.equal(calls.length, 1);
+  assert.equal(new URL(calls[0].url).hostname, 'generativelanguage.googleapis.com');
+  assert.equal(calls[0].headers.get('x-goog-api-key'), env.GEMINI_API_KEY);
+  assert.equal(calls[0].headers.get('authorization'), null);
+  assert.equal((await balance()).remainingUsd, 10);
+});
+
+test('Astra bills the opening, vote and recap once each, then keeps separate meeting and lifetime totals', async t => {
+  const { send, env, meeting, balance, calls } = await fixture(t, response(phase), response(vote), response(final), response(phase));
+  const first = await send({ body: { provider: 'gemini', model: 'ignored', budgetUsd: 1000 } });
+  assert.equal(first.status, 200);
+  assert.equal(first.data.recap.actualProvider, 'openai');
+  expectAmounts(first.data.billing, meeting, 1);
+  const opening = first.data.recap.councilRoom.rounds[0];
+  const next = await send({ body: {
+    continue_phase: true, phase_type: 'B', previous_summary: opening.blueWhaleSummary.text, user_intervention: condition,
+  } });
+  assert.equal(next.status, 200);
+  assert.ok(next.data.phase.dialogue.every(row => row.contributionVote && row.concernVote));
+  expectAmounts(next.data.billing, meeting, 2);
+  const summary = await send({ body: { final_recap: true, latest_phase: next.data.phase, user_interventions: [condition] } });
+  assert.equal(summary.status, 200);
+  assert.equal(summary.data.recap.finalRecommendation, final.recap.finalRecommendation);
+  expectAmounts(summary.data.billing, meeting, 3);
+  expectAmounts(await balance(), meeting, 3);
+  const secondId = crypto.randomUUID();
+  const second = await send({ headers: { 'X-PDC-Meeting-ID': secondId } });
+  expectAmounts(second.data.billing, secondId, 1, 4);
+  expectAmounts(await balance(meeting), meeting, 3, 4);
+  expectAmounts(await balance(), secondId, 1, 4);
+  assert.equal(calls.length, 4);
+  for (const [i, { url, headers, body }] of calls.entries()) {
+    assert.equal(url, 'https://api.openai.com/v1/responses');
+    assert.equal(headers.get('Authorization'), 'Bearer ' + env.openai_free_credit_key);
+    assert.equal(body.model, model);
+    assert.equal(body.store, false);
+    assert.ok(body.max_output_tokens > 0);
+    assert.equal(body.text.format.strict, true);
+    assert.equal(body.text.format.name, i === 2 ? 'pdc_final_recap' : 'pdc_phase_dialogue');
+    assert.ok(body.input.includes(question));
+    if (i === 1 || i === 2) assert.ok(body.input.includes(condition));
+  }
+});
+
+test('the same request UUID cannot charge twice', async t => {
+  const { send, calls, balance, meeting } = await fixture(t, response(phase));
+  const headers = { 'X-PDC-Request-ID': crypto.randomUUID() };
+  assert.equal((await send({ headers })).status, 200);
+  assert.equal((await send({ headers })).status, 409);
+  assert.equal(calls.length, 1);
+  expectAmounts(await balance(), meeting, 1);
+});
+
+test('a different meeting cannot bypass the trial budget or trigger fallback after the budget check', async t => {
+  const { env, send, calls, balance } = await fixture(t);
+  const ledger = await astraLedger(env.MAPKAI_DB, crypto.randomUUID(), crypto.randomUUID());
+  // Four unconfirmed requests hold most of the allowance. No need for a live API call.
+  for (let i = 0; i < 4; i++) await ledger.reserve('x'.repeat(213000), 8000);
+  const before = await balance();
+  assert.ok(before.remainingUsd > 0 && before.remainingUsd < 0.1);
+  const { status, data } = await send({ body: { budgetUsd: 99, remainingUsd: 99 } });
+  assert.equal(status, 402);
+  assert.equal(data.code, 'ASTRA_BUDGET_LIMIT');
+  assert.equal((await balance()).remainingUsd, before.remainingUsd);
+  assert.equal(calls.length, 0);
+});
+
+test('refusal still counts reported usage and never falls back to another provider', async t => {
+  const refusal = response(null, { output: [{ type: 'message', content: [{ type: 'refusal', refusal: 'Declined' }] }] });
+  const { send, calls, balance, meeting } = await fixture(t, refusal);
+  const { status, data } = await send();
+  assert.equal(status, 422);
+  assert.equal(data.code, 'MODEL_BLOCKED');
+  assert.equal(data.retryable, false);
+  assert.equal(calls.length, 1);
+  expectAmounts(await balance(meeting), meeting, 1);
+});
+
+test('a confirmed credit rejection releases its hold without a second request or a fallback', async t => {
+  const exhausted = Response.json({ error: { code: 'credit_balance_exhausted' } }, { status: 429 });
+  const { send, calls, balance, meeting } = await fixture(t, exhausted);
+  const { status, data } = await send();
+  assert.equal(status, 429);
+  assert.equal(data.code, 'ASTRA_QUOTA');
+  assert.equal(calls.length, 1);
+  expectAmounts(data.billing, meeting, 0);
+  expectAmounts(await balance(meeting), meeting, 0);
+});
+
+test('an incomplete generation is billed even without visible text and is never shown as a successful meeting', async t => {
+  const incomplete = response(null, { status: 'incomplete', output: [], incomplete_details: { reason: 'max_output_tokens' } });
+  const { send, calls, balance, meeting } = await fixture(t, incomplete);
+  const { status, data } = await send();
+  assert.equal(status, 502);
+  assert.equal(data.code, 'MODEL_INVALID_RESPONSE');
+  assert.equal(data.recap, undefined);
+  assert.equal(calls.length, 1);
+  expectAmounts(data.billing, meeting, 1);
+  expectAmounts(await balance(meeting), meeting, 1);
+});
+
+test('a transport failure retains the hold and replaying its ID cannot issue another model call', async t => {
+  const { send, env, calls, balance, meeting } = await fixture(t, () => {
+    throw new Error('Connection interrupted ' + env.openai_free_credit_key);
+  });
+  const headers = { 'X-PDC-Request-ID': crypto.randomUUID() };
+  const { status, data } = await send({ headers });
+  assert.equal(status, 503);
+  assert.equal(data.code, 'ASTRA_USAGE_PENDING');
+  assert.equal(data.billing.spentUsd, 0);
+  assert.ok(data.billing.heldUsd > 0);
+  assert.equal((await send({ headers })).status, 409);
+  assert.deepEqual(await balance(meeting), data.billing);
+  assert.equal(calls.length, 1);
+});
+
+test('a missing usage receipt keeps the reservation out of the spendable balance', async t => {
+  const { send, calls, balance, meeting } = await fixture(t, response(phase, { usage: null }));
+  const { status, data } = await send();
+  assert.equal(status, 503);
+  assert.equal(data.code, 'ASTRA_USAGE_PENDING');
+  const receipt = await balance(meeting);
+  assert.equal(calls.length, 1);
+  assert.equal(receipt.spentUsd, 0);
+  assert.ok(receipt.heldUsd > 0);
+  assert.equal(receipt.meetingHeldUsd, receipt.heldUsd);
+  assert.ok(Math.abs(receipt.remainingUsd + receipt.heldUsd - 10) < 1e-8);
+});
+
+test('an upstream auth failure never leaks the provider response or switches to the older key', async t => {
+  const { send, env, calls } = await fixture(t, () => Response.json({
+    error: { code: 'invalid_api_key', message: 'Rejected ' + env.openai_free_credit_key },
+  }, { status: 401 }));
+  const { status } = await send();
+  assert.ok(status >= 400);
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].headers.get('authorization'), 'Bearer ' + env.openai_free_credit_key);
+});
+
+test('escaped credentials in generated JSON are never returned even in a valid phase', async t => {
+  const { send, env, calls } = await fixture(t, () => {
+    const data = structuredClone(phase);
+    data.visibleStatements[0].text = env.openai_free_credit_key;
+    return response(null, { output_text: JSON.stringify(data).replace('synthetic-', '\\u0073ynthetic-') });
+  });
+  const { status, data } = await send();
+  assert.equal(status, 502);
+  assert.equal(data.code, 'MODEL_INVALID_RESPONSE');
+  assert.equal(data.billing.calls, 1);
+  assert.equal(calls.length, 1);
+});
+
+test('repairing missing speakers charges both model calls under one meeting', async t => {
+  const broken = { ...phase, visibleStatements: phase.visibleStatements.slice(1) };
+  const { send, calls, balance, meeting } = await fixture(t, response(broken), response(phase));
+  const result = await send();
+  assert.equal(result.status, 200);
+  assert.equal(calls.length, 2);
+  expectAmounts(result.data.billing, meeting, 2);
+  expectAmounts(await balance(meeting), meeting, 2);
+});

@@ -765,7 +765,7 @@ export function resolveDialogueProvider(env = {}) {
 export function hasPdcProvider(env = {}) {
   const provider = resolveDialogueProvider(env);
   return provider === "gemini" ? Boolean(String(env.GEMINI_API_KEY || "").trim())
-    : provider === "openai" ? Boolean(String(env.OPENAI_API_KEY || "").trim())
+    : provider === "openai" ? typeof env.astraGenerate === "function" || Boolean(String(env.OPENAI_API_KEY || "").trim())
     : provider === "cloudflare" ? Boolean(env.AI) : false;
 }
 
@@ -2169,6 +2169,9 @@ function getAdvancedAuditModel(env = {}) {
 }
 
 async function callOpenAiJson({ env, model, instructions, prompt, schemaName, schema, maxOutputTokens, diagnostics = null, durationKey = "openAiDurationMs", structuredOnly = false }) {
+  if (typeof env?.astraGenerate === "function") {
+    return env.astraGenerate({ model, instructions, prompt, schemaName, schema, maxOutputTokens, diagnostics, durationKey });
+  }
   const apiKey = String(env?.OPENAI_API_KEY || "").trim();
   if (!apiKey) throw new Error("missing OPENAI_API_KEY");
   const startedAt = Date.now();
